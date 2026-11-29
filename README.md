@@ -177,6 +177,7 @@ All 14 repositories from 0xnicc0's post, with upstreams and the individual forks
 
 #### Motion Design Agent Skills
 
+- [Transitions.dev — UI Motion Library, Skill & Agent](transitions-dev/README.md) — More than 48 advertised UI transitions, coding-agent skills, CLI and motion-review tooling; your existing fork is verified, with free/pro licensing distinguished.
 - [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) — Teach agents motion principles such as timing, easing, and choreography.
 - [Motion Graphics](https://github.com/Barty-Bart/motion-graphics) — Create motion graphics synchronized with video transcripts using Claude Code or Codex.
 - [Claude Motion Design](https://github.com/howseen-ai/claude-motion-design) — Produce code-driven promotional videos with HTML, Playwright, and FFmpeg.
