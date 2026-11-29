@@ -236,6 +236,7 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 - [Sentinel7 H3 Adult-Video Fine-Tune Claim](minimax-h3-adult-video-finetune/README.md) — Hugging Face files linked by Leo; provenance is unverified and the repository has no model card. No GitHub repo to fork.
 - [DeepSeek V4.1 Flash 1017 Obliterated](deepseek-v41-flash-obliterated/README.md) — Sojal's full-precision Hugging Face checkpoint, its linked OBLITERATUS toolkit/fork, quantized alternatives, and evaluation/safety caveats.
 - [Numes AI Models](numes-ai-models/README.md) — Platform and models page shared in Code Cloud's November 14, 2026 post. The post links to a website, not GitHub repositories, so there were no repos to fork.
+- [10 AI Models with API Provider Listings — 0xJoseDinero](10-model-api-directory-josedinero/README.md) — All ten model-specific pages from the post, each linked individually. These are model/API directory pages, not GitHub projects to fork; availability and pricing can change.
 - [Huihui Qwen 3.8 27B Abliterated GGUF](huihui-qwen-gguf/README.md) — Hugging Face model page shared by Nyxelarm, with the post's local-inference notes and claims.
 - [Qwen Image 2.1 Uncensored Omni Quantized](qwen-image-uncensored-quantized/README.md) — Hugging Face model page shared for local text-to-image generation and image editing.
 - [10 Hugging Face Image Models](27-bishal-image-models/README.md) — Ten image checkpoints and LoRAs from 27_bishal's post; one was already cataloged above. These are model pages, not GitHub repos to fork.
