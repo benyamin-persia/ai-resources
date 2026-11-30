@@ -144,6 +144,7 @@ See also [20 Motion, Animation & Video Tools](20-motion-animation-tools/README.m
 
 #### AI Video Production Stack
 
+- [Concat — likely voiceover subscription alternative from 0xForce_](0xforce-concat-voiceover/README.md) — The X post has no repository link; Concat is cataloged as an explicitly unconfirmed match based on its local text-to-speech/voiceover features, and your fork is linked.
 - [32 Free AI Video Tools — The MissAI / Jeph](free-ai-video-directory-32-missai/README.md) — Persian post's linked directory, grouped into four use categories; preserves all 32 official links and flags changing free-tier conditions.
 - [13 Repositories for an AI Video Studio — Wuyi AI](wuyi-ai-13-video-studio-repositories/README.md) — Chinese-language post's video workflow, with all 13 upstreams paired to individually verified forks and its price/count claims attributed.
 All 14 repositories from 0xnicc0's post, with upstreams and the individual forks in [the complete collection](14-ai-video-production/README.md). Forks are linked explicitly there; `chatterbox-upstream` is named separately because `benyamin-persia/Chatterbox` already existed as a non-fork.
