@@ -66,6 +66,7 @@ See the [workflow and handoff](WORKFLOW_AND_HANDOFF.md) for the project's purpos
 
 ### AI Agent Frameworks & Infrastructure
 
+- [AgentScope — Ethan Lin AI](agentscope-ethanlinai/README.md) — Visual agent execution/debugging framework with tool/MCP support; includes the official setup reference and your individual fork.
 - [12 NVIDIA and Agent-Stack Repositories — X1Kafadzhy](12-nvidia-agent-stack-repositories/README.md) — Twelve projects grouped by safe runtime, agent knowledge/RAG, and team/evaluation/training/inference; every upstream is paired with your individually verified fork.
 - [Agno](https://github.com/agno-agi/agno) — Build agents with tools, knowledge, and memory.
 - [CrewAI](https://github.com/crewAIInc/crewAI) — Orchestrate teams of collaborative agents.
