@@ -144,6 +144,7 @@ See also [20 Motion, Animation & Video Tools](20-motion-animation-tools/README.m
 
 #### AI Video Production Stack
 
+- [32 Free AI Video Tools — The MissAI / Jeph](free-ai-video-directory-32-missai/README.md) — Persian post's linked directory, grouped into four use categories; preserves all 32 official links and flags changing free-tier conditions.
 - [13 Repositories for an AI Video Studio — Wuyi AI](wuyi-ai-13-video-studio-repositories/README.md) — Chinese-language post's video workflow, with all 13 upstreams paired to individually verified forks and its price/count claims attributed.
 All 14 repositories from 0xnicc0's post, with upstreams and the individual forks in [the complete collection](14-ai-video-production/README.md). Forks are linked explicitly there; `chatterbox-upstream` is named separately because `benyamin-persia/Chatterbox` already existed as a non-fork.
 
@@ -211,6 +212,7 @@ All 14 repositories from 0xnicc0's post, with upstreams and the individual forks
 
 ### Design & Creative Tools
 
+- [Five Repositories for Agent-Assisted Blender Work — Kenonews](kenonews-blender-agent-workflow/README.md) — Five-tool workflow with individual upstream/fork links; three missing forks were created one by one.
 - [Stageshow UI Skill](stageshow-skill/README.md) — Product-style React UI guidance for coding agents, with install instructions and your individually verified fork.
 - [10 Skills to Reduce AI-Generated UI Slop](10-anti-ui-slop-skills/README.md) — BenjaminUIX's list, preserving all 10 entries with website/source links and individually verified GitHub forks.
 - [Gaussian Splat Lite for Three.js](gaussian-splat-lite/README.md) — WebGPU/WebGL2 Gaussian splat rendering and large-scene streaming; matched to HazratCrypto's feature description and individually forked.
@@ -232,6 +234,7 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 - [LLM.OS — Qwen in a Browser Tab](browser-llm-os/README.md) — Tesseracted Labs' local WebAssembly demo, its Qwen/Unsloth model notes, and the individual fork results for its `llm.asm` and `unkernel` inspirations.
 - [llm.asm — Qwen3 Inference and Bare-Metal AI OS](llm-asm/README.md) — MIT-licensed x86-64 NASM projects for local Qwen inference, a bootable bare-metal OS, and Mini-GPT training; includes your newly created individual fork and a check of the post's benchmark claims.
 - [Lebrel DeepSeek V4.1 Flash 1017](lebrel-deepseek-v4-1-flash/README.md) — hosted chat/API and model hub; free-beta hours, pricing discrepancy, and download requirements.
+- [IlluEdit — Illustrious AI](illuedit-illustrious-ai/README.md) — Product page for prompt-guided image edits; official pricing is linked, and no GitHub repository was linked in the source post.
 
 - [Strata Local Inference Engine](strata-local-inference/README.md) — Run Qwen3.8-Flash-Next locally and connect coding tools through local APIs; includes your individual fork and a note on total RAM/disk requirements beyond GPU VRAM.
 - [Gemma 4 E4B Heretic GGUF for Ollama](gemma4-e4b-heretic-ollama/README.md) — DeRonin_'s CPU/older-GPU walkthrough, the Hugging Face model card, command discrepancies, and your existing Ollama fork.
