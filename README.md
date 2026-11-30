@@ -67,6 +67,7 @@ See the [workflow and handoff](WORKFLOW_AND_HANDOFF.md) for the project's purpos
 
 ### AI Agent Frameworks & Infrastructure
 
+- [Build an AI Agent: Eight Steps to Production — Aamir Ansar](ai-agent-build-eight-steps-aamir/README.md) — Source-attributed planning checklist and tool names; no GitHub repositories were linked to fork.
 - [10 Claude Code Skill Repositories — Suraj Sharma](10-claude-code-skill-repos-suraj/README.md) — All ten projects paired with individually verified upstreams/forks; only the missing Archify fork was newly created.
 - [AgentScope — Ethan Lin AI](agentscope-ethanlinai/README.md) — Visual agent execution/debugging framework with tool/MCP support; includes the official setup reference and your individual fork.
 - [12 NVIDIA and Agent-Stack Repositories — X1Kafadzhy](12-nvidia-agent-stack-repositories/README.md) — Twelve projects grouped by safe runtime, agent knowledge/RAG, and team/evaluation/training/inference; every upstream is paired with your individually verified fork.
