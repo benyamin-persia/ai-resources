@@ -109,6 +109,7 @@ Also see [AI Agent Ecosystem: 19 GitHub Repositories](19-ai-agent-ecosystem/READ
 
 ## Reverse Engineering & App Research
 
+- [10 AI Reverse-Engineering Repositories — Cabbitar](cabbitar-10-ai-reverse-engineering-mcps/README.md) — Each of the ten GitHub projects is listed with its upstream and individual fork; REA was already forked, and missing forks were created one by one.
 - [Local-AI Reverse-Engineering Tutorial: 35 GitHub Projects](reverse-engineering-local-ai/README.md) — All unique repositories linked in ArchiveExplorer's cited tutorial, categorized with individual upstream/fork links; includes safe-use and local-model privacy caveats.
 - [REA + Gemini 4 Neon — ArchiveExplorer](rea-gemini-neon-archiveexplorer/README.md) — Follow-up Antigravity workflow for investigating an app feature with REA; the existing REA fork is verified, and post-specific model/setup claims are marked unverified.
 - [REA, Oracles & Clean-Room Reverse-Engineering Guide](rea-opus-clean-room-guide/README.md) — N01ennn's article on evidence-backed behavioral specifications and clean-room implementation, with every linked GitHub project paired to its individual fork.
@@ -142,11 +143,12 @@ See also [20 Motion, Animation & Video Tools](20-motion-animation-tools/README.m
 
 #### AI Video Production Stack
 
+- [13 Repositories for an AI Video Studio — Wuyi AI](wuyi-ai-13-video-studio-repositories/README.md) — Chinese-language post's video workflow, with all 13 upstreams paired to individually verified forks and its price/count claims attributed.
 All 14 repositories from 0xnicc0's post, with upstreams and the individual forks in [the complete collection](14-ai-video-production/README.md). Forks are linked explicitly there; `chatterbox-upstream` is named separately because `benyamin-persia/Chatterbox` already existed as a non-fork.
 
 - [13 Repositories for Animation and Creative Workflows](13-animation-repositories-carrera/README.md) — Carrera's photo, sound, look-development, camera, 3D, particle, animation, generative-media, and video picks, each paired with your verified individual fork.
 
-- [Remotion Skills](https://github.com/remotion-dev/skills) — Agent workflow for planning and building videos. Fork: [skills](https://github.com/benyamin-persia/skills).
+- [Remotion Skills](https://github.com/remotion-dev/skills) — Agent workflow for planning and building videos. Fork: [skills-2](https://github.com/benyamin-persia/skills-2).
 - [Blender](https://github.com/blender/blender) — 3D modeling, rigging, and rendering. Fork: [blender](https://github.com/benyamin-persia/blender).
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) — Transcribe voiceovers into captions. Fork: [faster-whisper](https://github.com/benyamin-persia/faster-whisper).
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) — Generate voiceovers from text. Fork: [chatterbox-upstream](https://github.com/benyamin-persia/chatterbox-upstream).

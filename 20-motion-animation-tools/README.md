@@ -6,7 +6,7 @@ The 20 tools and projects from [Code Cloud's X post](https://x.com/codecloude/st
 |---|---|---|---|---|
 | Design & animation | Motion Design Skill | Motion principles for AI agents. | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | [motion-design-skill](https://github.com/benyamin-persia/motion-design-skill) |
 | Design & animation | Motion AI Kit | Smooth, professional animations. | [motiondivision/ai-kit](https://github.com/motiondivision/ai-kit) | [ai-kit](https://github.com/benyamin-persia/ai-kit) |
-| Design & animation | Remotion Skills | Video-making skills for agents. | [remotion-dev/skills](https://github.com/remotion-dev/skills) | [skills](https://github.com/benyamin-persia/skills) |
+| Design & animation | Remotion Skills | Video-making skills for agents. | [remotion-dev/skills](https://github.com/remotion-dev/skills) | [skills-2](https://github.com/benyamin-persia/skills-2) |
 | Design & animation | Hairline | Interactive animated line illustrations. | [Skill page](https://hairline.lucasmarkes.com/skills) | Not a GitHub repo |
 | Design & animation | Anatomy | Isometric views of machines and systems. | [Skill page](https://skills.wheresryan.sh/anatomy) | Not a GitHub repo |
 | Design & animation | Anatomy Reveal | Exploded product-part reveals. | [TypingMind Skills](https://typingmind.com/skills) | Not a GitHub repo |

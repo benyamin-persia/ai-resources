@@ -4,7 +4,7 @@ The 14 GitHub repositories listed in [0xnicc0's X post](https://x.com/0xnicc0/st
 
 | Category | Repository | Purpose | Upstream | Fork |
 |---|---|---|---|---|
-| Agent workflow | Remotion Skills | Teach agents the workflow for building videos. | [remotion-dev/skills](https://github.com/remotion-dev/skills) | [benyamin-persia/skills](https://github.com/benyamin-persia/skills) |
+| Agent workflow | Remotion Skills | Teach agents the workflow for building videos. | [remotion-dev/skills](https://github.com/remotion-dev/skills) | [benyamin-persia/skills-2](https://github.com/benyamin-persia/skills-2) |
 | 3D creation | Blender | Create 3D models, rigs, and renders. | [blender/blender](https://github.com/blender/blender) | [benyamin-persia/blender](https://github.com/benyamin-persia/blender) |
 | Transcription | faster-whisper | Transcribe voiceovers into captions. | [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | [benyamin-persia/faster-whisper](https://github.com/benyamin-persia/faster-whisper) |
 | Voice generation | Chatterbox | Generate voiceovers from text. | [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | [benyamin-persia/chatterbox-upstream](https://github.com/benyamin-persia/chatterbox-upstream) |
