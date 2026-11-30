@@ -281,6 +281,7 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 
 ## Guides
 
+- [Practical AI Learning Roadmap — I_am_Aiabir](ai-learning-roadmap-aiabir/README.md) — Six categories of learning resources, with every unique GitHub project paired to its individual upstream and fork; one duplicate listing is recorded once.
 - [AI Learning Resources from Companies](ai-company-learning-resources/README.md) — Anthropic, Google, Meta, NVIDIA, and Microsoft learning resources from Methcode's post and Nakamoto_2008's partial repost; no GitHub repositories were linked.
 - [Agents Whitepaper — Kaggle](https://www.kaggle.com/whitepaper-agents)
 - [Agent Companion — Kaggle](https://www.kaggle.com/whitepaper-agent-companion)
