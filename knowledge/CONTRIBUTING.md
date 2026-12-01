@@ -12,3 +12,7 @@ For future X AI-feed scans, retain knowledge even when no repository is linked.
 
 See also [the existing fork and catalog workflow](../WORKFLOW_AND_HANDOFF.md).
 
+
+## User activity guard (mandatory for Android UI collection)
+
+The user's phone takes priority over collection. On Pixel 8 Pro, a local Python guard is installed at `~/ai-collector/idle_guard.py`. Import `IdleGuard` in the same long-running Python process as the collector and start it before any UI operation. Use `guard.wait_ready()` and `guard.action(...)` for each individual ADB tap or swipe; never send unguarded input. Keep the monitor alive during a batch, and preserve the current progress checkpoint whenever it pauses. Resume after 60 seconds without physical touch/button activity, only when the guard confirms the screen is awake, unlocked and X is foreground. Do not wake, unlock or switch away from the user's app automatically. If the screen is off, continue processing already captured material in GitHub without interacting with the phone. If state or monitor health is unknown, fail closed and retry at a later run. Do not collect or persist raw touch coordinates, key events, or typed contents. The local monitor and its state-machine self-test have been checked; real user-interruption/resume and scheduled collector integration still require end-to-end verification.
