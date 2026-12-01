@@ -56,3 +56,16 @@ A searchable Markdown knowledge archive for useful ideas from X and other user-s
 ## Coverage
 
 24 notes: 23 captured posts from the two bounded UI Automator scans, plus the earlier RAG-Anything discovery. Not a complete 1,000-post scan. Existing notes elsewhere in this repository remain unchanged.
+
+## Direct UI Automator run — November 30, 2026
+
+- [Skill Seekers: documentation into agent skills](agents/skill-seekers.md)
+- [CPU inference with ternary weights and multi-token prediction](models/openset-ternary-cpu-followup.md)
+- [Clipstral multimodal embeddings lead](data/clipstral-embedding-lead.md)
+- [Free inference provider directory](websites/freeinference-directory.md)
+- [AI tool offer directory](websites/aifree-offers.md)
+- [Browser-based open model demo lead](websites/usingopen-model-demo.md)
+- [Quantized GLM model lead](unverified/glm-flash-quantized-lead.md)
+- [Scrncode developer workflow lead](unverified/scrncode-lead.md)
+
+Eight additional useful visible-text records cataloged. One mixed quoted-post capture excluded from review totals; exact status IDs remain unavailable.

@@ -11,7 +11,7 @@
     "~/ai-feed-scan-2026-11-30.jsonl"
   ],
   "catalog": "ai-feed-2026-11-30/README.md",
-  "status": "hourly automation enabled; immediate guarded run started, paused at last observation",
+  "status": "ChatGPT scheduled task disabled at user request; direct local UI collector and supervisor observed running",
   "updated_date": "2026-11-30",
   "rules": [
     "deduplicate against earlier captures and GitHub notes",
@@ -26,5 +26,17 @@
     "new_posts_verified": 0,
     "observed_foreground": "non-X app",
     "guard_enabled": true
+  },
+  "last_direct_run": {
+    "queue_count_at_observation": 20,
+    "reviewed_additional_notes": 8,
+    "known_incomplete_queue_records": 1,
+    "collector_reported_failed_expansions": 4,
+    "new_verified_forks": 1,
+    "existing_verified_forks": 1,
+    "guard": "resumed when X foreground",
+    "supervisor_pid": 6365,
+    "collector_pid": 32642,
+    "exact_unique_post_ids_verified": false
   }
 }
