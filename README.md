@@ -4,6 +4,11 @@ A curated collection of videos, repositories, guides, and books for learning lar
 
 See the [workflow and handoff](WORKFLOW_AND_HANDOFF.md) for the project's purpose, fork-by-fork process, recent activity, and a reusable prompt for processing future links.
 
+## Knowledge Library
+
+- [AI Knowledge Library](knowledge/README.md) — Individual source-attributed notes for ideas, architectures, workflows, technical tips, model leads, websites, and forked projects, including useful posts without GitHub links.
+- [Collection workflow](knowledge/CONTRIBUTING.md) — Rules for complete post reading, evidence, deduplication, and preserving useful ideas.
+
 ## Smart Home & MCP
 
 - [HA-MCP](home-assistant-ha-mcp/README.md) — Home Assistant MCP server for AI assistants to inspect/control devices and work with automations and dashboards; your fork is linked alongside upstream.

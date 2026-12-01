@@ -1,0 +1,55 @@
+# AI Knowledge Library
+
+A searchable Markdown knowledge archive for useful ideas from X and other user-supplied sources. This is not a database, not a raw tweet mirror, and not a replacement for the existing resource catalog. Each source idea has its own note. All notes below are based on material captured on November 30, 2026; exact post IDs were not captured for this batch.
+
+- [How to add new notes](CONTRIBUTING.md)
+- [Original November 30 catalog and fork evidence](../ai-feed-2026-11-30/README.md)
+
+## Agent architectures & automation
+
+- [Agent Browser: accessible browser control](agents/browser-accessibility-agent.md)
+- [WebBrain: local browser assistant](agents/local-browser-agent.md)
+- [Separate planning and execution models](agents/planner-executor-routing.md)
+- [Evidence-first agent workflow](agents/evidence-based-agent-analysis.md)
+- [Lean CLI skills instead of oversized tool definitions](agents/compact-cli-skill.md)
+- [Scientific Agent Skills](agents/scientific-agent-skills.md)
+
+## OCR, data & knowledge graphs
+
+- [Multimodal RAG over documents](data/multimodal-rag-anything.md)
+- [Open Ontologies: auditable knowledge graph changes](data/ontology-change-control.md)
+- [Bina 4: compact Persian OCR lead](data/bina-4-persian-ocr.md)
+
+## Software engineering & review
+
+- [AI-assisted pull request security review](engineering/pr-security-gate.md)
+- [Open Code Review: hybrid automated code review](engineering/alibaba-code-review.md)
+
+## Models, speech & image inference
+
+- [Naive N0.5 Flash MoE model lead](models/naive-n05-flash.md)
+- [Full-duplex speech and agent tools](models/qwen-live-audio.md)
+- [VoxCPM: multilingual speech and voice design](models/voxcpm-voice-design.md)
+- [Pruned image super-resolution model](models/kandinsky-image-super-resolution.md)
+
+## 3D, animation & media production
+
+- [FFmpeg Skill: local agent-driven editing](creative/local-video-editing.md)
+- [Five-stage AI-assisted 3D workflow](creative/five-stage-3d-roadmap.md)
+- [Blender skill-based production pipeline](creative/blender-agent-skill-collection.md)
+- [Twenty tools for a programmable motion-design studio](creative/twenty-motion-design-tools.md)
+
+## Useful website directories
+
+- [30 AI tool website references](websites/thirty-ai-web-tools.md)
+
+## Unverified leads (not recommendations)
+
+- [CrowLLM hosted model API lead](unverified/crowllm-api.md)
+- [ArgoAI hosted model and agent lead](unverified/argoai-hosted-agent.md)
+- [Logicc hosted model lead](unverified/logicc-hosted-models.md)
+- [Unverified modified DeepSeek directory](unverified/modified-deepseek-hosted-lead.md)
+
+## Coverage
+
+24 notes: 23 captured posts from the two bounded UI Automator scans, plus the earlier RAG-Anything discovery. Not a complete 1,000-post scan. Existing notes elsewhere in this repository remain unchanged.
