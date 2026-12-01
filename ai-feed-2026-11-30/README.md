@@ -52,3 +52,67 @@ The directory URLs are unverified leads from the post. No claims about free quot
 - New forks: 3. Existing parent-verified forks: 3.
 - Captured posts: 13/100; 9 expansions succeeded, 15 remained incomplete.
 - Device display density restored. The bounded scan ended before the target was reached.
+
+
+## Next-1000 target — bounded fast UI scan
+
+Native X AI tab, Android UI Automator compressed XML, local Python batching, and GitHub metadata checks only. **10 additional posts captured**, six expansions succeeded, five attempts remained incomplete, and 12 scan passes completed. The 1,000-post target is not complete. Feed ordering and exact post IDs were not verified; profile links are provenance leads. URLs shortened in the app were resolved by matching the project name and owner on GitHub. All forks below were checked for their upstream parent; no duplicate forks created for verified matches. Claims in tweets are not independently benchmarked.
+
+### 3D roadmap — @kenonews
+
+Discovery: https://x.com/kenonews
+
+| Upstream | Personal fork | Status | Use |
+|---|---|---|---|
+| [elithril/blender-kiln](https://github.com/elithril/blender-kiln) | [blender-kiln](https://github.com/benyamin-persia/blender-kiln) | new, parent verified | AI-assisted Blender modeling; MIT |
+| [lightningpixel/modly](https://github.com/lightningpixel/modly) | [modly](https://github.com/benyamin-persia/modly) | existing, parent verified | Local GPU-based 3D generation; license requires review |
+| [carson-katri/dream-textures](https://github.com/carson-katri/dream-textures) | [dream-textures](https://github.com/benyamin-persia/dream-textures) | new, parent verified | Stable Diffusion textures in Blender; GPL-3.0 |
+| [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig) | [UniRig](https://github.com/benyamin-persia/UniRig) | new, parent verified | Automatic skeletal rigging; MIT |
+| [google/model-viewer](https://github.com/google/model-viewer) | [model-viewer](https://github.com/benyamin-persia/model-viewer) | new, parent verified | Interactive 3D and AR web viewer; Apache-2.0 |
+
+### Other repository posts — @0xdierich and @mikenevermiss
+
+Discovery: https://x.com/0xdierich
+
+| Upstream | Personal fork | Status | Use |
+|---|---|---|---|
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | [open-code-review](https://github.com/benyamin-persia/open-code-review) | new, parent verified | Hybrid automated code review; Apache-2.0; discovery @0xdierich |
+| [webbrain-one/webbrain](https://github.com/webbrain-one/webbrain) | [webbrain](https://github.com/benyamin-persia/webbrain) | new, parent verified | Browser agent; license requires review; discovery https://x.com/mikenevermiss |
+
+### 20 motion and video projects — @wanerfu
+
+Discovery: https://x.com/wanerfu
+
+| Upstream | Personal fork | Status | Use |
+|---|---|---|---|
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [hyperframes](https://github.com/benyamin-persia/hyperframes) | existing, parent verified | HTML video rendering |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | [remotion-dev-skills](https://github.com/benyamin-persia/remotion-dev-skills) | new, parent verified | React video agent skills; license not confirmed |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | [gsap-skills](https://github.com/benyamin-persia/gsap-skills) | existing, parent verified | Animation agent skills |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | [mcp-for-blender](https://github.com/benyamin-persia/mcp-for-blender) | existing, parent verified | Blender MCP integration |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | [three.js](https://github.com/benyamin-persia/three.js) | existing, parent verified | Web 3D |
+| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | [react-three-fiber](https://github.com/benyamin-persia/react-three-fiber) | existing, parent verified | React 3D |
+| [theatre-js/theatre](https://github.com/theatre-js/theatre) | [theatre](https://github.com/benyamin-persia/theatre) | existing, parent verified | Animation sequencing |
+| [juliangarnier/anime](https://github.com/juliangarnier/anime) | [anime](https://github.com/benyamin-persia/anime) | existing, parent verified | Animation timelines |
+| [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | [motion-canvas](https://github.com/benyamin-persia/motion-canvas) | existing, parent verified | Programmatic explainers |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | [manim](https://github.com/benyamin-persia/manim) | existing, parent verified | Mathematical animation |
+| [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | [lottie-web](https://github.com/benyamin-persia/lottie-web) | existing, parent verified | Vector animation |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | [motion](https://github.com/benyamin-persia/motion) | existing, parent verified | UI animation |
+| [liabru/matter-js](https://github.com/liabru/matter-js) | [matter-js](https://github.com/benyamin-persia/matter-js) | new, parent verified | 2D physics |
+| [dimforge/rapier](https://github.com/dimforge/rapier) | [rapier](https://github.com/benyamin-persia/rapier) | new, parent verified | Physics engine |
+| [tsparticles/tsparticles](https://github.com/tsparticles/tsparticles) | [tsparticles](https://github.com/benyamin-persia/tsparticles) | new, parent verified | Particles |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | [video-shotcraft](https://github.com/benyamin-persia/video-shotcraft) | new, parent verified | Video production skills |
+| [processing/p5.js](https://github.com/processing/p5.js) | [p5.js](https://github.com/benyamin-persia/p5.js) | new, parent verified | Creative coding |
+| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | [FFmpeg](https://github.com/benyamin-persia/FFmpeg) | existing, parent verified | Media processing |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | [impeccable](https://github.com/benyamin-persia/impeccable) | existing, parent verified | UI design refinement |
+| [anthropics/skills](https://github.com/anthropics/skills) | [anthropics-skills](https://github.com/benyamin-persia/anthropics-skills) | new, parent verified | Agent skills; license not confirmed |
+
+### Further leads from tweet text (not independently verified)
+
+- [@maysamlotfi](https://x.com/maysamlotfi): Bina 4, a claimed compact Persian OCR model; exact repository/model URL not captured. Potentially valuable for Persian OCR evaluation; reported accuracy and parameter count require verification.
+- [@CallMeDiegoJr](https://x.com/CallMeDiegoJr): Naive N0.5 Flash open-weight MoE model; [NaiveAI on Hugging Face](https://huggingface.co/NaiveAI) and [ultrafast.naive.ai](https://ultrafast.naive.ai) were mentioned. Speed, parameter counts and availability are unverified.
+- [@hunterchi20](https://x.com/hunterchi20): Qwen-Audio-3.1-Live claimed simultaneous listening, response generation and tool execution; exact model link not captured.
+- [@GaoShanZkk](https://x.com/GaoShanZkk): reported 28 Blender skills; actual repository link was said to be in comments and was not captured. No speculative fork created.
+- [@ArchiveExplorer](https://x.com/ArchiveExplorer): planner/reader/verifier workflow for authorized code analysis, with file-and-line evidence and explicit uncertainties; no exact repo link captured.
+- [@MatrixTeam403](https://x.com/MatrixTeam403): mentioned [argoai.top](https://argoai.top); service, free quota, privacy and trustworthiness unverified. No site visit or signup.
+
+**Batch totals:** 27 upstream repositories checked, 13 new forks, 14 existing forks verified. Scan records saved locally in `~/ai-feed-next-1000.jsonl`; display density restored. No external non-GitHub research sites intentionally opened.
