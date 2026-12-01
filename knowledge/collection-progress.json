@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project": "X AI tab next 1000 posts",
+  "target": 1000,
+  "previously_reported_captured": 10,
+  "remaining_from_previous_report": 990,
+  "baseline_note": "10 posts were captured in the earlier next-1000 bounded scan; six expansions and five incomplete attempts were reported separately. This is a baseline from previous results, not independently revalidated as exact chronological post IDs. Earlier 13-post scan is not included in the next-1000 count.",
+  "source": "native X AI tab via UI Automator",
+  "local_capture_files": [
+    "~/ai-feed-next-1000.jsonl",
+    "~/ai-feed-scan-2026-11-30.jsonl"
+  ],
+  "catalog": "ai-feed-2026-11-30/README.md",
+  "status": "scheduled; first scheduled collection not yet verified",
+  "updated_date": "2026-11-30",
+  "rules": [
+    "deduplicate against earlier captures and GitHub notes",
+    "count only verified complete unique posts",
+    "keep incomplete attempts separate",
+    "save useful ideas without requiring a GitHub repo",
+    "record new and existing forks only after parent verification"
+  ]
+}

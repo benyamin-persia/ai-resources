@@ -1,5 +1,8 @@
 # AI Knowledge Library
 
+- [Earlier resource and idea archive — 122 existing pages](legacy-index.md)
+- [Next-1000 collection progress](collection-progress.json)
+
 A searchable Markdown knowledge archive for useful ideas from X and other user-supplied sources. This is not a database, not a raw tweet mirror, and not a replacement for the existing resource catalog. Each source idea has its own note. All notes below are based on material captured on November 30, 2026; exact post IDs were not captured for this batch.
 
 - [How to add new notes](CONTRIBUTING.md)
