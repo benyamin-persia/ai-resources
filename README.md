@@ -313,6 +313,7 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 
 ## Website Collections
 
+- [Mahvareh Online — ai_ba_reza](mahvareh-online-tv/README.md) — Browser-based satellite/TV channel site; both the deployed Pages repository and its app/source repository have individual forks. Channel-count and streaming-rights claims remain unverified; neither repo declares a license.
 - [50 Useful Websites](50-useful-websites/README.md) — All 50 links from Bhanu Singh Yede's September 7, 2026 post, with short descriptions, categories, and TXT/JSON copies.
 - [50 Websites: The Internet's Hidden Toolbox](methcode-50-websites/README.md) — Methcode's 50-site list, preserved in source order and grouped by use; overlaps with the earlier 50-site collection. No GitHub repositories were linked.
 - [7 Book-Finding Websites](7-free-book-sites-methcode/README.md) — Seven sites from Methcode's book-links post, categorized individually with a copyright and distribution-rights reminder; no GitHub repos to fork.
