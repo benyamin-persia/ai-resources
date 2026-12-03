@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 128 / 500. Verified repository operations: 108.
+Accepted unique text records: 132 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -133,6 +133,10 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 226 | Sulaiman Ahmed | Topic: AI-related discussion; Named items: IRAN, WINNING. | None identified | Visible primary text |
 | 227 | Reza Rahemi 🦁🦅 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 228 | Daily Iran News | Topic: AI-related discussion; Named items: BREAKING, IRAN, HUNTING, TRUMP, AND. | None identified | Verified expansion |
+| 229 | NewRulesGeopolitics | Topic: learning and research; Named items: PENTAGON, PANIC, IRAN, JOINS, FORCES. | None identified | Verified expansion |
+| 230 | @visionergeo | Topic: AI-related discussion; Named items: BIG, Defense Minister Israel Katz, Israel Defense Forces. | None identified | Verified expansion |
+| 231 | @king_cyrus12 | Topic: AI-related discussion; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Visible primary text |
+| 232 | @iranarmy0 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 
 ## Repository inventory
 
@@ -248,4 +252,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 17.
+Pending post reviews or unresolved repository operations: 18.
