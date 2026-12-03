@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 70 / 500. Verified repository operations: 98.
+Accepted unique text records: 74 / 500. Verified repository operations: 98.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -17,30 +17,30 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 110 | @shirahareads | Multi-model pull-request review workflow; model availability and claims unverified. | None identified | Verified expansion |
 | 111 | @mayaislam_ai | Claude Code setup plugin for project-specific hooks, MCP servers, skills and automations. | [anthropics/claude-plugins-official](https://github.com/benyamin-persia/claude-plugins-official) | Verified expansion |
 | 112 | @0xKarmi | Multi-agent trading automation demo; do not interpret as proof of profitable or safe execution. | None identified | Verified expansion |
-| 113 | @Emdad_AI | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: FREE, Upgrade Your Skills, Agent Skills, API, Claude Code. | None identified | Verified expansion |
-| 114 | @hey_SpencerAI | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: Hugging Face Spaces, SVG, TinyWow, Qwen Chat, ChatPDF. | None identified | Verified expansion |
-| 115 | @thedelost | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: LLM, Tool Calls, Check Loop, LangGraph, OpenHands. | None identified | Verified expansion |
-| 116 | @akshay_pachaar | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: RAM, GEPA. | None identified | Verified expansion |
-| 117 | @0xAI42exe | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: GitHub; Reported figures (unverified): 7 repos. | None identified | Verified expansion |
-| 118 | @TCibelle | Topic: AI-assisted software development, media generation and editing, learning and research; Named items: Tools You Should Know, EasyGen, LinkedIn, Content Creation, ChatGPT. | None identified | Verified expansion |
-| 119 | @fayzonnn | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: CEO, Dario Amodei; Reported figures (unverified): 60fps. | None identified | Verified expansion |
-| 120 | @Synapse366 | Topic: agent orchestration and tool integration, AI-assisted software development, business and productivity; Named items: Gave Gemini, AGENTS.md, Why Neon, Claude Opus, Artificial Analysis. | None identified | Verified expansion |
-| 121 | @Serantych | Topic: AI-related discussion; Named items: GrokBot. | None identified | Verified expansion |
-| 122 | @alifcoder | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: Claude Code, GOLDMINE, Slash Commands, MCP, FREE. | None identified | Verified expansion |
-| 123 | @Goura_vk | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GLB, STL, STEP, SVG, MCP. | None identified | Verified expansion |
-| 124 | @Ravlizk | Topic: local model inference; Named items: ONE, FILE, JUST, BOOTED, MODEL; Reported figures (unverified): 35B, 20.5 GB. | None identified | Verified expansion |
-| 125 | Dhairya Karekar | Topic: media generation and editing; Named items: Seed Audio, CapCut, Try Seed Audio, Video Studio, Video Editor. | None identified | Verified expansion |
-| 126 | @quantumaix8 | Topic: AI-assisted software development, learning and research; Named items: SOMEONE, LEAKED, THE, PROMPT, THAT; Reported figures (unverified): 2 minutes. | None identified | Verified expansion |
-| 127 | @explosss1ve | Topic: agent orchestration and tool integration; Named items: CAN, BELIEVE, THIS, FREE, Grok Bot; Media not independently evaluated. | None identified | Verified expansion |
-| 128 | @humzaakhalid | Topic: media generation and editing, learning and research; Named items: After Effects, CLAUDE. | None identified | Verified expansion |
-| 129 | Hamidullah Khan, PhD | Topic: learning and research; Named items: BREAKING, Stanford University, PhD, NOT; Media not independently evaluated. | None identified | Verified expansion |
-| 130 | @me_zifan | Topic: business and productivity; Named items: CHANGING, FAST, NotebookLM; Media not independently evaluated. | None identified | Verified expansion |
-| 131 | @alucardiox | Topic: AI-related discussion; Named items: Grok Bots, SEO. | None identified | Verified expansion |
-| 132 | @cyrilXBT | Topic: learning and research; Named items: BILL, GATES, WAS, ASKED, STILL. | None identified | Verified expansion |
-| 133 | @N01ennn | Topic: agent orchestration and tool integration; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
-| 134 | @0xGenAi | Topic: agent orchestration and tool integration, business and productivity; Named items: SpaceXSI, Grok Bot, QuickBooks, HubSpot, WhatsApp; Media not independently evaluated. | None identified | Verified expansion |
-| 135 | @Mr_Buzzoni | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: Claude Code, CLAUDE, MCP, CLI, FIND. | None identified | Verified expansion |
-| 136 | @The_techAI | Topic: media generation and editing; Named items: Seed Audio. | None identified | Visible primary text |
+| 113 | @Emdad_AI | Thirteen Claude learning courses, covering API, skills, MCP and AI fluency; exact course URLs may be shortened. | None identified | Verified expansion |
+| 114 | @hey_SpencerAI | Thirty AI services for research, design, productivity, voice and development. | None identified | Verified expansion |
+| 115 | @thedelost | Seven open-source agent-stack repositories for orchestration, coding, model routing and MCP. | [BerriAI/litellm](https://github.com/benyamin-persia/litellm); [OpenHands/OpenHands](https://github.com/benyamin-persia/OpenHands); [anthropics/claude-cookbooks](https://github.com/benyamin-persia/claude-cookbooks); [crewAIInc/crewAI](https://github.com/benyamin-persia/crewAI); [langchain-ai/langgraph](https://github.com/benyamin-persia/langgraph); [microsoft/autogen](https://github.com/benyamin-persia/autogen); [modelcontextprotocol/servers](https://github.com/benyamin-persia/servers); github.com/modelcontextpr... (unresolved) | Verified expansion |
+| 116 | @akshay_pachaar | Meta research discussion on discovering memory strategies and training them into agent behavior; benchmark claims unverified. | None identified | Verified expansion |
+| 117 | @0xAI42exe | Seven Anthropic repositories for setup, plugins, skills and tutorials; previously reviewed inventory overlaps. | [anthropics/claude-code-playground](https://github.com/benyamin-persia/claude-code-playground); [anthropics/claude-plugins-official](https://github.com/benyamin-persia/claude-plugins-official); [anthropics/claude-quickstarts](https://github.com/benyamin-persia/claude-quickstarts); [anthropics/knowledge-work-plugins](https://github.com/benyamin-persia/knowledge-work-plugins); [anthropics/launch-your-agent](https://github.com/benyamin-persia/launch-your-agent); [anthropics/prompt-eng-interactive-tutorial](https://github.com/benyamin-persia/prompt-eng-interactive-tutorial); [anthropics/skills](https://github.com/benyamin-persia/anthropics-skills) | Verified expansion |
+| 118 | @TCibelle | Twelve productivity and creative AI tools; service terms unverified. | None identified | Verified expansion |
+| 119 | @fayzonnn | Agent-assisted interactive website production using image generation and coding; earnings and savings claims unverified. | None identified | Verified expansion |
+| 120 | @Synapse366 | Local-business website research workflow using explicit approval gates, Crawlee, Gemini CLI and n8n. | [apify/crawlee](https://github.com/benyamin-persia/crawlee); [google-gemini/gemini-cli](https://github.com/benyamin-persia/gemini-cli); [n8n-io/n8n](https://github.com/benyamin-persia/n8n) | Verified expansion |
+| 121 | @Serantych | Prompt-ending suggestions for clarifying requirements, planning and uncertainty. | None identified | Verified expansion |
+| 122 | @alifcoder | Large collection of Claude Code resources; original repository link appears in comments and was not recovered. | None identified | Verified expansion |
+| 123 | @Goura_vk | Forma headless 3D geometry engine for agent-driven modeling and export. | [wrong-nebula/forma](https://github.com/benyamin-persia/forma) | Verified expansion |
+| 124 | @Ravlizk | Bare-metal GPU inference experiment; benchmark and implementation claims need independent verification. | None identified | Verified expansion |
+| 125 | Dhairya Karekar | Seed Audio 1.5 editing and localization workflow; geographic availability unverified. | None identified | Verified expansion |
+| 126 | @quantumaix8 | Reusable skills from recurring work and feedback; avoid installing unspecified prompts or scripts. | None identified | Verified expansion |
+| 127 | @explosss1ve | Eight-agent trading workflow teaser; underlying setup was not recovered. | None identified | Verified expansion |
+| 128 | @humzaakhalid | Motion graphics workflow using reference assets, project instructions and timestamped review. | None identified | Verified expansion |
+| 129 | Hamidullah Khan, PhD | Research synthesis and literature-review prompt collection; actual prompts and media not independently reviewed. | None identified | Verified expansion |
+| 130 | @me_zifan | NotebookLM versus Antigravity: knowledge research and software creation workflows. | None identified | Verified expansion |
+| 131 | @alucardiox | Agent-built directory website and reported earnings; revenue and costs unverified. | None identified | Verified expansion |
+| 132 | @cyrilXBT | Bill Gates discussion of AI and human work; quotation and context not independently verified. | None identified | Verified expansion |
+| 133 | @N01ennn | Google multi-model agent engineering discussion; underlying article or demonstration was not recovered. | None identified | Visible primary text |
+| 134 | @0xGenAi | Grok Bot integrations for small-business applications and delegated workflows; access and subscription claims unverified. | None identified | Verified expansion |
+| 135 | @Mr_Buzzoni | Claude Code to Gemini workspace migration concept; review exported configuration for secrets before moving it. | None identified | Verified expansion |
+| 136 | @The_techAI | Seed Audio dialogue, ambience, and music generation with separate editing tracks. | None identified | Visible primary text |
 | 137 | @ItsRealAhmad_x | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 138 | @RezaShirazi_com | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 139 | @0xCarrera | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GitHub, HyperFrames, After Effects, MCP, ComfyUI. | None identified | Verified expansion |
@@ -75,6 +75,10 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 168 | @Officially_Dev_ | Topic: AI-assisted software development, business and productivity; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
 | 169 | @nrqa__ | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: WHAT, THE, THIS, Claude Code. | None identified | Verified expansion |
 | 170 | @mayaislam_ai | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: SOMEONE, LEAKED, THE, PROMPT, THAT; Reported figures (unverified): 2 minutes. | None identified | Verified expansion |
+| 171 | @pixevel | Topic: agent orchestration and tool integration, business and productivity; Named items: ChatGPT, EEA. | None identified | Verified expansion |
+| 172 | @0xCodila | Topic: agent orchestration and tool integration; Named items: GOD, Andrej Karpathy, ULTIMATE, LLM, ASAP. | None identified | Verified expansion |
+| 173 | @maysamlotfi | Topic: AI-related discussion; Named items: Kimi K3.1 Pro, Amazon Ergo. | None identified | Verified expansion |
+| 174 | @Flandermaxx | Topic: media generation and editing; Named items: WHOEVER, WROTE, THIS, ONE-LINE, PROMPT. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -179,4 +183,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 61.
+Pending post reviews or unresolved repository operations: 42.
