@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 93 / 500. Verified repository operations: 105.
+Accepted unique text records: 96 / 500. Verified repository operations: 105.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -98,6 +98,9 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 191 | @Argona0x | Topic: AI-related discussion; Named items: UNREAL, ZERO, VisionPsy2, GGUF, QVAC; Reported figures (unverified): 4.5B. | None identified | Verified expansion |
 | 192 | Ali Öztürk \| Dubliom | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: Claude Code, OpenCode, HIGH, After December, Update Node.js. | None identified | Verified expansion |
 | 193 | @JayBisen473370 | Topic: AI-assisted software development, learning and research; Named items: Claude Code, OpenAI, OfficialLoganK, Google Gemini, CEO. | None identified | Verified expansion |
+| 194 | @ai_gojo1 | Topic: agent orchestration and tool integration, AI-assisted software development, business and productivity; Named items: From Google Workspace, GitHub, CRM, IDE. | Repository link mentioned in replies; not recovered (unresolved) | Verified expansion |
+| 195 | @Ayzacoder | Topic: AI-assisted software development, media generation and editing, learning and research; Named items: Power Tools That Actually, Level You Up. | github.com/oxylabs/web-ap... (unresolved) | Verified expansion |
+| 196 | @kairinkk | Topic: agent orchestration and tool integration, learning and research; Named items: One Agent, Sequential Team, Loops With, Stop Rule, Graph Engineering; Reported figures (unverified): 64 minutes. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -210,4 +213,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 10.
+Pending post reviews or unresolved repository operations: 12.
