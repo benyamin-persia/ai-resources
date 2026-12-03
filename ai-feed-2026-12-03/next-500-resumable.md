@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 78 / 500. Verified repository operations: 98.
+Accepted unique text records: 78 / 500. Verified repository operations: 102.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -53,27 +53,27 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 146 | @GauravGoyalAI | Seven AI-learning topics with introductory Python, pandas, linear algebra, and ML resources. | None identified | Verified expansion |
 | 147 | @leonParkercoder | AI training directories from major technology companies; exact offerings and costs may vary. | None identified | Verified expansion |
 | 148 | @claudeai | Claude Apple Watch announcement as displayed in X; availability not independently checked. | None identified | Visible primary text |
-| 149 | @undefinedKi | Topic: agent orchestration and tool integration; Named items: RAG, MCP. | None identified | Verified expansion |
-| 150 | @0xSubarru | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: YAML, Claude Ship, GitHub, Code Review, Claude Approvals. | None identified | Verified expansion |
-| 151 | @rubenhassid | Topic: AI-assisted software development, media generation and editing; Named items: Claude Code, Click New, One Project, Claude Code. Can, Claude Desktop; Reported figures (unverified): 4 hours. | None identified | Verified expansion |
-| 152 | @27_bishal | Topic: media generation and editing; Named items: ChrisColeTech. | None identified | Verified expansion |
-| 153 | @Ai_With_shakhi | Topic: agent orchestration and tool integration, learning and research, business and productivity; Named items: Oxylabs Web, API. | None identified | Verified expansion |
-| 154 | @OpenBMB | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: MiniCPM5-15B-A2, Capability Density, ArtificialAnlys, Intelligence Index, Medal Performance; Reported figures (unverified): 15B, 5B, 2.5B, 20B. | None identified | Verified expansion |
-| 155 | @soayeb_0x | Topic: AI-assisted software development; Named items: Recursive Flint, Claude Code, The Q4, RecursiveSI; Reported figures (unverified): 39.8B, 2.5B, 23.4GB. | None identified | Verified expansion |
-| 156 | @LunarResearcher | Topic: agent orchestration and tool integration; Named items: Drex Max; Media not independently evaluated. | None identified | Verified expansion |
-| 157 | @itsarcvale | Topic: AI-assisted software development; Named items: Grok Bot, GitHub; Media not independently evaluated. | None identified | Verified expansion |
-| 158 | @kabumaru555 | Topic: local model inference, agent orchestration and tool integration, media generation and editing; Named items: CLI, Google Colab, GPU, CUDA. | None identified | Verified expansion |
-| 159 | @itsjdraven | Topic: AI-related discussion; Named items: GPT-6.2, GLM, Kimi K3.1 Pro. | None identified | Verified expansion |
-| 160 | @mojunel | Topic: agent orchestration and tool integration, business and productivity; Named items: API. | None identified | Verified expansion |
-| 161 | @hunterchi20 | Topic: agent orchestration and tool integration; Named items: LangChain, GLM, Production Traces, GPT-6.1. | None identified | Verified expansion |
-| 162 | @zdenzelzheng | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: Claude Fable, World Models, Unit Tests, GPT-6, VizDoom. | None identified | Visible primary text |
+| 149 | @undefinedKi | Nine AI engineering concepts covering knowledge, context, and agent workflows. | None identified | Verified expansion |
+| 150 | @0xSubarru | Pull-request approval policies using YAML and automated review; preserve human approval for sensitive changes. | None identified | Verified expansion |
+| 151 | @rubenhassid | Beginner-oriented Claude Code usage guide and skills directory; recommendations not independently verified. | None identified | Verified expansion |
+| 152 | @27_bishal | Hugging Face video-generation model discussion; exact model destination shortened and availability unverified. | None identified | Verified expansion |
+| 153 | @Ai_With_shakhi | Five AI tools for voice agents, workflow automation, chatbots, productivity, and research. | None identified | Verified expansion |
+| 154 | @OpenBMB | OpenBMB MiniCPM5-15B-A2.5B on-device agent model announcement; upstream repository identified, benchmark claims unverified. | [OpenBMB/MiniCPM](https://github.com/benyamin-persia/MiniCPM) | Verified expansion |
+| 155 | @soayeb_0x | Recursive Flint 1.1 tool-call reliability discussion; exact model card and benchmark need verification. | None identified | Verified expansion |
+| 156 | @LunarResearcher | Drex Max for screenshot-based browser-agent verification; availability and accuracy claims unverified. | None identified | Verified expansion |
+| 157 | @itsarcvale | Sentry and GitHub integration for error triage and draft fixes; use scoped permissions and test gates. | None identified | Verified expansion |
+| 158 | @kabumaru555 | Japanese-language post about Antigravity CLI in Google Colab; article link shortened. | None identified | Verified expansion |
+| 159 | @itsjdraven | Hosted free-model access claim; model identity, privacy, and price not verified. | None identified | Verified expansion |
+| 160 | @mojunel | Twenty-one Claude Code command suggestions; official documentation and availability need checking. | None identified | Verified expansion |
+| 161 | @hunterchi20 | Persian discussion of a GLM fine-tune for Chat LangChain using production traces. | None identified | Verified expansion |
+| 162 | @zdenzelzheng | AI-generated browser-game physics demonstration; primary text captured, media and performance not independently reviewed. | None identified | Visible primary text |
 | 163 | @AlmustyLabs | Topic: media generation and editing, learning and research, business and productivity; Named items: ComfyUI, InvokeAI, AUTOMATIC1111. | None identified | Verified expansion |
 | 164 | @Igor_Buinevici | Topic: agent orchestration and tool integration, learning and research; Named items: Thanks Rakesh Gohel, Enterprise Guide, Agent Systems, Agents Are Here, BCG. | None identified | Verified expansion |
 | 165 | @Vinay_bharambe | Topic: media generation and editing; Named items: HeyGen. | None identified | Verified expansion |
-| 166 | @RodmanAi | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: THE, CEO, ANTHROPIC, WAS, ASKED. | None identified | Verified expansion |
+| 166 | @RodmanAi | Repository review: anthropics/courses: Anthropic's educational courses; anthropics/prompt-eng-interactive-tutorial: Anthropic's Interactive Prompt Engineering Tutorial; dair-ai/Prompt-Engineering-Guide: 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.; karpathy/nn-zero-to-hero: Neural Networks: Zero to Hero; microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents. Check upstream setup and license. | [anthropics/courses](https://github.com/benyamin-persia/courses); [anthropics/prompt-eng-interactive-tutorial](https://github.com/benyamin-persia/prompt-eng-interactive-tutorial); [dair-ai/Prompt-Engineering-Guide](https://github.com/benyamin-persia/Prompt-Engineering-Guide); [karpathy/nn-zero-to-hero](https://github.com/benyamin-persia/nn-zero-to-hero); [microsoft/ai-agents-for-beginners](https://github.com/benyamin-persia/ai-agents-for-beginners); github.com/GoogleCloudPla... (unresolved); github.com/Shubhamsaboo/a... (unresolved); github.com/anthropics/ant... (unresolved); github.com/crewAIInc/crew... (unresolved); github.com/microsoft/auto... (unresolved); github.com/microsoft/gene... (unresolved); github.com/openai/openai-... (unresolved) | Verified expansion |
 | 167 | @kinderlayer | Topic: AI-related discussion; Named items: Claude Fable, Claude Opus. | None identified | Verified expansion |
 | 168 | @Officially_Dev_ | Topic: AI-assisted software development, business and productivity; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
-| 169 | @nrqa__ | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: WHAT, THE, THIS, Claude Code. | None identified | Verified expansion |
+| 169 | @nrqa__ | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: WHAT, THE, THIS, Claude Code. | github.com/Asymptote-Labs... (unresolved) | Verified expansion |
 | 170 | @mayaislam_ai | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: SOMEONE, LEAKED, THE, PROMPT, THAT; Reported figures (unverified): 2 minutes. | None identified | Verified expansion |
 | 171 | @pixevel | Topic: agent orchestration and tool integration, business and productivity; Named items: ChatGPT, EEA. | None identified | Verified expansion |
 | 172 | @0xCodila | Topic: agent orchestration and tool integration; Named items: GOD, Andrej Karpathy, ULTIMATE, LLM, ASAP. | None identified | Verified expansion |
@@ -99,6 +99,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | anthropics/claude-cookbooks | [Fork](https://github.com/benyamin-persia/claude-cookbooks) | new |
 | anthropics/claude-plugins-official | [Fork](https://github.com/benyamin-persia/claude-plugins-official) | existing |
 | anthropics/claude-quickstarts | [Fork](https://github.com/benyamin-persia/claude-quickstarts) | existing |
+| anthropics/courses | [Fork](https://github.com/benyamin-persia/courses) | existing |
 | anthropics/knowledge-work-plugins | [Fork](https://github.com/benyamin-persia/knowledge-work-plugins) | existing |
 | anthropics/launch-your-agent | [Fork](https://github.com/benyamin-persia/launch-your-agent) | existing |
 | anthropics/prompt-eng-interactive-tutorial | [Fork](https://github.com/benyamin-persia/prompt-eng-interactive-tutorial) | existing |
@@ -114,6 +115,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | Comfy-Org/ComfyUI | [Fork](https://github.com/benyamin-persia/ComfyUI) | existing |
 | crewAIInc/crewAI | [Fork](https://github.com/benyamin-persia/crewAI) | existing |
 | cytostack/openwolf | [Fork](https://github.com/benyamin-persia/openwolf) | new |
+| dair-ai/Prompt-Engineering-Guide | [Fork](https://github.com/benyamin-persia/Prompt-Engineering-Guide) | existing |
 | danielgatis/rembg | [Fork](https://github.com/benyamin-persia/rembg) | existing |
 | datadrivenconstruction/OpenConstructionDesign | [Fork](https://github.com/benyamin-persia/OpenConstructionDesign) | new |
 | dgtlmoon/changedetection.io | [Fork](https://github.com/benyamin-persia/changedetection.io) | new |
@@ -138,6 +140,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | hledgerorg/hledger | [Fork](https://github.com/benyamin-persia/hledger) | new |
 | invoiceninja/invoiceninja | [Fork](https://github.com/benyamin-persia/invoiceninja) | new |
 | InvoiceShelf/InvoiceShelf | [Fork](https://github.com/benyamin-persia/InvoiceShelf) | new |
+| karpathy/nn-zero-to-hero | [Fork](https://github.com/benyamin-persia/nn-zero-to-hero) | new |
 | kimai/kimai | [Fork](https://github.com/benyamin-persia/kimai) | new |
 | ladybug-tools/ladybug | [Fork](https://github.com/benyamin-persia/ladybug) | new |
 | langchain-ai/langgraph | [Fork](https://github.com/benyamin-persia/langgraph) | existing |
@@ -150,6 +153,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | LTplus-AG/ifc-lite | [Fork](https://github.com/benyamin-persia/ifc-lite) | new |
 | manycore-research/SpatialLM | [Fork](https://github.com/benyamin-persia/SpatialLM) | new |
 | mhyrr/sketchup-mcp | [Fork](https://github.com/benyamin-persia/sketchup-mcp) | new |
+| microsoft/ai-agents-for-beginners | [Fork](https://github.com/benyamin-persia/ai-agents-for-beginners) | existing |
 | microsoft/autogen | [Fork](https://github.com/benyamin-persia/autogen) | existing |
 | microsoft/playwright-mcp | [Fork](https://github.com/benyamin-persia/playwright-mcp) | existing |
 | modelcontextprotocol/servers | [Fork](https://github.com/benyamin-persia/servers) | existing |
@@ -188,4 +192,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 36.
+Pending post reviews or unresolved repository operations: 14.
