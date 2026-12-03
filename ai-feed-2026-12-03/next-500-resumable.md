@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 155 / 500. Verified repository operations: 108.
+Accepted unique text records: 163 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -160,6 +160,14 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 253 | @suri_washere | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
 | 254 | @Truthtellerftm | Topic: AI-related discussion; Named items: Israeli Harpy. | None identified | Verified expansion |
 | 255 | @MarioNawfal | Topic: AI-related discussion; Named items: Treasury Secretary Scott Bessent, Operation Economic Outcast, The President, EricLDaugh. | None identified | Verified expansion |
+| 256 | Behnam Ben Taleblu بهنام بن طالب لو | Topic: AI-assisted software development; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 257 | Aprajita Nafs Nefes 🦋 Ancient Believer | Topic: AI-related discussion; Named items: COLLAPSE, THE, MYTH, INVINCIBLE, AMERICAN. | None identified | Verified expansion |
+| 258 | @DavidMKeyes | Topic: AI-related discussion; Named items: If Iran, Lechtiz Dayen, As Mojtaba. | None identified | Verified expansion |
+| 259 | @Iran_Army_Stan | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 260 | @Iran_War24 | Topic: AI-related discussion; Named items: An American, Fearing Iran, No American. | None identified | Visible primary text |
+| 261 | @DarkSignalQ | Topic: AI-related discussion; Named items: BREAKING, This Iranian Sky News, FAREWELL, MESSAGE, Ayatollah Khamenei. | None identified | Verified expansion |
+| 262 | @TrumpArmy47 | Topic: AI-related discussion; Named items: BREAKING, PRESIDENT, TRUMP, SENDS, NATION-ENDING. | None identified | Verified expansion |
+| 263 | @realMaalouf | Topic: AI-related discussion; Named items: The Shah, Imperial Lion. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -275,4 +283,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 15.
+Pending post reviews or unresolved repository operations: 18.
