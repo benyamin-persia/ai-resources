@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 124 / 500. Verified repository operations: 108.
+Accepted unique text records: 128 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -129,6 +129,10 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 222 | @rkmtimes | Topic: AI-related discussion; Named items: UPDATE, The U., Operation Economic Outcast. | None identified | Verified expansion |
 | 223 | 🧚🏻‍♀️🇮🇷🇺🇸🦜Persian Menace | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 224 | The Washington Post | Topic: AI-related discussion; Named items: Persian Gulf. | None identified | Visible primary text |
+| 225 | @H_Arya1 | Topic: AI-related discussion; Named items: IraniansStandWithBIBI; Media not independently evaluated. | None identified | Visible primary text |
+| 226 | Sulaiman Ahmed | Topic: AI-related discussion; Named items: IRAN, WINNING. | None identified | Visible primary text |
+| 227 | Reza Rahemi 🦁🦅 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 228 | Daily Iran News | Topic: AI-related discussion; Named items: BREAKING, IRAN, HUNTING, TRUMP, AND. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -244,4 +248,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 19.
+Pending post reviews or unresolved repository operations: 17.
