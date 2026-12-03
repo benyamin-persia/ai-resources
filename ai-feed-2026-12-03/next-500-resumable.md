@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 281 / 500. Verified repository operations: 121.
+Accepted unique text records: 282 / 500. Verified repository operations: 121.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -201,7 +201,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 294 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: RTX, Pushes Qwen3.8-, Concurrent Sessions, NVIDIA, VRAM; Reported figures (unverified): 27B, 035 Tokens/s, 24GB, 035 tokens/s. | None identified | Verified expansion |
 | 295 | @yxl44 | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: GitHub, ChatGPT, Claude Code, CLI, Vibe Coding. | github.com/sindresorhus/a... (unresolved) | Verified expansion |
 | 296 | @wfg8888 | Topic: local model inference, AI-assisted software development; Named items: GPU, AirLLM, GitHub, VRAM, Hugging Face; Reported figures (unverified): 4GB, 70B, 405B, 8GB. | None identified | Verified expansion |
-| 297 | @Huahuazo | Repository review: apify/crawlee: Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for; scrapy/scrapy: Scrapy, a fast high-level web crawling & scraping framework for Python.. Check upstream setup and license. | [apify/crawlee](https://github.com/benyamin-persia/crawlee); [scrapy/scrapy](https://github.com/benyamin-persia/scrapy); Discovery retry: r help, please include the request ID A5F0:6DC43:1515811:423DE3C:6B11DF8A and timestamp 2026-12-03 21:30:50 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
+| 297 | @Huahuazo | Repository review: apify/crawlee: Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for; scrapy/scrapy: Scrapy, a fast high-level web crawling & scraping framework for Python.. Check upstream setup and license. | [apify/crawlee](https://github.com/benyamin-persia/crawlee); [scrapy/scrapy](https://github.com/benyamin-persia/scrapy); github.com/D4Vinci/Scrapl... (unresolved); github.com/Genymobile/scr... (unresolved); github.com/alirezamika/au... (unresolved); github.com/browser-use/br... (unresolved); github.com/firecrawl/fire... (unresolved); github.com/microsoft/mark... (unresolved); github.com/unclecode/craw... (unresolved) | Verified expansion |
 | 298 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: Alibaba Is Preparing, Release Qwen4-, Hugging Face Transformers, With Qwen4-, Is Getting Closer; Reported figures (unverified): 27B. | None identified | Verified expansion |
 | 299 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: A3B, RTX, Can It Replace Ornith-1.5, NVIDIA, VRAM; Reported figures (unverified): 35B, 50 Tokens/s, 12GB, 50 tokens/s. | None identified | Verified expansion |
 | 300 | @cabbitar | Repository review: 2akouwu/reverify: Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Ground; Dryxio/reagent: Reconstruct and validate C/C++ code from compiled programs with AI.; bethington/ghidra-mcp: Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforceme; vgrichina/re-skill: Claude Code skill for reverse engineering retro games — disassemble, annotate, extract assets, web port. Check upstream setup and license. | [2akouwu/reverify](https://github.com/benyamin-persia/reverify); [Dryxio/reagent](https://github.com/benyamin-persia/reagent); [bethington/ghidra-mcp](https://github.com/benyamin-persia/ghidra-mcp); [vgrichina/re-skill](https://github.com/benyamin-persia/re-skill); github.com/HexRaysSA/ida-... (unresolved); github.com/P4nda0s/revers... (unresolved); github.com/SimoneAvogadro... (unresolved); github.com/vmoranv/jshook... (unresolved); github.com/zhaoxuya520/re... (unresolved) | Verified expansion |
@@ -286,6 +286,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 379 | @danheld | Topic: AI-assisted software development; Named items: BREAKING. | None identified | Verified expansion |
 | 380 | @coinbureau | Topic: business and productivity; Named items: JUST, ECB, HIKE, Treasury Secretary Scott Bessent, On Dec. | None identified | Verified expansion |
 | 381 | @TheBlockCo | Topic: AI-related discussion; Named items: THE, BLOCK, BTC; Media not independently evaluated. | None identified | Verified expansion |
+| 382 | @RaoulGMI | Topic: AI-related discussion; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -414,4 +415,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 22.
+Pending post reviews or unresolved repository operations: 21.
