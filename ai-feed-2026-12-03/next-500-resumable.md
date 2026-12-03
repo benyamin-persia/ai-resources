@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 260 / 500. Verified repository operations: 121.
+Accepted unique text records: 266 / 500. Verified repository operations: 121.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -265,6 +265,12 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 358 | Sulaiman Ahmed | Topic: AI-related discussion; Named items: BREAKING, NVIDIA, CEO, JENSEN, HUANG; Media not independently evaluated. | None identified | Verified expansion |
 | 359 | @RayDalio | Topic: AI-related discussion; Named items: RayDalio, PersonalDiscovery, LifeChoices. | None identified | Verified expansion |
 | 360 | @Cointelegraph | Topic: learning and research; Named items: TODAY, CoinMarketCap, AliceCrypto3, Will Bitcoin; Media not independently evaluated. | None identified | Verified expansion |
+| 361 | @majidshahrokh92 | Topic: AI-related discussion; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Visible primary text |
+| 362 | @esnazy62 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 363 | @esnazy62 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 364 | @CryptoHayes | Topic: AI-related discussion; Named items: FREE, FLOP, API, NOT. | None identified | Verified expansion |
+| 365 | @CoinDesk | Topic: learning and research; Named items: Electric Capital, Avichal Garg, RebeccaRettig1, CoinDesk, Policy Protocol. | None identified | Verified expansion |
+| 366 | @elonmusk | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 
 ## Repository inventory
 
@@ -393,4 +399,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 20.
+Pending post reviews or unresolved repository operations: 23.
