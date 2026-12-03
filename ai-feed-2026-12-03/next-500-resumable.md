@@ -87,7 +87,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 180 | @xuxiaoxiao666 | Topic: agent orchestration and tool integration, learning and research; Named items: Cua Driver, MCP. | None identified | Verified expansion |
 | 181 | @sefiddev | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 182 | @HuggingModels | Topic: local model inference, media generation and editing; Named items: Meet Parakeet Ultra, TDT, GGUF. | None identified | Visible primary text |
-| 183 | @EthanLinAI | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: SDK, DevTools. | github.com/daytonaio/dayt... (unresolved) | Verified expansion |
+| 183 | @EthanLinAI | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: SDK, DevTools. | Discovery retry: r help, please include the request ID D5E0:2AA2A4:7626D4:16F0E3E:6B11C38A and timestamp 2026-12-03 19:31:22 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
 | 184 | @heyalexmoore | Topic: AI-related discussion; Named items: BREAKING, Premium Logo. | None identified | Visible primary text |
 | 185 | Elyra Future Tech | Topic: media generation and editing, learning and research; Named items: YouTube. | None identified | Verified expansion |
 | 186 | @kalipusitkk | Repository review: luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT. Check upstream setup and license. | [luka0x12/Lyra](https://github.com/benyamin-persia/Lyra) | Verified expansion |
