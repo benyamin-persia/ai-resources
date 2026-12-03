@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 141 / 500. Verified repository operations: 108.
+Accepted unique text records: 147 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -146,6 +146,12 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 239 | @aitakst | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 240 | @iranarmy0 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 241 | @rkmtimes | Topic: AI-related discussion; Named items: ANALYSIS, THAAD, Iron Dome, Silent Hunter, Iron Beam. | None identified | Verified expansion |
+| 242 | @Truthtellerftm | Topic: AI-related discussion; Named items: New York Times, DRONES, Gray Eagle, TPS-59, SOH. | None identified | Verified expansion |
+| 243 | @ShaykhSulaiman | Topic: AI-related discussion; Named items: BREAKING, IRAN, EMERGENCY, STATEMENT, WILL. | None identified | Visible primary text |
+| 244 | Diego Palmar 🇻🇪🙏🏻🇮🇷 Diako Nima Kian | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 245 | @JustAnIranianIr | Topic: AI-related discussion; Named items: PEACE, DEMOCRACY, WOMEN, FREEDOM, INNOVATION. | None identified | Verified expansion |
+| 246 | @rkmtimes | Topic: AI-related discussion; Named items: INITIAL, REPORT, The U., LUCAS. | None identified | Verified expansion |
+| 247 | Commentary: JD Vance leaks | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 
 ## Repository inventory
 
@@ -261,4 +267,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 15.
+Pending post reviews or unresolved repository operations: 16.
