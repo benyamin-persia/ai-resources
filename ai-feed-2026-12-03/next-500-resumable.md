@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 100 / 500. Verified repository operations: 105.
+Accepted unique text records: 103 / 500. Verified repository operations: 105.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -105,6 +105,9 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 198 | Soroush Moosapour | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
 | 199 | @Tec_Nexven | Topic: AI-assisted software development, media generation and editing, learning and research; Named items: FAST, ChatGPT, ElevenLabs, NotebookLM, HeyGen. | None identified | Verified expansion |
 | 200 | @0xchromium | Topic: agent orchestration and tool integration, learning and research; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 201 | @rio_in_ai | Topic: AI-related discussion; Named items: BREAKING, LinkedIn. | None identified | Verified expansion |
+| 202 | @GoogleAIStudio | Topic: AI-related discussion; Named items: API. | None identified | Visible primary text |
+| 203 | @rvaniaaaa | Topic: AI-assisted software development; Named items: WhatsApp, OpenClaw, ClawHub, Claude Opus, API. | github.com/openclaw/openc... (unresolved) | Verified expansion |
 
 ## Repository inventory
 
@@ -217,4 +220,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 12.
+Pending post reviews or unresolved repository operations: 13.
