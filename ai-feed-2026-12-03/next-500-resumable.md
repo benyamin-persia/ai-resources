@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 78 / 500. Verified repository operations: 102.
+Accepted unique text records: 78 / 500. Verified repository operations: 104.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -79,7 +79,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 172 | @0xCodila | Topic: agent orchestration and tool integration; Named items: GOD, Andrej Karpathy, ULTIMATE, LLM, ASAP. | None identified | Verified expansion |
 | 173 | @maysamlotfi | Topic: AI-related discussion; Named items: Kimi K3.1 Pro, Amazon Ergo. | None identified | Verified expansion |
 | 174 | @Flandermaxx | Topic: media generation and editing; Named items: WHOEVER, WROTE, THIS, ONE-LINE, PROMPT. | None identified | Verified expansion |
-| 175 | @Sprytixl | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GitHub, MCP, E2B; Reported figures (unverified): 10 repos. | Discovery retry: Command '['gh', 'api', '-X', 'GET', 'search/repositories', '-f', 'q=user:github github- in:name', '--jq', '.items[].full_name']' timed out after 35 seconds (unresolved) | Verified expansion |
+| 175 | @Sprytixl | Repository review: e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents.; google/adk-go: An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.; mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.. Check upstream setup and license. | [e2b-dev/E2B](https://github.com/benyamin-persia/E2B); [google/adk-go](https://github.com/benyamin-persia/adk-go); [mem0ai/mem0](https://github.com/benyamin-persia/mem0); github.com/browser-use/br... (unresolved); github.com/github/github-... (unresolved); github.com/google-gemini (unresolved); github.com/google-github-... (unresolved); github.com/langchain-ai/l... (unresolved); github.com/microsoft/play... (unresolved); github.com/modelcontextpr... (unresolved) | Verified expansion |
 | 176 | @FoxNews | Topic: AI-related discussion; Named items: NASA, Jonathan Serrie, Fox News Live. | None identified | Visible primary text |
 | 177 | @AmirStillAlive | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 178 | Nauczymy Cię AI | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: PROS, OpenAI, Google Workspace, GPT, GPT-6.2. | None identified | Verified expansion |
@@ -133,6 +133,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | ghostfolio/ghostfolio | [Fork](https://github.com/benyamin-persia/ghostfolio) | new |
 | github/github-mcp-server | [Fork](https://github.com/benyamin-persia/github-mcp-server) | new |
 | google-gemini/gemini-cli | [Fork](https://github.com/benyamin-persia/gemini-cli) | existing |
+| google/adk-go | [Fork](https://github.com/benyamin-persia/adk-go) | new |
 | google/adk-python | [Fork](https://github.com/benyamin-persia/adk-python) | existing |
 | googleapis/mcp-toolbox | [Fork](https://github.com/benyamin-persia/mcp-toolbox) | existing |
 | heydamir/unslop | [Fork](https://github.com/benyamin-persia/unslop) | new |
@@ -152,6 +153,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | LottieFiles/motion-design-skill | [Fork](https://github.com/benyamin-persia/motion-design-skill) | existing |
 | LTplus-AG/ifc-lite | [Fork](https://github.com/benyamin-persia/ifc-lite) | new |
 | manycore-research/SpatialLM | [Fork](https://github.com/benyamin-persia/SpatialLM) | new |
+| mem0ai/mem0 | [Fork](https://github.com/benyamin-persia/mem0) | existing |
 | mhyrr/sketchup-mcp | [Fork](https://github.com/benyamin-persia/sketchup-mcp) | new |
 | microsoft/ai-agents-for-beginners | [Fork](https://github.com/benyamin-persia/ai-agents-for-beginners) | existing |
 | microsoft/autogen | [Fork](https://github.com/benyamin-persia/autogen) | existing |
