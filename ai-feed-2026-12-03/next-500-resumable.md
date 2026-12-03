@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 111 / 500. Verified repository operations: 108.
+Accepted unique text records: 113 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -79,7 +79,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 172 | @0xCodila | Topic: agent orchestration and tool integration; Named items: GOD, Andrej Karpathy, ULTIMATE, LLM, ASAP. | None identified | Verified expansion |
 | 173 | @maysamlotfi | Topic: AI-related discussion; Named items: Kimi K3.1 Pro, Amazon Ergo. | None identified | Verified expansion |
 | 174 | @Flandermaxx | Topic: media generation and editing; Named items: WHOEVER, WROTE, THIS, ONE-LINE, PROMPT. | None identified | Verified expansion |
-| 175 | @Sprytixl | Repository review: e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents.; google/adk-go: An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.; mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.. Check upstream setup and license. | [e2b-dev/E2B](https://github.com/benyamin-persia/E2B); [google/adk-go](https://github.com/benyamin-persia/adk-go); [mem0ai/mem0](https://github.com/benyamin-persia/mem0); Discovery retry: r help, please include the request ID 9C6A:37A0AE:7D9BEC:18A5E52:6B11C4C2 and timestamp 2026-12-03 19:36:35 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
+| 175 | @Sprytixl | Repository review: e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents.; google/adk-go: An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.; mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.. Check upstream setup and license. | [e2b-dev/E2B](https://github.com/benyamin-persia/E2B); [google/adk-go](https://github.com/benyamin-persia/adk-go); [mem0ai/mem0](https://github.com/benyamin-persia/mem0); github.com/browser-use/br... (unresolved); github.com/github/github-... (unresolved); github.com/google-gemini (unresolved); github.com/google-github-... (unresolved); github.com/langchain-ai/l... (unresolved); github.com/microsoft/play... (unresolved); github.com/modelcontextpr... (unresolved) | Verified expansion |
 | 176 | @FoxNews | Topic: AI-related discussion; Named items: NASA, Jonathan Serrie, Fox News Live. | None identified | Visible primary text |
 | 177 | @AmirStillAlive | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 178 | Nauczymy Cię AI | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: PROS, OpenAI, Google Workspace, GPT, GPT-6.2. | None identified | Verified expansion |
@@ -116,6 +116,8 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 209 | @ToPassTheTimee | Repository review: mocasus/unprompted: Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate . Check upstream setup and license. | [mocasus/unprompted](https://github.com/benyamin-persia/unprompted) | Verified expansion |
 | 210 | @Oluwaphilemon1 | Topic: local model inference, AI-assisted software development; Named items: RTX, The Trick Is Making, GPU, Compute Less, NVIDIA; Reported figures (unverified): 27B, 381 Tokens/s, 24GB, 381 tokens/s. | None identified | Verified expansion |
 | 211 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: PrismML, Apple Silicon; Reported figures (unverified): 27B, 55.6GB, 5.9GB. | None identified | Verified expansion |
+| 212 | @Oluwaphilemon1 | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: Recurrent Architecture With Just, Extra Parameters, LiveCodeBench, AIME, Original Qwen3.8-; Reported figures (unverified): 27B. | None identified | Verified expansion |
+| 213 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: A3B, GitHub, MoE, AMD, MI355X; Reported figures (unverified): 35B, 3B. | None identified | Verified expansion |
 
 ## Repository inventory
 
