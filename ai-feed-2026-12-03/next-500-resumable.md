@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 279 / 500. Verified repository operations: 121.
+Accepted unique text records: 281 / 500. Verified repository operations: 121.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -109,7 +109,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 202 | @GoogleAIStudio | Topic: AI-related discussion; Named items: API. | None identified | Visible primary text |
 | 203 | @rvaniaaaa | Topic: AI-assisted software development; Named items: WhatsApp, OpenClaw, ClawHub, Claude Opus, API. | github.com/openclaw/openc... (unresolved) | Verified expansion |
 | 204 | José Siles \| AI \| Data | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: FROM, NOW, RUNS, YOUR, PROGRAMS. | Repository link mentioned in replies; not recovered (unresolved) | Verified expansion |
-| 205 | taghi molavi تقی مولوی | Repository review: SamurAIGPT/llm-wiki-agent: A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and m; cytostack/openwolf: Portable project memory across Claude Code, Codex and OpenCode, plus token accounting measured from harness transcripts. Local file I/O, no ; letta-ai/letta: Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.; tmolavi/tm-second-brain: Open-Source, Model-Agnostic, Local-First Memory & Knowledge Infrastructure for AI Agents.; vshulcz/deja-vu: Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff.. Check upstream setup and license. | [SamurAIGPT/llm-wiki-agent](https://github.com/benyamin-persia/llm-wiki-agent); [cytostack/openwolf](https://github.com/benyamin-persia/openwolf); [letta-ai/letta](https://github.com/benyamin-persia/letta); [tmolavi/tm-second-brain](https://github.com/benyamin-persia/tm-second-brain); [vshulcz/deja-vu](https://github.com/benyamin-persia/deja-vu); github.com/AgriciDaniel/c... (unresolved); github.com/doobidoo/mcp-m... (unresolved); github.com/simonw/claude-... (unresolved); github.com/tmolavi/molavi... (unresolved) | Verified expansion |
+| 205 | taghi molavi تقی مولوی | Repository review: SamurAIGPT/llm-wiki-agent: A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and m; cytostack/openwolf: Portable project memory across Claude Code, Codex and OpenCode, plus token accounting measured from harness transcripts. Local file I/O, no ; letta-ai/letta: Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.; tmolavi/tm-second-brain: Open-Source, Model-Agnostic, Local-First Memory & Knowledge Infrastructure for AI Agents.; vshulcz/deja-vu: Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff.. Check upstream setup and license. | [SamurAIGPT/llm-wiki-agent](https://github.com/benyamin-persia/llm-wiki-agent); [cytostack/openwolf](https://github.com/benyamin-persia/openwolf); [letta-ai/letta](https://github.com/benyamin-persia/letta); [tmolavi/tm-second-brain](https://github.com/benyamin-persia/tm-second-brain); [vshulcz/deja-vu](https://github.com/benyamin-persia/deja-vu); Discovery retry: or help, please include the request ID C382:CCC2:16028A7:44647E1:6B11E037 and timestamp 2026-12-03 21:33:43 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
 | 206 | @NaTanail_ohdm | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 207 | @Oluwaphilemon1 | Topic: local model inference; Named items: Run Qwen3.8-, GPU, NVIDIA, Open Set Labs, PrismML; Reported figures (unverified): 27B, 20 Tokens/s, 8GB, 20 tokens/s. | None identified | Verified expansion |
 | 208 | @CY160909 | Repository review: BaratiLab/mechanical-engineering-skills: 32 agent skills for mechanical engineering design, analysis and manufacturing (19 from Barati Farimani Lab papers). Install: npx skills add . Check upstream setup and license. | [BaratiLab/mechanical-engineering-skills](https://github.com/benyamin-persia/mechanical-engineering-skills) | Verified expansion |
@@ -284,6 +284,8 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 377 | @TheBlockCo | Topic: AI-related discussion; Named items: THE, BLOCK, Twenty One Capital, BTC, CEO. | None identified | Verified expansion |
 | 378 | @TheBlockCo | Topic: AI-related discussion; Named items: THE, BLOCK, William Blair, Figure Technology, FIGR; Media not independently evaluated. | None identified | Verified expansion |
 | 379 | @danheld | Topic: AI-assisted software development; Named items: BREAKING. | None identified | Verified expansion |
+| 380 | @coinbureau | Topic: business and productivity; Named items: JUST, ECB, HIKE, Treasury Secretary Scott Bessent, On Dec. | None identified | Verified expansion |
+| 381 | @TheBlockCo | Topic: AI-related discussion; Named items: THE, BLOCK, BTC; Media not independently evaluated. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -412,4 +414,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 25.
+Pending post reviews or unresolved repository operations: 22.
