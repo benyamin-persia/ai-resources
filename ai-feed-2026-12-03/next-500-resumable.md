@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 96 / 500. Verified repository operations: 105.
+Accepted unique text records: 100 / 500. Verified repository operations: 105.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -101,6 +101,10 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 194 | @ai_gojo1 | Topic: agent orchestration and tool integration, AI-assisted software development, business and productivity; Named items: From Google Workspace, GitHub, CRM, IDE. | Repository link mentioned in replies; not recovered (unresolved) | Verified expansion |
 | 195 | @Ayzacoder | Topic: AI-assisted software development, media generation and editing, learning and research; Named items: Power Tools That Actually, Level You Up. | github.com/oxylabs/web-ap... (unresolved) | Verified expansion |
 | 196 | @kairinkk | Topic: agent orchestration and tool integration, learning and research; Named items: One Agent, Sequential Team, Loops With, Stop Rule, Graph Engineering; Reported figures (unverified): 64 minutes. | None identified | Verified expansion |
+| 197 | ramakrushna— e/acc | Topic: agent orchestration and tool integration; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 198 | Soroush Moosapour | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 199 | @Tec_Nexven | Topic: AI-assisted software development, media generation and editing, learning and research; Named items: FAST, ChatGPT, ElevenLabs, NotebookLM, HeyGen. | None identified | Verified expansion |
+| 200 | @0xchromium | Topic: agent orchestration and tool integration, learning and research; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
 
 ## Repository inventory
 
