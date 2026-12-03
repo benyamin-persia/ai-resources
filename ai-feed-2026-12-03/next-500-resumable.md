@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 273 / 500. Verified repository operations: 121.
+Accepted unique text records: 279 / 500. Verified repository operations: 121.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -278,6 +278,12 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 371 | @crtvTeknologist | Topic: AI-assisted software development; No specific technical artifact identified from the captured text; Media not independently evaluated. | github.com/finktheartist (unresolved) | Verified expansion |
 | 372 | @coinbureau | Topic: AI-related discussion; Named items: LATEST, COIN, CODE, RED, CEO; Media not independently evaluated. | None identified | Verified expansion |
 | 373 | Sulaiman Ahmed | Topic: AI-related discussion; Named items: JUST, PAKISTAN, SHEHBAZ, SHARIF, President Vladimir Putin; Media not independently evaluated. | None identified | Verified expansion |
+| 374 | Elizabeth Warren | Topic: AI-related discussion; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Verified expansion |
+| 375 | @TheBlockCo | Topic: learning and research; Named items: THE, STARTING, BLOCK, Research Michael Gutkin, Quantum Bitcoin. | None identified | Verified expansion |
+| 376 | @WuBlockchain | Topic: AI-assisted software development, learning and research; Named items: BNB, Chain Announces Post-, Quantum Security Roadmap, BEP-713, Targets Testnet Launch Around. | None identified | Verified expansion |
+| 377 | @TheBlockCo | Topic: AI-related discussion; Named items: THE, BLOCK, Twenty One Capital, BTC, CEO. | None identified | Verified expansion |
+| 378 | @TheBlockCo | Topic: AI-related discussion; Named items: THE, BLOCK, William Blair, Figure Technology, FIGR; Media not independently evaluated. | None identified | Verified expansion |
+| 379 | @danheld | Topic: AI-assisted software development; Named items: BREAKING. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -406,4 +412,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 22.
+Pending post reviews or unresolved repository operations: 25.
