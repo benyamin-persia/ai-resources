@@ -108,6 +108,7 @@ Also see [AI Agent Ecosystem: 19 GitHub Repositories](19-ai-agent-ecosystem/READ
 
 ## Model Behavior & Customization
 
+- [Inkling-2-Mini-Cyber-GGUF — HuggingModels](inkling-cyber-huggingmodels/README.md) — Hugging Face cyber/red-team model identified from the post image; includes model-card hardware and safety caveats. No GitHub repo was linked to fork.
 - [Heretic](heretic/README.md) — Training-free model modification project shared by DeepTechTR; includes the upstream and your fork.
 - [OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) — Abliteration research/toolkit linked by Sojal's DeepSeek model card; your individual fork is [OBLITERATUS](https://github.com/benyamin-persia/OBLITERATUS).
 - [Jailbreak Prompt Collection](model-jailbreak-prompts/README.md) — A GitHub collection of model-specific jailbreak prompts linked by Pengsonal and Anya; your fork already exists.
@@ -206,6 +207,7 @@ All 14 repositories from 0xnicc0's post, with upstreams and the individual forks
 
 ### Skill Libraries
 
+- [Find Skills — Jack Luo](find-skills-jackluo/README.md) — Catalogs Vercel's skill-search project with the individual fork named `skills-vercel-labs` to distinguish it from your unrelated existing `skills` forks.
 - [Claude Skills Library](https://skillsclau.de/) — Browse skills by job across areas such as marketing, sales, legal, finance, and HR. The site displayed 33,971 skills when checked on November 3, 2026; email sign-in is required to download. The [individual public skill index](skillsclau.de/README.md) lists all 2,519 detail pages from its public sitemap.
 
 ### Skill Evaluation
@@ -242,6 +244,7 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 
 ## AI Model Platforms
 
+- [Uzu + DFlash + Weaver — Avi Chawla](uzu-dflash-weaver-avichawla/README.md) — Local speculative-decoding post and quoted technical article, paired with your individually verified Uzu fork; benchmark claims are attributed and kept separate by setup.
 - [OpenSet Local / openset-llm — Maysam Lotfi](openset-llm-maysamlotfi/README.md) — Source post's local CPU inference comparison, paired with your individual upstream fork and a check of hardware and speed claims.
 - [LLM.OS — Qwen in a Browser Tab](browser-llm-os/README.md) — Tesseracted Labs' local WebAssembly demo, its Qwen/Unsloth model notes, and the individual fork results for its `llm.asm` and `unkernel` inspirations.
 - [llm.asm — Qwen3 Inference and Bare-Metal AI OS](llm-asm/README.md) — MIT-licensed x86-64 NASM projects for local Qwen inference, a bootable bare-metal OS, and Mini-GPT training; includes your newly created individual fork and a check of the post's benchmark claims.
