@@ -32,6 +32,7 @@ See the [workflow and handoff](WORKFLOW_AND_HANDOFF.md) for the project's purpos
 - [Let's Build an Agent from Scratch — Kam Lasater](https://www.youtube.com/watch?v=xzXdLRUyjUg)
 - [PhiloAgents — YouTube Playlist](https://www.youtube.com/playlist?list=PLacQJwuclt_sV-tfZmpT1Ov6jldHl30NR)
 - [Stanford CS329A: Self-Improving Agents](stanford-cs329a/README.md) — Nine lectures on test-time scaling, verification, feedback, planning, self-improvement, and agentic evaluations, plus a harness-engineering papers collection.
+- [Stanford CS329Z: Engineering AI Agents (Fall 2026)](stanford-cs329z/README.md) — Public course page with lecture materials, readings, and hands-on assignments covering agent engineering; all three GitHub code/assignment repositories linked from the course site are paired with your individually verified forks.
 
 ## Repositories
 
