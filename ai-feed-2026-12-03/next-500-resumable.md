@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 107 / 500. Verified repository operations: 106.
+Accepted unique text records: 108 / 500. Verified repository operations: 106.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -112,6 +112,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 205 | taghi molavi تقی مولوی | Repository review: SamurAIGPT/llm-wiki-agent: A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and m; cytostack/openwolf: Portable project memory across Claude Code, Codex and OpenCode, plus token accounting measured from harness transcripts. Local file I/O, no ; letta-ai/letta: Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.; tmolavi/tm-second-brain: Open-Source, Model-Agnostic, Local-First Memory & Knowledge Infrastructure for AI Agents.; vshulcz/deja-vu: Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff.. Check upstream setup and license. | [SamurAIGPT/llm-wiki-agent](https://github.com/benyamin-persia/llm-wiki-agent); [cytostack/openwolf](https://github.com/benyamin-persia/openwolf); [letta-ai/letta](https://github.com/benyamin-persia/letta); [tmolavi/tm-second-brain](https://github.com/benyamin-persia/tm-second-brain); [vshulcz/deja-vu](https://github.com/benyamin-persia/deja-vu); Discovery retry: r help, please include the request ID 888E:2400B7:7466B7:16BA451:6B11C28F and timestamp 2026-12-03 19:27:11 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
 | 206 | @NaTanail_ohdm | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 207 | @Oluwaphilemon1 | Topic: local model inference; Named items: Run Qwen3.8-, GPU, NVIDIA, Open Set Labs, PrismML; Reported figures (unverified): 27B, 20 Tokens/s, 8GB, 20 tokens/s. | None identified | Verified expansion |
+| 208 | @CY160909 | Topic: AI-assisted software development; Named items: Carnegie Mellon University, Mechanical Engineering Skills, CAD, STL, DIY. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -225,4 +226,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 15.
+Pending post reviews or unresolved repository operations: 16.
