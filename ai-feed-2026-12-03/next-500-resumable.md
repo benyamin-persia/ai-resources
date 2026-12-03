@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 113 / 500. Verified repository operations: 108.
+Accepted unique text records: 120 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -118,6 +118,13 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 211 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: PrismML, Apple Silicon; Reported figures (unverified): 27B, 55.6GB, 5.9GB. | None identified | Verified expansion |
 | 212 | @Oluwaphilemon1 | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: Recurrent Architecture With Just, Extra Parameters, LiveCodeBench, AIME, Original Qwen3.8-; Reported figures (unverified): 27B. | None identified | Verified expansion |
 | 213 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: A3B, GitHub, MoE, AMD, MI355X; Reported figures (unverified): 35B, 3B. | None identified | Verified expansion |
+| 214 | @MollyCloseBy | Topic: AI-related discussion; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Visible primary text |
+| 215 | @idcidkstfu | Topic: AI-related discussion; Named items: YOU. | None identified | Visible primary text |
+| 216 | @NFreeIran2022 | Topic: AI-related discussion; Named items: White House, Would Netanyahu, If Israel. | None identified | Verified expansion |
+| 217 | @JohnnyNash77 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 218 | Sulaiman Ahmed | Topic: AI-related discussion; Named items: The Islamic Republic, Islamic Republic, Persian Gulf, United Nations Charter, These U.. | None identified | Verified expansion |
+| 219 | @RyLiberty | Topic: AI-related discussion; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Visible primary text |
+| 220 | @footballfanie | Topic: AI-related discussion; Named items: The Azeri. | None identified | Visible primary text |
 
 ## Repository inventory
 
@@ -233,4 +240,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 15.
+Pending post reviews or unresolved repository operations: 17.
