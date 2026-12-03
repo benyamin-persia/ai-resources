@@ -1,8 +1,8 @@
 # Next 500 X AI posts — checkpoint
 
-AI-tab evidence recorded: 3 records. Earlier records: 282; their tab provenance is not independently verified.
+AI-tab evidence recorded: 6 records. Earlier records: 282; their tab provenance is not independently verified.
 
-Accepted unique text records: 285 / 500. Verified repository operations: 122.
+Accepted unique text records: 288 / 500. Verified repository operations: 122.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -292,6 +292,9 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 383 | @bebuu_ai | Topic: local model inference, AI-assisted software development; Named items: DeepSeek, Apple Silicon Macs, A3B, MTP, RAM; Reported figures (unverified): 35B, 64GB, 57.1GB, 41.4GB. | None identified | Verified expansion |
 | 384 | @Grirku | Topic: AI-assisted software development; Named items: STOP, RUNNING, OPUS, EVERY, CKING. | None identified | Verified expansion |
 | 385 | @TiagerBao | Repository review: multica-ai/andrej-karpathy-skills: A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.. Check upstream setup and license. | [multica-ai/andrej-karpathy-skills](https://github.com/benyamin-persia/andrej-karpathy-skills) | Verified expansion |
+| 386 | @CNET | Topic: AI-related discussion; Named items: CNET. | None identified | Visible primary text |
+| 387 | @shaundevan_ | Topic: business and productivity; Named items: CEO, Jensen Huang, CXO. | None identified | Verified expansion |
+| 388 | @chatgptricks | Topic: AI-assisted software development, media generation and editing; Named items: GitHub, VibeVoice-ASR, MIT. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -421,4 +424,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 21.
+Pending post reviews or unresolved repository operations: 22.
