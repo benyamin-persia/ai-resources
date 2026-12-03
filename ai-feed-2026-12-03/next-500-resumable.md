@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 243 / 500. Verified repository operations: 121.
+Accepted unique text records: 246 / 500. Verified repository operations: 121.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -248,6 +248,9 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 341 | @cz_binance | Topic: agent orchestration and tool integration, learning and research; Named items: NSA, CISA. | None identified | Verified expansion |
 | 342 | @coinbureau | Topic: AI-related discussion; Named items: NVIDIA, CEO, Jensen Huang, United States; Media not independently evaluated. | None identified | Verified expansion |
 | 343 | @rkmtimes | Topic: AI-related discussion; Named items: BIG, ANALYSIS, ASIC; Reported figures (unverified): 200B; Media not independently evaluated. | None identified | Verified expansion |
+| 344 | @Bitwise | Topic: AI-assisted software development, learning and research; Named items: On Wednesday, ECC, RSA. | None identified | Verified expansion |
+| 345 | @cz_binance | Topic: AI-related discussion; Named items: FUD, PQC, TradFi. | None identified | Verified expansion |
+| 346 | @TheBlockCo | Topic: AI-assisted software development; Named items: THE, STARTING, BLOCK, MARA, Isabel Foxen Duke. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -376,4 +379,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 24.
+Pending post reviews or unresolved repository operations: 22.
