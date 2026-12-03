@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 74 / 500. Verified repository operations: 98.
+Accepted unique text records: 78 / 500. Verified repository operations: 98.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -41,18 +41,18 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 134 | @0xGenAi | Grok Bot integrations for small-business applications and delegated workflows; access and subscription claims unverified. | None identified | Verified expansion |
 | 135 | @Mr_Buzzoni | Claude Code to Gemini workspace migration concept; review exported configuration for secrets before moving it. | None identified | Verified expansion |
 | 136 | @The_techAI | Seed Audio dialogue, ambience, and music generation with separate editing tracks. | None identified | Visible primary text |
-| 137 | @ItsRealAhmad_x | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
-| 138 | @RezaShirazi_com | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
-| 139 | @0xCarrera | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GitHub, HyperFrames, After Effects, MCP, ComfyUI. | None identified | Verified expansion |
-| 140 | @RealMarvelX | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: Claude Code, GitHub, CAD, FLOOR, PLANS. | None identified | Verified expansion |
-| 141 | Dr. Iman Samizadeh 🇮🇷 | Topic: AI-related discussion; Named items: ClaudeCode. | None identified | Verified expansion |
-| 142 | @0xnicc0 | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GitHub, Remotion Skills, LottieFiles, HyperFrames, HTML. | None identified | Verified expansion |
-| 143 | @david263146 | Topic: AI-related discussion; Named items: PAID, FREE, Apple Music, ChatGPT; Media not independently evaluated. | None identified | Verified expansion |
-| 144 | @e_opore | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: Modern Backend Engineering, PHASE, PROGRAMMING, FUNDAMENTALS, Core Programming. | None identified | Verified expansion |
-| 145 | Peyman Mohammadian | Topic: agent orchestration and tool integration; Named items: MCP; Media not independently evaluated. | None identified | Verified expansion |
-| 146 | @GauravGoyalAI | Topic: AI-assisted software development, learning and research; Named items: LEARN, FOR, FREE, PART, BUILD. | None identified | Verified expansion |
-| 147 | @leonParkercoder | Topic: AI-assisted software development, learning and research; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
-| 148 | @claudeai | Topic: AI-related discussion; Named items: Apple Watch. Start; Media not independently evaluated. | None identified | Visible primary text |
+| 137 | @ItsRealAhmad_x | Persian post about testing alternative AI agents for cost, token usage, and user interface; no verified repository. | None identified | Visible primary text |
+| 138 | @RezaShirazi_com | Persian commentary about the continued importance of technical knowledge and experience in AI-assisted work. | None identified | Visible primary text |
+| 139 | @0xCarrera | Fifteen named repositories for code-driven motion graphics, design, 3D, image processing, and video generation. | [Comfy-Org/ComfyUI](https://github.com/benyamin-persia/ComfyUI); [Nutlope/hallmark](https://github.com/benyamin-persia/hallmark); [Vincentwei1021/mg-styles-15](https://github.com/benyamin-persia/mg-styles-15); [ahujasid/mcp-for-blender](https://github.com/benyamin-persia/mcp-for-blender); [airbnb/lottie-web](https://github.com/benyamin-persia/lottie-web); [alexgreensh/anidoodle](https://github.com/benyamin-persia/anidoodle); [danielgatis/rembg](https://github.com/benyamin-persia/rembg); [excalidraw/excalidraw](https://github.com/benyamin-persia/excalidraw); [heydamir/unslop](https://github.com/benyamin-persia/unslop); [heygen-com/hyperframes](https://github.com/benyamin-persia/hyperframes); [mrdoob/three.js](https://github.com/benyamin-persia/three.js); [nexu-io/open-design](https://github.com/benyamin-persia/open-design); [remotion-dev/remotion](https://github.com/benyamin-persia/remotion); [xikhar/papercraft](https://github.com/benyamin-persia/papercraft); [xinntao/Real-ESRGAN](https://github.com/benyamin-persia/Real-ESRGAN) | Verified expansion |
+| 140 | @RealMarvelX | Seventeen architecture repositories covering floor plans, spatial reconstruction, CAD, BIM, and environmental analysis; professional verification remains essential. | [ChanMeng666/archlang](https://github.com/benyamin-persia/archlang); [LTplus-AG/ifc-lite](https://github.com/benyamin-persia/ifc-lite); [Rumeasiyan/roomsmith](https://github.com/benyamin-persia/roomsmith); [U-C4N/Autocad-MCP](https://github.com/benyamin-persia/Autocad-MCP); [ahujasid/mcp-for-blender](https://github.com/benyamin-persia/mcp-for-blender); [arjun988/blender-skills](https://github.com/benyamin-persia/blender-skills); [bimwright/rvt-mcp](https://github.com/benyamin-persia/rvt-mcp); [datadrivenconstruction/OpenConstructionDesign](https://github.com/benyamin-persia/OpenConstructionDesign); [domlysz/BlenderGIS](https://github.com/benyamin-persia/BlenderGIS); [emirmrkaljevic/mesh2cad](https://github.com/benyamin-persia/mesh2cad); [ladybug-tools/ladybug](https://github.com/benyamin-persia/ladybug); [leandrodaf/3d-new-era-ai](https://github.com/benyamin-persia/3d-new-era-ai); [manycore-research/SpatialLM](https://github.com/benyamin-persia/SpatialLM); [mhyrr/sketchup-mcp](https://github.com/benyamin-persia/sketchup-mcp); [neka-nat/freecad-mcp](https://github.com/benyamin-persia/freecad-mcp); [pascalorg/editor](https://github.com/benyamin-persia/editor); [yunfanye/openhouse-3d](https://github.com/benyamin-persia/openhouse-3d); github.com/datadrivencons... (unresolved); github.com/manycore-resea... (unresolved) | Verified expansion |
+| 141 | Dr. Iman Samizadeh 🇮🇷 | Persian educational discussion of programming fundamentals in the age of AI. | None identified | Verified expansion |
+| 142 | @0xnicc0 | Fifteen animation and video-production repositories, including skills, effects, screen recordings, and editing tools. | [Forward-Future/scarlet](https://github.com/benyamin-persia/scarlet); [Leonxlnx/cinetic](https://github.com/benyamin-persia/cinetic); [LottieFiles/motion-design-skill](https://github.com/benyamin-persia/motion-design-skill); NiazMorshed2000/reanimate (pending); [Tejashmakwana/motionmaxxing](https://github.com/benyamin-persia/motionmaxxing); [Vincentwei1021/anything2explainer](https://github.com/benyamin-persia/anything2explainer); [Vincentwei1021/mg-styles-15](https://github.com/benyamin-persia/mg-styles-15); [alchaincyf/huashu-motion](https://github.com/benyamin-persia/huashu-motion); [browser-use/video-use](https://github.com/benyamin-persia/video-use); [feitangyuan/onetake](https://github.com/benyamin-persia/onetake); [getopenscreen/openscreen](https://github.com/benyamin-persia/openscreen); [heygen-com/hyperframes](https://github.com/benyamin-persia/hyperframes); [lemomo-ai/lemo-opuscar](https://github.com/benyamin-persia/lemo-opuscar); [remotion-dev/skills](https://github.com/benyamin-persia/remotion-dev-skills); [storytold/effectcraft](https://github.com/benyamin-persia/effectcraft); github.com/NiazMorshed200... (unresolved) | Verified expansion |
+| 143 | @david263146 | List of free alternatives to paid services; licensing, legality, privacy, and pricing not verified. | None identified | Verified expansion |
+| 144 | @e_opore | Backend engineering curriculum covering programming foundations and modern infrastructure; commercial course claims unverified. | None identified | Verified expansion |
+| 145 | Peyman Mohammadian | Persian introduction to MCP as an interface between AI systems and external tools. | None identified | Verified expansion |
+| 146 | @GauravGoyalAI | Seven AI-learning topics with introductory Python, pandas, linear algebra, and ML resources. | None identified | Verified expansion |
+| 147 | @leonParkercoder | AI training directories from major technology companies; exact offerings and costs may vary. | None identified | Verified expansion |
+| 148 | @claudeai | Claude Apple Watch announcement as displayed in X; availability not independently checked. | None identified | Visible primary text |
 | 149 | @undefinedKi | Topic: agent orchestration and tool integration; Named items: RAG, MCP. | None identified | Verified expansion |
 | 150 | @0xSubarru | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: YAML, Claude Ship, GitHub, Code Review, Claude Approvals. | None identified | Verified expansion |
 | 151 | @rubenhassid | Topic: AI-assisted software development, media generation and editing; Named items: Claude Code, Click New, One Project, Claude Code. Can, Claude Desktop; Reported figures (unverified): 4 hours. | None identified | Verified expansion |
@@ -79,6 +79,10 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 172 | @0xCodila | Topic: agent orchestration and tool integration; Named items: GOD, Andrej Karpathy, ULTIMATE, LLM, ASAP. | None identified | Verified expansion |
 | 173 | @maysamlotfi | Topic: AI-related discussion; Named items: Kimi K3.1 Pro, Amazon Ergo. | None identified | Verified expansion |
 | 174 | @Flandermaxx | Topic: media generation and editing; Named items: WHOEVER, WROTE, THIS, ONE-LINE, PROMPT. | None identified | Verified expansion |
+| 175 | @Sprytixl | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GitHub, MCP, E2B; Reported figures (unverified): 10 repos. | None identified | Verified expansion |
+| 176 | @FoxNews | Topic: AI-related discussion; Named items: NASA, Jonathan Serrie, Fox News Live. | None identified | Visible primary text |
+| 177 | @AmirStillAlive | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 178 | Nauczymy Cię AI | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: PROS, OpenAI, Google Workspace, GPT, GPT-6.2. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -153,6 +157,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | n8n-io/n8n | [Fork](https://github.com/benyamin-persia/n8n) | existing |
 | neka-nat/freecad-mcp | [Fork](https://github.com/benyamin-persia/freecad-mcp) | new |
 | nexu-io/open-design | [Fork](https://github.com/benyamin-persia/open-design) | new |
+| NiazMorshed2000/reanimate | Pending | unresolved |
 | Nutlope/hallmark | [Fork](https://github.com/benyamin-persia/hallmark) | existing |
 | OpenBMB/MiniCPM | [Fork](https://github.com/benyamin-persia/MiniCPM) | new |
 | OpenHands/OpenHands | [Fork](https://github.com/benyamin-persia/OpenHands) | existing |
@@ -183,4 +188,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 42.
+Pending post reviews or unresolved repository operations: 36.
