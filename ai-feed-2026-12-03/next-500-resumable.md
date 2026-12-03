@@ -1,0 +1,182 @@
+# Next 500 X AI posts — checkpoint
+
+Accepted unique text records: 70 / 500. Verified repository operations: 98.
+Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
+
+| # | Author | Note | Repositories | Expansion evidence |
+|---:|---|---|---|---|
+| 101 | @Biohack_AI | Seedance underwater camera movement demonstration; video not independently reviewed. | None identified | Verified expansion |
+| 102 | @plusxbt | Eight agent-memory repositories covering session search, local memory, knowledge wikis and persistent agent state. | [AgriciDaniel/claude-obsidian](https://github.com/benyamin-persia/claude-obsidian); [Dicklesworthstone/coding_agent_session_search](https://github.com/benyamin-persia/coding_agent_session_search); [SamurAIGPT/llm-wiki-agent](https://github.com/benyamin-persia/llm-wiki-agent); [cytostack/openwolf](https://github.com/benyamin-persia/openwolf); [doobidoo/mcp-memory-service](https://github.com/benyamin-persia/mcp-memory-service); [letta-ai/letta](https://github.com/benyamin-persia/letta); [simonw/claude-code-transcripts](https://github.com/benyamin-persia/claude-code-transcripts); [vshulcz/deja-vu](https://github.com/benyamin-persia/deja-vu); github.com/Dicklesworthst... (unresolved) | Verified expansion |
+| 103 | @0xcloudvex | Fifteen Google and third-party agent infrastructure repositories: orchestration, browser control, testing and observability. | [BloopAI/vibe-kanban](https://github.com/benyamin-persia/vibe-kanban); [e2b-dev/E2B](https://github.com/benyamin-persia/E2B); [github/github-mcp-server](https://github.com/benyamin-persia/github-mcp-server); [google-gemini/gemini-cli](https://github.com/benyamin-persia/gemini-cli); [google/adk-python](https://github.com/benyamin-persia/adk-python); [googleapis/mcp-toolbox](https://github.com/benyamin-persia/mcp-toolbox); [langfuse/langfuse](https://github.com/benyamin-persia/langfuse); [microsoft/playwright-mcp](https://github.com/benyamin-persia/playwright-mcp); [oraios/serena](https://github.com/benyamin-persia/serena); [promptfoo/promptfoo](https://github.com/benyamin-persia/promptfoo); [semgrep/semgrep](https://github.com/benyamin-persia/semgrep); [smtg-ai/claude-squad](https://github.com/benyamin-persia/claude-squad); [trufflesecurity/trufflehog](https://github.com/benyamin-persia/trufflehog); [upstash/context7](https://github.com/benyamin-persia/context7); [yamadashy/repomix](https://github.com/benyamin-persia/repomix); github.com/trufflesecurit... (unresolved) | Verified expansion |
+| 104 | @cyrilXBT | Anthropic agent-pattern discussion; reported performance and cost comparisons are unverified. | None identified | Verified expansion |
+| 105 | @0xcloudvex | Self-hosted personal-finance software list covering bookkeeping, invoicing, subscriptions, document management and investment tracking. | [InvoiceShelf/InvoiceShelf](https://github.com/benyamin-persia/InvoiceShelf); [actualbudget/actual](https://github.com/benyamin-persia/actual); [akaunting/akaunting](https://github.com/benyamin-persia/akaunting); [beancount/fava](https://github.com/benyamin-persia/fava); [dgtlmoon/changedetection.io](https://github.com/benyamin-persia/changedetection.io); [ellite/Wallos](https://github.com/benyamin-persia/Wallos); [firefly-iii/firefly-iii](https://github.com/benyamin-persia/firefly-iii); [ghostfolio/ghostfolio](https://github.com/benyamin-persia/ghostfolio); [hledgerorg/hledger](https://github.com/benyamin-persia/hledger); [invoiceninja/invoiceninja](https://github.com/benyamin-persia/invoiceninja); [kimai/kimai](https://github.com/benyamin-persia/kimai); [paperless-ngx/paperless-ngx](https://github.com/benyamin-persia/paperless-ngx); [we-promise/sure](https://github.com/benyamin-persia/sure); [xai-org/xai-cookbook](https://github.com/benyamin-persia/xai-cookbook); github.com/simonmichael/h... (unresolved) | Verified expansion |
+| 106 | @damkina7 | Token-efficient agent architecture and reducing repeated context; paper details require primary-source verification. | None identified | Verified expansion |
+| 107 | @0xChonsy | Runtime verification gates for agent autonomy; use repeatable tests and evidence rather than claimed success. | None identified | Verified expansion |
+| 108 | @Lummox_eth | AI-generated mechanical-fighter motion test and synchronized contour rendering; video unverified. | None identified | Verified expansion |
+| 109 | @YourAlphaMom | Seedance video prompt and advertised generation cost; no repository identified. | None identified | Verified expansion |
+| 110 | @shirahareads | Multi-model pull-request review workflow; model availability and claims unverified. | None identified | Verified expansion |
+| 111 | @mayaislam_ai | Claude Code setup plugin for project-specific hooks, MCP servers, skills and automations. | [anthropics/claude-plugins-official](https://github.com/benyamin-persia/claude-plugins-official) | Verified expansion |
+| 112 | @0xKarmi | Multi-agent trading automation demo; do not interpret as proof of profitable or safe execution. | None identified | Verified expansion |
+| 113 | @Emdad_AI | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: FREE, Upgrade Your Skills, Agent Skills, API, Claude Code. | None identified | Verified expansion |
+| 114 | @hey_SpencerAI | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: Hugging Face Spaces, SVG, TinyWow, Qwen Chat, ChatPDF. | None identified | Verified expansion |
+| 115 | @thedelost | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: LLM, Tool Calls, Check Loop, LangGraph, OpenHands. | None identified | Verified expansion |
+| 116 | @akshay_pachaar | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: RAM, GEPA. | None identified | Verified expansion |
+| 117 | @0xAI42exe | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: GitHub; Reported figures (unverified): 7 repos. | None identified | Verified expansion |
+| 118 | @TCibelle | Topic: AI-assisted software development, media generation and editing, learning and research; Named items: Tools You Should Know, EasyGen, LinkedIn, Content Creation, ChatGPT. | None identified | Verified expansion |
+| 119 | @fayzonnn | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: CEO, Dario Amodei; Reported figures (unverified): 60fps. | None identified | Verified expansion |
+| 120 | @Synapse366 | Topic: agent orchestration and tool integration, AI-assisted software development, business and productivity; Named items: Gave Gemini, AGENTS.md, Why Neon, Claude Opus, Artificial Analysis. | None identified | Verified expansion |
+| 121 | @Serantych | Topic: AI-related discussion; Named items: GrokBot. | None identified | Verified expansion |
+| 122 | @alifcoder | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: Claude Code, GOLDMINE, Slash Commands, MCP, FREE. | None identified | Verified expansion |
+| 123 | @Goura_vk | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GLB, STL, STEP, SVG, MCP. | None identified | Verified expansion |
+| 124 | @Ravlizk | Topic: local model inference; Named items: ONE, FILE, JUST, BOOTED, MODEL; Reported figures (unverified): 35B, 20.5 GB. | None identified | Verified expansion |
+| 125 | Dhairya Karekar | Topic: media generation and editing; Named items: Seed Audio, CapCut, Try Seed Audio, Video Studio, Video Editor. | None identified | Verified expansion |
+| 126 | @quantumaix8 | Topic: AI-assisted software development, learning and research; Named items: SOMEONE, LEAKED, THE, PROMPT, THAT; Reported figures (unverified): 2 minutes. | None identified | Verified expansion |
+| 127 | @explosss1ve | Topic: agent orchestration and tool integration; Named items: CAN, BELIEVE, THIS, FREE, Grok Bot; Media not independently evaluated. | None identified | Verified expansion |
+| 128 | @humzaakhalid | Topic: media generation and editing, learning and research; Named items: After Effects, CLAUDE. | None identified | Verified expansion |
+| 129 | Hamidullah Khan, PhD | Topic: learning and research; Named items: BREAKING, Stanford University, PhD, NOT; Media not independently evaluated. | None identified | Verified expansion |
+| 130 | @me_zifan | Topic: business and productivity; Named items: CHANGING, FAST, NotebookLM; Media not independently evaluated. | None identified | Verified expansion |
+| 131 | @alucardiox | Topic: AI-related discussion; Named items: Grok Bots, SEO. | None identified | Verified expansion |
+| 132 | @cyrilXBT | Topic: learning and research; Named items: BILL, GATES, WAS, ASKED, STILL. | None identified | Verified expansion |
+| 133 | @N01ennn | Topic: agent orchestration and tool integration; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 134 | @0xGenAi | Topic: agent orchestration and tool integration, business and productivity; Named items: SpaceXSI, Grok Bot, QuickBooks, HubSpot, WhatsApp; Media not independently evaluated. | None identified | Verified expansion |
+| 135 | @Mr_Buzzoni | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: Claude Code, CLAUDE, MCP, CLI, FIND. | None identified | Verified expansion |
+| 136 | @The_techAI | Topic: media generation and editing; Named items: Seed Audio. | None identified | Visible primary text |
+| 137 | @ItsRealAhmad_x | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 138 | @RezaShirazi_com | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 139 | @0xCarrera | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GitHub, HyperFrames, After Effects, MCP, ComfyUI. | None identified | Verified expansion |
+| 140 | @RealMarvelX | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: Claude Code, GitHub, CAD, FLOOR, PLANS. | None identified | Verified expansion |
+| 141 | Dr. Iman Samizadeh 🇮🇷 | Topic: AI-related discussion; Named items: ClaudeCode. | None identified | Verified expansion |
+| 142 | @0xnicc0 | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GitHub, Remotion Skills, LottieFiles, HyperFrames, HTML. | None identified | Verified expansion |
+| 143 | @david263146 | Topic: AI-related discussion; Named items: PAID, FREE, Apple Music, ChatGPT; Media not independently evaluated. | None identified | Verified expansion |
+| 144 | @e_opore | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: Modern Backend Engineering, PHASE, PROGRAMMING, FUNDAMENTALS, Core Programming. | None identified | Verified expansion |
+| 145 | Peyman Mohammadian | Topic: agent orchestration and tool integration; Named items: MCP; Media not independently evaluated. | None identified | Verified expansion |
+| 146 | @GauravGoyalAI | Topic: AI-assisted software development, learning and research; Named items: LEARN, FOR, FREE, PART, BUILD. | None identified | Verified expansion |
+| 147 | @leonParkercoder | Topic: AI-assisted software development, learning and research; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 148 | @claudeai | Topic: AI-related discussion; Named items: Apple Watch. Start; Media not independently evaluated. | None identified | Visible primary text |
+| 149 | @undefinedKi | Topic: agent orchestration and tool integration; Named items: RAG, MCP. | None identified | Verified expansion |
+| 150 | @0xSubarru | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: YAML, Claude Ship, GitHub, Code Review, Claude Approvals. | None identified | Verified expansion |
+| 151 | @rubenhassid | Topic: AI-assisted software development, media generation and editing; Named items: Claude Code, Click New, One Project, Claude Code. Can, Claude Desktop; Reported figures (unverified): 4 hours. | None identified | Verified expansion |
+| 152 | @27_bishal | Topic: media generation and editing; Named items: ChrisColeTech. | None identified | Verified expansion |
+| 153 | @Ai_With_shakhi | Topic: agent orchestration and tool integration, learning and research, business and productivity; Named items: Oxylabs Web, API. | None identified | Verified expansion |
+| 154 | @OpenBMB | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: MiniCPM5-15B-A2, Capability Density, ArtificialAnlys, Intelligence Index, Medal Performance; Reported figures (unverified): 15B, 5B, 2.5B, 20B. | None identified | Verified expansion |
+| 155 | @soayeb_0x | Topic: AI-assisted software development; Named items: Recursive Flint, Claude Code, The Q4, RecursiveSI; Reported figures (unverified): 39.8B, 2.5B, 23.4GB. | None identified | Verified expansion |
+| 156 | @LunarResearcher | Topic: agent orchestration and tool integration; Named items: Drex Max; Media not independently evaluated. | None identified | Verified expansion |
+| 157 | @itsarcvale | Topic: AI-assisted software development; Named items: Grok Bot, GitHub; Media not independently evaluated. | None identified | Verified expansion |
+| 158 | @kabumaru555 | Topic: local model inference, agent orchestration and tool integration, media generation and editing; Named items: CLI, Google Colab, GPU, CUDA. | None identified | Verified expansion |
+| 159 | @itsjdraven | Topic: AI-related discussion; Named items: GPT-6.2, GLM, Kimi K3.1 Pro. | None identified | Verified expansion |
+| 160 | @mojunel | Topic: agent orchestration and tool integration, business and productivity; Named items: API. | None identified | Verified expansion |
+| 161 | @hunterchi20 | Topic: agent orchestration and tool integration; Named items: LangChain, GLM, Production Traces, GPT-6.1. | None identified | Verified expansion |
+| 162 | @zdenzelzheng | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: Claude Fable, World Models, Unit Tests, GPT-6, VizDoom. | None identified | Visible primary text |
+| 163 | @AlmustyLabs | Topic: media generation and editing, learning and research, business and productivity; Named items: ComfyUI, InvokeAI, AUTOMATIC1111. | None identified | Verified expansion |
+| 164 | @Igor_Buinevici | Topic: agent orchestration and tool integration, learning and research; Named items: Thanks Rakesh Gohel, Enterprise Guide, Agent Systems, Agents Are Here, BCG. | None identified | Verified expansion |
+| 165 | @Vinay_bharambe | Topic: media generation and editing; Named items: HeyGen. | None identified | Verified expansion |
+| 166 | @RodmanAi | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: THE, CEO, ANTHROPIC, WAS, ASKED. | None identified | Verified expansion |
+| 167 | @kinderlayer | Topic: AI-related discussion; Named items: Claude Fable, Claude Opus. | None identified | Verified expansion |
+| 168 | @Officially_Dev_ | Topic: AI-assisted software development, business and productivity; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 169 | @nrqa__ | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: WHAT, THE, THIS, Claude Code. | None identified | Verified expansion |
+| 170 | @mayaislam_ai | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: SOMEONE, LEAKED, THE, PROMPT, THAT; Reported figures (unverified): 2 minutes. | None identified | Verified expansion |
+
+## Repository inventory
+
+| Upstream | Fork | Status |
+|---|---|---|
+| actualbudget/actual | [Fork](https://github.com/benyamin-persia/actual) | new |
+| AgriciDaniel/claude-obsidian | [Fork](https://github.com/benyamin-persia/claude-obsidian) | new |
+| ahujasid/mcp-for-blender | [Fork](https://github.com/benyamin-persia/mcp-for-blender) | existing |
+| airbnb/lottie-web | [Fork](https://github.com/benyamin-persia/lottie-web) | existing |
+| akaunting/akaunting | [Fork](https://github.com/benyamin-persia/akaunting) | new |
+| alchaincyf/huashu-motion | [Fork](https://github.com/benyamin-persia/huashu-motion) | new |
+| alexgreensh/anidoodle | [Fork](https://github.com/benyamin-persia/anidoodle) | existing |
+| anthropics/claude-code-playground | [Fork](https://github.com/benyamin-persia/claude-code-playground) | existing |
+| anthropics/claude-cookbooks | [Fork](https://github.com/benyamin-persia/claude-cookbooks) | new |
+| anthropics/claude-plugins-official | [Fork](https://github.com/benyamin-persia/claude-plugins-official) | existing |
+| anthropics/claude-quickstarts | [Fork](https://github.com/benyamin-persia/claude-quickstarts) | existing |
+| anthropics/knowledge-work-plugins | [Fork](https://github.com/benyamin-persia/knowledge-work-plugins) | existing |
+| anthropics/launch-your-agent | [Fork](https://github.com/benyamin-persia/launch-your-agent) | existing |
+| anthropics/prompt-eng-interactive-tutorial | [Fork](https://github.com/benyamin-persia/prompt-eng-interactive-tutorial) | existing |
+| anthropics/skills | [Fork](https://github.com/benyamin-persia/anthropics-skills) | existing |
+| apify/crawlee | [Fork](https://github.com/benyamin-persia/crawlee) | new |
+| arjun988/blender-skills | [Fork](https://github.com/benyamin-persia/blender-skills) | existing |
+| beancount/fava | [Fork](https://github.com/benyamin-persia/fava) | new |
+| BerriAI/litellm | [Fork](https://github.com/benyamin-persia/litellm) | existing |
+| bimwright/rvt-mcp | [Fork](https://github.com/benyamin-persia/rvt-mcp) | new |
+| BloopAI/vibe-kanban | [Fork](https://github.com/benyamin-persia/vibe-kanban) | new |
+| browser-use/video-use | [Fork](https://github.com/benyamin-persia/video-use) | existing |
+| ChanMeng666/archlang | [Fork](https://github.com/benyamin-persia/archlang) | new |
+| Comfy-Org/ComfyUI | [Fork](https://github.com/benyamin-persia/ComfyUI) | existing |
+| crewAIInc/crewAI | [Fork](https://github.com/benyamin-persia/crewAI) | existing |
+| cytostack/openwolf | [Fork](https://github.com/benyamin-persia/openwolf) | new |
+| danielgatis/rembg | [Fork](https://github.com/benyamin-persia/rembg) | existing |
+| datadrivenconstruction/OpenConstructionDesign | [Fork](https://github.com/benyamin-persia/OpenConstructionDesign) | new |
+| dgtlmoon/changedetection.io | [Fork](https://github.com/benyamin-persia/changedetection.io) | new |
+| Dicklesworthstone/coding_agent_session_search | [Fork](https://github.com/benyamin-persia/coding_agent_session_search) | new |
+| domlysz/BlenderGIS | [Fork](https://github.com/benyamin-persia/BlenderGIS) | new |
+| doobidoo/mcp-memory-service | [Fork](https://github.com/benyamin-persia/mcp-memory-service) | new |
+| e2b-dev/E2B | [Fork](https://github.com/benyamin-persia/E2B) | existing |
+| ellite/Wallos | [Fork](https://github.com/benyamin-persia/Wallos) | new |
+| emirmrkaljevic/mesh2cad | [Fork](https://github.com/benyamin-persia/mesh2cad) | new |
+| excalidraw/excalidraw | [Fork](https://github.com/benyamin-persia/excalidraw) | existing |
+| feitangyuan/onetake | [Fork](https://github.com/benyamin-persia/onetake) | existing |
+| firefly-iii/firefly-iii | [Fork](https://github.com/benyamin-persia/firefly-iii) | new |
+| Forward-Future/scarlet | [Fork](https://github.com/benyamin-persia/scarlet) | existing |
+| getopenscreen/openscreen | [Fork](https://github.com/benyamin-persia/openscreen) | new |
+| ghostfolio/ghostfolio | [Fork](https://github.com/benyamin-persia/ghostfolio) | new |
+| github/github-mcp-server | [Fork](https://github.com/benyamin-persia/github-mcp-server) | new |
+| google-gemini/gemini-cli | [Fork](https://github.com/benyamin-persia/gemini-cli) | existing |
+| google/adk-python | [Fork](https://github.com/benyamin-persia/adk-python) | existing |
+| googleapis/mcp-toolbox | [Fork](https://github.com/benyamin-persia/mcp-toolbox) | existing |
+| heydamir/unslop | [Fork](https://github.com/benyamin-persia/unslop) | new |
+| heygen-com/hyperframes | [Fork](https://github.com/benyamin-persia/hyperframes) | existing |
+| hledgerorg/hledger | [Fork](https://github.com/benyamin-persia/hledger) | new |
+| invoiceninja/invoiceninja | [Fork](https://github.com/benyamin-persia/invoiceninja) | new |
+| InvoiceShelf/InvoiceShelf | [Fork](https://github.com/benyamin-persia/InvoiceShelf) | new |
+| kimai/kimai | [Fork](https://github.com/benyamin-persia/kimai) | new |
+| ladybug-tools/ladybug | [Fork](https://github.com/benyamin-persia/ladybug) | new |
+| langchain-ai/langgraph | [Fork](https://github.com/benyamin-persia/langgraph) | existing |
+| langfuse/langfuse | [Fork](https://github.com/benyamin-persia/langfuse) | new |
+| leandrodaf/3d-new-era-ai | [Fork](https://github.com/benyamin-persia/3d-new-era-ai) | new |
+| lemomo-ai/lemo-opuscar | [Fork](https://github.com/benyamin-persia/lemo-opuscar) | existing |
+| Leonxlnx/cinetic | [Fork](https://github.com/benyamin-persia/cinetic) | new |
+| letta-ai/letta | [Fork](https://github.com/benyamin-persia/letta) | existing |
+| LottieFiles/motion-design-skill | [Fork](https://github.com/benyamin-persia/motion-design-skill) | existing |
+| LTplus-AG/ifc-lite | [Fork](https://github.com/benyamin-persia/ifc-lite) | new |
+| manycore-research/SpatialLM | [Fork](https://github.com/benyamin-persia/SpatialLM) | new |
+| mhyrr/sketchup-mcp | [Fork](https://github.com/benyamin-persia/sketchup-mcp) | new |
+| microsoft/autogen | [Fork](https://github.com/benyamin-persia/autogen) | existing |
+| microsoft/playwright-mcp | [Fork](https://github.com/benyamin-persia/playwright-mcp) | existing |
+| modelcontextprotocol/servers | [Fork](https://github.com/benyamin-persia/servers) | existing |
+| mrdoob/three.js | [Fork](https://github.com/benyamin-persia/three.js) | existing |
+| n8n-io/n8n | [Fork](https://github.com/benyamin-persia/n8n) | existing |
+| neka-nat/freecad-mcp | [Fork](https://github.com/benyamin-persia/freecad-mcp) | new |
+| nexu-io/open-design | [Fork](https://github.com/benyamin-persia/open-design) | new |
+| Nutlope/hallmark | [Fork](https://github.com/benyamin-persia/hallmark) | existing |
+| OpenBMB/MiniCPM | [Fork](https://github.com/benyamin-persia/MiniCPM) | new |
+| OpenHands/OpenHands | [Fork](https://github.com/benyamin-persia/OpenHands) | existing |
+| oraios/serena | [Fork](https://github.com/benyamin-persia/serena) | new |
+| paperless-ngx/paperless-ngx | [Fork](https://github.com/benyamin-persia/paperless-ngx) | existing |
+| pascalorg/editor | [Fork](https://github.com/benyamin-persia/editor) | existing |
+| promptfoo/promptfoo | [Fork](https://github.com/benyamin-persia/promptfoo) | existing |
+| remotion-dev/remotion | [Fork](https://github.com/benyamin-persia/remotion) | existing |
+| remotion-dev/skills | [Fork](https://github.com/benyamin-persia/remotion-dev-skills) | existing |
+| Rumeasiyan/roomsmith | [Fork](https://github.com/benyamin-persia/roomsmith) | new |
+| SamurAIGPT/llm-wiki-agent | [Fork](https://github.com/benyamin-persia/llm-wiki-agent) | new |
+| semgrep/semgrep | [Fork](https://github.com/benyamin-persia/semgrep) | new |
+| simonw/claude-code-transcripts | [Fork](https://github.com/benyamin-persia/claude-code-transcripts) | new |
+| smtg-ai/claude-squad | [Fork](https://github.com/benyamin-persia/claude-squad) | new |
+| storytold/effectcraft | [Fork](https://github.com/benyamin-persia/effectcraft) | existing |
+| Tejashmakwana/motionmaxxing | [Fork](https://github.com/benyamin-persia/motionmaxxing) | existing |
+| trufflesecurity/trufflehog | [Fork](https://github.com/benyamin-persia/trufflehog) | new |
+| U-C4N/Autocad-MCP | [Fork](https://github.com/benyamin-persia/Autocad-MCP) | new |
+| upstash/context7 | [Fork](https://github.com/benyamin-persia/context7) | existing |
+| Vincentwei1021/anything2explainer | [Fork](https://github.com/benyamin-persia/anything2explainer) | new |
+| Vincentwei1021/mg-styles-15 | [Fork](https://github.com/benyamin-persia/mg-styles-15) | new |
+| vshulcz/deja-vu | [Fork](https://github.com/benyamin-persia/deja-vu) | new |
+| we-promise/sure | [Fork](https://github.com/benyamin-persia/sure) | new |
+| wrong-nebula/forma | [Fork](https://github.com/benyamin-persia/forma) | existing |
+| xai-org/xai-cookbook | [Fork](https://github.com/benyamin-persia/xai-cookbook) | new |
+| xikhar/papercraft | [Fork](https://github.com/benyamin-persia/papercraft) | existing |
+| xinntao/Real-ESRGAN | [Fork](https://github.com/benyamin-persia/Real-ESRGAN) | new |
+| yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
+| yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
+
+Pending post reviews or unresolved repository operations: 61.
