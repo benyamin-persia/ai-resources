@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 266 / 500. Verified repository operations: 121.
+Accepted unique text records: 271 / 500. Verified repository operations: 121.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -271,6 +271,11 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 364 | @CryptoHayes | Topic: AI-related discussion; Named items: FREE, FLOP, API, NOT. | None identified | Verified expansion |
 | 365 | @CoinDesk | Topic: learning and research; Named items: Electric Capital, Avichal Garg, RebeccaRettig1, CoinDesk, Policy Protocol. | None identified | Verified expansion |
 | 366 | @elonmusk | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 367 | David Hendrickson | Topic: local model inference, agent orchestration and tool integration, media generation and editing; Named items: GPT-6, MolmoWeb, MoGe-2, Claude Fable, Claude Opus; Reported figures (unverified): 4B, 8B, 27B, 19.5GB. | None identified | Verified expansion |
+| 368 | @jackluos3lpo | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: GitHub, Muse Agent Operations Kit. | None identified | Verified expansion |
+| 369 | Mike Novogratz | Topic: AI-assisted software development; Named items: CEO, BTC. | None identified | Verified expansion |
+| 370 | @TheBlockCo | Topic: AI-related discussion; Named items: THE, BLOCK, CEO, Brian Armstrong, Code Red; Media not independently evaluated. | None identified | Verified expansion |
+| 371 | @crtvTeknologist | Topic: AI-assisted software development; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Verified expansion |
 
 ## Repository inventory
 
