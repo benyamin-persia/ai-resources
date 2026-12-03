@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 202 / 500. Verified repository operations: 114.
+Accepted unique text records: 203 / 500. Verified repository operations: 114.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -207,6 +207,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 300 | @cabbitar | Repository review: 2akouwu/reverify: Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Ground; Dryxio/reagent: Reconstruct and validate C/C++ code from compiled programs with AI.; bethington/ghidra-mcp: Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforceme; vgrichina/re-skill: Claude Code skill for reverse engineering retro games — disassemble, annotate, extract assets, web port. Check upstream setup and license. | [2akouwu/reverify](https://github.com/benyamin-persia/reverify); [Dryxio/reagent](https://github.com/benyamin-persia/reagent); [bethington/ghidra-mcp](https://github.com/benyamin-persia/ghidra-mcp); [vgrichina/re-skill](https://github.com/benyamin-persia/re-skill); github.com/HexRaysSA/ida-... (unresolved); github.com/P4nda0s/revers... (unresolved); github.com/SimoneAvogadro... (unresolved); github.com/vmoranv/jshook... (unresolved); github.com/zhaoxuya520/re... (unresolved) | Verified expansion |
 | 301 | @0xCodila | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: OMG, DESIGN.md, MCP, DESIGN, Atmospheric Glass. | github.com/ChromeDevTools... (unresolved); github.com/GoogleChrome/m... (unresolved); github.com/google-gemini (unresolved); github.com/google-labs-co... (unresolved) | Verified expansion |
 | 302 | @Oluwaphilemon1 | Topic: local model inference, AI-assisted software development; Named items: New Speculative Decoding Method, Pushes Qwen3.8-, BF16, MIT, LLM; Reported figures (unverified): 27B, 845 Tokens/s, 845 tokens/s, 467 tokens/s. | None identified | Verified expansion |
+| 303 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: NVIDIA, NVFP4-QAD, Aware Distillation, QAD, BF16; Reported figures (unverified): 27B. | None identified | Verified expansion |
 
 ## Repository inventory
 
