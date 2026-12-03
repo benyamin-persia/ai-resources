@@ -276,6 +276,7 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 
 ## SEO Automation
 
+- [Conqueror — SEO + AI-search visibility platform](conqueror/README.md) — Website shared by Khanomzadehh for finding Google-growth opportunities; describes AI-agent-assisted research, content creation/refresh, publishing, rankings, and AI-citation tracking. No GitHub repository was linked to fork.
 - [Five AI SEO Bots Post](julian-goldie-seo-bots/README.md) — Julian Goldie's X video describes five proposed SEO-agent roles and links to a Skool group. No GitHub repositories or the referenced prompt article were linked.
 
 ## Developer Platforms
