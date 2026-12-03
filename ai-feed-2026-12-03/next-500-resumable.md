@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 199 / 500. Verified repository operations: 110.
+Accepted unique text records: 200 / 500. Verified repository operations: 114.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -79,7 +79,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 172 | @0xCodila | Topic: agent orchestration and tool integration; Named items: GOD, Andrej Karpathy, ULTIMATE, LLM, ASAP. | None identified | Verified expansion |
 | 173 | @maysamlotfi | Topic: AI-related discussion; Named items: Kimi K3.1 Pro, Amazon Ergo. | None identified | Verified expansion |
 | 174 | @Flandermaxx | Topic: media generation and editing; Named items: WHOEVER, WROTE, THIS, ONE-LINE, PROMPT. | None identified | Verified expansion |
-| 175 | @Sprytixl | Repository review: e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents.; google/adk-go: An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.; mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.. Check upstream setup and license. | [e2b-dev/E2B](https://github.com/benyamin-persia/E2B); [google/adk-go](https://github.com/benyamin-persia/adk-go); [mem0ai/mem0](https://github.com/benyamin-persia/mem0); github.com/browser-use/br... (unresolved); github.com/github/github-... (unresolved); github.com/google-gemini (unresolved); github.com/google-github-... (unresolved); github.com/langchain-ai/l... (unresolved); github.com/microsoft/play... (unresolved); github.com/modelcontextpr... (unresolved) | Verified expansion |
+| 175 | @Sprytixl | Repository review: e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents.; google/adk-go: An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.; mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.. Check upstream setup and license. | [e2b-dev/E2B](https://github.com/benyamin-persia/E2B); [google/adk-go](https://github.com/benyamin-persia/adk-go); [mem0ai/mem0](https://github.com/benyamin-persia/mem0); Discovery retry: help, please include the request ID CDA8:37A0AE:107A1C5:33CA002:6B11D5CA and timestamp 2026-12-03 20:49:14 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
 | 176 | @FoxNews | Topic: AI-related discussion; Named items: NASA, Jonathan Serrie, Fox News Live. | None identified | Visible primary text |
 | 177 | @AmirStillAlive | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 178 | Nauczymy Cię AI | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: PROS, OpenAI, Google Workspace, GPT, GPT-6.2. | None identified | Verified expansion |
@@ -87,7 +87,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 180 | @xuxiaoxiao666 | Topic: agent orchestration and tool integration, learning and research; Named items: Cua Driver, MCP. | None identified | Verified expansion |
 | 181 | @sefiddev | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 182 | @HuggingModels | Topic: local model inference, media generation and editing; Named items: Meet Parakeet Ultra, TDT, GGUF. | None identified | Visible primary text |
-| 183 | @EthanLinAI | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: SDK, DevTools. | github.com/daytonaio/dayt... (unresolved) | Verified expansion |
+| 183 | @EthanLinAI | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: SDK, DevTools. | Discovery retry: help, please include the request ID CD98:17885C:11EADFD:392DC6F:6B11D5C9 and timestamp 2026-12-03 20:49:13 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
 | 184 | @heyalexmoore | Topic: AI-related discussion; Named items: BREAKING, Premium Logo. | None identified | Visible primary text |
 | 185 | Elyra Future Tech | Topic: media generation and editing, learning and research; Named items: YouTube. | None identified | Verified expansion |
 | 186 | @kalipusitkk | Repository review: luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT. Check upstream setup and license. | [luka0x12/Lyra](https://github.com/benyamin-persia/Lyra) | Verified expansion |
@@ -109,7 +109,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 202 | @GoogleAIStudio | Topic: AI-related discussion; Named items: API. | None identified | Visible primary text |
 | 203 | @rvaniaaaa | Topic: AI-assisted software development; Named items: WhatsApp, OpenClaw, ClawHub, Claude Opus, API. | github.com/openclaw/openc... (unresolved) | Verified expansion |
 | 204 | José Siles \| AI \| Data | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: FROM, NOW, RUNS, YOUR, PROGRAMS. | Repository link mentioned in replies; not recovered (unresolved) | Verified expansion |
-| 205 | taghi molavi تقی مولوی | Repository review: SamurAIGPT/llm-wiki-agent: A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and m; cytostack/openwolf: Portable project memory across Claude Code, Codex and OpenCode, plus token accounting measured from harness transcripts. Local file I/O, no ; letta-ai/letta: Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.; tmolavi/tm-second-brain: Open-Source, Model-Agnostic, Local-First Memory & Knowledge Infrastructure for AI Agents.; vshulcz/deja-vu: Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff.. Check upstream setup and license. | [SamurAIGPT/llm-wiki-agent](https://github.com/benyamin-persia/llm-wiki-agent); [cytostack/openwolf](https://github.com/benyamin-persia/openwolf); [letta-ai/letta](https://github.com/benyamin-persia/letta); [tmolavi/tm-second-brain](https://github.com/benyamin-persia/tm-second-brain); [vshulcz/deja-vu](https://github.com/benyamin-persia/deja-vu); github.com/AgriciDaniel/c... (unresolved); github.com/doobidoo/mcp-m... (unresolved); github.com/simonw/claude-... (unresolved); github.com/tmolavi/molavi... (unresolved) | Verified expansion |
+| 205 | taghi molavi تقی مولوی | Repository review: SamurAIGPT/llm-wiki-agent: A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and m; cytostack/openwolf: Portable project memory across Claude Code, Codex and OpenCode, plus token accounting measured from harness transcripts. Local file I/O, no ; letta-ai/letta: Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.; tmolavi/tm-second-brain: Open-Source, Model-Agnostic, Local-First Memory & Knowledge Infrastructure for AI Agents.; vshulcz/deja-vu: Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff.. Check upstream setup and license. | [SamurAIGPT/llm-wiki-agent](https://github.com/benyamin-persia/llm-wiki-agent); [cytostack/openwolf](https://github.com/benyamin-persia/openwolf); [letta-ai/letta](https://github.com/benyamin-persia/letta); [tmolavi/tm-second-brain](https://github.com/benyamin-persia/tm-second-brain); [vshulcz/deja-vu](https://github.com/benyamin-persia/deja-vu); Discovery retry: help, please include the request ID CD8C:39FDB0:10A9745:344F92F:6B11D5C8 and timestamp 2026-12-03 20:49:13 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
 | 206 | @NaTanail_ohdm | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 207 | @Oluwaphilemon1 | Topic: local model inference; Named items: Run Qwen3.8-, GPU, NVIDIA, Open Set Labs, PrismML; Reported figures (unverified): 27B, 20 Tokens/s, 8GB, 20 tokens/s. | None identified | Verified expansion |
 | 208 | @CY160909 | Repository review: BaratiLab/mechanical-engineering-skills: 32 agent skills for mechanical engineering design, analysis and manufacturing (19 from Barati Farimani Lab papers). Install: npx skills add . Check upstream setup and license. | [BaratiLab/mechanical-engineering-skills](https://github.com/benyamin-persia/mechanical-engineering-skills) | Verified expansion |
@@ -201,14 +201,16 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 294 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: RTX, Pushes Qwen3.8-, Concurrent Sessions, NVIDIA, VRAM; Reported figures (unverified): 27B, 035 Tokens/s, 24GB, 035 tokens/s. | None identified | Verified expansion |
 | 295 | @yxl44 | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: GitHub, ChatGPT, Claude Code, CLI, Vibe Coding. | github.com/sindresorhus/a... (unresolved) | Verified expansion |
 | 296 | @wfg8888 | Topic: local model inference, AI-assisted software development; Named items: GPU, AirLLM, GitHub, VRAM, Hugging Face; Reported figures (unverified): 4GB, 70B, 405B, 8GB. | None identified | Verified expansion |
-| 297 | @Huahuazo | Repository review: apify/crawlee: Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for; scrapy/scrapy: Scrapy, a fast high-level web crawling & scraping framework for Python.. Check upstream setup and license. | [apify/crawlee](https://github.com/benyamin-persia/crawlee); [scrapy/scrapy](https://github.com/benyamin-persia/scrapy); github.com/D4Vinci/Scrapl... (unresolved); github.com/Genymobile/scr... (unresolved); github.com/alirezamika/au... (unresolved); github.com/browser-use/br... (unresolved); github.com/firecrawl/fire... (unresolved); github.com/microsoft/mark... (unresolved); github.com/unclecode/craw... (unresolved) | Verified expansion |
+| 297 | @Huahuazo | Repository review: apify/crawlee: Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for; scrapy/scrapy: Scrapy, a fast high-level web crawling & scraping framework for Python.. Check upstream setup and license. | [apify/crawlee](https://github.com/benyamin-persia/crawlee); [scrapy/scrapy](https://github.com/benyamin-persia/scrapy); Discovery retry: r help, please include the request ID CD96:2C66E:115B656:36B7AB8:6B11D5C9 and timestamp 2026-12-03 20:49:13 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
 | 298 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: Alibaba Is Preparing, Release Qwen4-, Hugging Face Transformers, With Qwen4-, Is Getting Closer; Reported figures (unverified): 27B. | None identified | Verified expansion |
 | 299 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: A3B, RTX, Can It Replace Ornith-1.5, NVIDIA, VRAM; Reported figures (unverified): 35B, 50 Tokens/s, 12GB, 50 tokens/s. | None identified | Verified expansion |
+| 300 | @cabbitar | Repository review: 2akouwu/reverify: Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Ground; Dryxio/reagent: Reconstruct and validate C/C++ code from compiled programs with AI.; bethington/ghidra-mcp: Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforceme; vgrichina/re-skill: Claude Code skill for reverse engineering retro games — disassemble, annotate, extract assets, web port. Check upstream setup and license. | [2akouwu/reverify](https://github.com/benyamin-persia/reverify); [Dryxio/reagent](https://github.com/benyamin-persia/reagent); [bethington/ghidra-mcp](https://github.com/benyamin-persia/ghidra-mcp); [vgrichina/re-skill](https://github.com/benyamin-persia/re-skill); github.com/HexRaysSA/ida-... (unresolved); github.com/P4nda0s/revers... (unresolved); github.com/SimoneAvogadro... (unresolved); github.com/vmoranv/jshook... (unresolved); github.com/zhaoxuya520/re... (unresolved) | Verified expansion |
 
 ## Repository inventory
 
 | Upstream | Fork | Status |
 |---|---|---|
+| 2akouwu/reverify | [Fork](https://github.com/benyamin-persia/reverify) | existing |
 | actualbudget/actual | [Fork](https://github.com/benyamin-persia/actual) | new |
 | AgriciDaniel/claude-obsidian | [Fork](https://github.com/benyamin-persia/claude-obsidian) | new |
 | ahujasid/mcp-for-blender | [Fork](https://github.com/benyamin-persia/mcp-for-blender) | existing |
@@ -230,6 +232,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | BaratiLab/mechanical-engineering-skills | [Fork](https://github.com/benyamin-persia/mechanical-engineering-skills) | new |
 | beancount/fava | [Fork](https://github.com/benyamin-persia/fava) | new |
 | BerriAI/litellm | [Fork](https://github.com/benyamin-persia/litellm) | existing |
+| bethington/ghidra-mcp | [Fork](https://github.com/benyamin-persia/ghidra-mcp) | new |
 | bimwright/rvt-mcp | [Fork](https://github.com/benyamin-persia/rvt-mcp) | new |
 | BloopAI/vibe-kanban | [Fork](https://github.com/benyamin-persia/vibe-kanban) | new |
 | browser-use/video-use | [Fork](https://github.com/benyamin-persia/video-use) | existing |
@@ -244,6 +247,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | Dicklesworthstone/coding_agent_session_search | [Fork](https://github.com/benyamin-persia/coding_agent_session_search) | new |
 | domlysz/BlenderGIS | [Fork](https://github.com/benyamin-persia/BlenderGIS) | new |
 | doobidoo/mcp-memory-service | [Fork](https://github.com/benyamin-persia/mcp-memory-service) | new |
+| Dryxio/reagent | [Fork](https://github.com/benyamin-persia/reagent) | new |
 | e2b-dev/E2B | [Fork](https://github.com/benyamin-persia/E2B) | existing |
 | ellite/Wallos | [Fork](https://github.com/benyamin-persia/Wallos) | new |
 | emirmrkaljevic/mesh2cad | [Fork](https://github.com/benyamin-persia/mesh2cad) | new |
@@ -310,6 +314,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | trufflesecurity/trufflehog | [Fork](https://github.com/benyamin-persia/trufflehog) | new |
 | U-C4N/Autocad-MCP | [Fork](https://github.com/benyamin-persia/Autocad-MCP) | new |
 | upstash/context7 | [Fork](https://github.com/benyamin-persia/context7) | existing |
+| vgrichina/re-skill | [Fork](https://github.com/benyamin-persia/re-skill) | existing |
 | Vincentwei1021/anything2explainer | [Fork](https://github.com/benyamin-persia/anything2explainer) | new |
 | Vincentwei1021/mg-styles-15 | [Fork](https://github.com/benyamin-persia/mg-styles-15) | new |
 | vshulcz/deja-vu | [Fork](https://github.com/benyamin-persia/deja-vu) | new |
@@ -321,4 +326,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 17.
+Pending post reviews or unresolved repository operations: 18.
