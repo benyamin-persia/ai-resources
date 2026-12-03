@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 137 / 500. Verified repository operations: 108.
+Accepted unique text records: 141 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -142,6 +142,10 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 235 | @50Milyontc | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 236 | @DavidMKeyes | Topic: AI-related discussion; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Visible primary text |
 | 237 | @ByHisGrace | Topic: AI-related discussion; Named items: RUSSIA, CONTINUES, ALIGN, ITSELF, WITH. | None identified | Verified expansion |
+| 238 | @CollinxMario | Topic: media generation and editing; Named items: BREAKING, IRANIAN, PRESIDENT, MASOUD, PEZESHKIAN. | None identified | Verified expansion |
+| 239 | @aitakst | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 240 | @iranarmy0 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 241 | @rkmtimes | Topic: AI-related discussion; Named items: ANALYSIS, THAAD, Iron Dome, Silent Hunter, Iron Beam. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -257,4 +261,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 17.
+Pending post reviews or unresolved repository operations: 19.
