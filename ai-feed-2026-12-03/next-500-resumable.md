@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 110 / 500. Verified repository operations: 108.
+Accepted unique text records: 111 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -87,7 +87,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 180 | @xuxiaoxiao666 | Topic: agent orchestration and tool integration, learning and research; Named items: Cua Driver, MCP. | None identified | Verified expansion |
 | 181 | @sefiddev | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 182 | @HuggingModels | Topic: local model inference, media generation and editing; Named items: Meet Parakeet Ultra, TDT, GGUF. | None identified | Visible primary text |
-| 183 | @EthanLinAI | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: SDK, DevTools. | Discovery retry: r help, please include the request ID D5E0:2AA2A4:7626D4:16F0E3E:6B11C38A and timestamp 2026-12-03 19:31:22 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
+| 183 | @EthanLinAI | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: SDK, DevTools. | github.com/daytonaio/dayt... (unresolved) | Verified expansion |
 | 184 | @heyalexmoore | Topic: AI-related discussion; Named items: BREAKING, Premium Logo. | None identified | Visible primary text |
 | 185 | Elyra Future Tech | Topic: media generation and editing, learning and research; Named items: YouTube. | None identified | Verified expansion |
 | 186 | @kalipusitkk | Repository review: luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT. Check upstream setup and license. | [luka0x12/Lyra](https://github.com/benyamin-persia/Lyra) | Verified expansion |
@@ -115,6 +115,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 208 | @CY160909 | Repository review: BaratiLab/mechanical-engineering-skills: 32 agent skills for mechanical engineering design, analysis and manufacturing (19 from Barati Farimani Lab papers). Install: npx skills add . Check upstream setup and license. | [BaratiLab/mechanical-engineering-skills](https://github.com/benyamin-persia/mechanical-engineering-skills) | Verified expansion |
 | 209 | @ToPassTheTimee | Repository review: mocasus/unprompted: Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate . Check upstream setup and license. | [mocasus/unprompted](https://github.com/benyamin-persia/unprompted) | Verified expansion |
 | 210 | @Oluwaphilemon1 | Topic: local model inference, AI-assisted software development; Named items: RTX, The Trick Is Making, GPU, Compute Less, NVIDIA; Reported figures (unverified): 27B, 381 Tokens/s, 24GB, 381 tokens/s. | None identified | Verified expansion |
+| 211 | @Oluwaphilemon1 | Topic: local model inference, agent orchestration and tool integration, AI-assisted software development; Named items: PrismML, Apple Silicon; Reported figures (unverified): 27B, 55.6GB, 5.9GB. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -230,4 +231,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 15.
+Pending post reviews or unresolved repository operations: 16.
