@@ -148,6 +148,7 @@ See also [20 Motion, Animation & Video Tools](20-motion-animation-tools/README.m
 - [10 GitHub Repos for Fable 5.2](10-fable-52-repositories/README.md) — The 10 repositories from flxrnc's post, kept in the original polish → motion → 3D → visuals → captions → export sequence, with your individual fork links.
 - [12 Repositories for Motion Video Production](12-motion-video-repositories/README.md) — Repositories from 0xrivvian's post for topic-to-video workflows, with upstreams and your forks listed one by one.
 - [7 Open-Source 3D Modeling Tools](7-open-source-3d-tools/README.md) — The repositories from The Greatest SV's 3D tools post, organized by modeling, mesh cleanup, splat editing, and web display.
+- [Forma — Pure-Rust 3D Modeling for AI Agents](forma/README.md) — Compact headless mesh/CSG modeling engine with CLI, MCP, CPU-based preview rendering, and CAD/3D exports; includes the source post, upstream, your individual fork, and a note that the post's image and current README report different binary sizes.
 - [11 Repositories for Research-to-Voice Production](11-research-to-video-workflow/README.md) — A research → writing → slides → video → voice stack, with source and fork links plus license cautions from Roundtable Space's post.
 - [Fable 5.2 Creative-App Automation Playbook](fable52-creative-app-automation/README.md) — Tutorial outline for code-driven automation and validation in Blender, 3ds Max, Unreal, Illustrator, and Figma.
 
