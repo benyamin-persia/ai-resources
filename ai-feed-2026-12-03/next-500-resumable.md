@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 120 / 500. Verified repository operations: 108.
+Accepted unique text records: 124 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -79,7 +79,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 172 | @0xCodila | Topic: agent orchestration and tool integration; Named items: GOD, Andrej Karpathy, ULTIMATE, LLM, ASAP. | None identified | Verified expansion |
 | 173 | @maysamlotfi | Topic: AI-related discussion; Named items: Kimi K3.1 Pro, Amazon Ergo. | None identified | Verified expansion |
 | 174 | @Flandermaxx | Topic: media generation and editing; Named items: WHOEVER, WROTE, THIS, ONE-LINE, PROMPT. | None identified | Verified expansion |
-| 175 | @Sprytixl | Repository review: e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents.; google/adk-go: An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.; mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.. Check upstream setup and license. | [e2b-dev/E2B](https://github.com/benyamin-persia/E2B); [google/adk-go](https://github.com/benyamin-persia/adk-go); [mem0ai/mem0](https://github.com/benyamin-persia/mem0); Discovery retry: r help, please include the request ID 9F3A:32D0FE:9AC176:1E12D91:6B11C79C and timestamp 2026-12-03 19:48:44 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
+| 175 | @Sprytixl | Repository review: e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents.; google/adk-go: An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.; mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.. Check upstream setup and license. | [e2b-dev/E2B](https://github.com/benyamin-persia/E2B); [google/adk-go](https://github.com/benyamin-persia/adk-go); [mem0ai/mem0](https://github.com/benyamin-persia/mem0); github.com/browser-use/br... (unresolved); github.com/github/github-... (unresolved); github.com/google-gemini (unresolved); github.com/google-github-... (unresolved); github.com/langchain-ai/l... (unresolved); github.com/microsoft/play... (unresolved); github.com/modelcontextpr... (unresolved) | Verified expansion |
 | 176 | @FoxNews | Topic: AI-related discussion; Named items: NASA, Jonathan Serrie, Fox News Live. | None identified | Visible primary text |
 | 177 | @AmirStillAlive | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 178 | Nauczymy Cię AI | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: PROS, OpenAI, Google Workspace, GPT, GPT-6.2. | None identified | Verified expansion |
@@ -125,6 +125,10 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 218 | Sulaiman Ahmed | Topic: AI-related discussion; Named items: The Islamic Republic, Islamic Republic, Persian Gulf, United Nations Charter, These U.. | None identified | Verified expansion |
 | 219 | @RyLiberty | Topic: AI-related discussion; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Visible primary text |
 | 220 | @footballfanie | Topic: AI-related discussion; Named items: The Azeri. | None identified | Visible primary text |
+| 221 | @_dozham__ | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 222 | @rkmtimes | Topic: AI-related discussion; Named items: UPDATE, The U., Operation Economic Outcast. | None identified | Verified expansion |
+| 223 | 🧚🏻‍♀️🇮🇷🇺🇸🦜Persian Menace | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 224 | The Washington Post | Topic: AI-related discussion; Named items: Persian Gulf. | None identified | Visible primary text |
 
 ## Repository inventory
 
@@ -240,4 +244,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 17.
+Pending post reviews or unresolved repository operations: 19.
