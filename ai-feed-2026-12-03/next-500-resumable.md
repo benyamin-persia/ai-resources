@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 184 / 500. Verified repository operations: 108.
+Accepted unique text records: 190 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -189,6 +189,12 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 282 | Occupy Democrats | Topic: learning and research, business and productivity; Named items: BREAKING, HOLY, EXPLODES, Trump Admin, National Security. | None identified | Verified expansion |
 | 283 | @KavehMadani | Topic: learning and research; Named items: TOEFL, GRE, IELTS. | None identified | Verified expansion |
 | 284 | Daily Iran News | Topic: AI-related discussion; Named items: Million Patriot Battery Radar, NYT, CENCOM. | None identified | Verified expansion |
+| 285 | 🇮🇷Persian Phoenix🐦‍🔥 | Topic: agent orchestration and tool integration; Named items: Prince Reza Pahlavi. | None identified | Verified expansion |
+| 286 | Sulaiman Ahmed | Topic: AI-related discussion; Named items: IRAN, NUCLEAR, PROGRAM, WAS, DECLARED. | None identified | Visible primary text |
+| 287 | @WorldWireHQ | Topic: AI-related discussion; Named items: BREAKING, USA, F35. | None identified | Verified expansion |
+| 288 | @DailyMail | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 289 | Aprajita Nafs Nefes 🦋 Ancient Believer | Topic: AI-related discussion; Named items: REZAEI, DID, NOT, THREATEN, WAR; Reported figures (unverified): 48 hours. | None identified | Verified expansion |
+| 290 | @fomoebka | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: MisalignmentBench, GPT-6.2, HEAD, METRICS.md, Keep Gemini; Reported figures (unverified): 20 minutes, 4 hours, 12 hours. | None identified | Verified expansion |
 
 ## Repository inventory
 
