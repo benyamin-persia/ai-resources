@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 147 / 500. Verified repository operations: 108.
+Accepted unique text records: 155 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -152,6 +152,14 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 245 | @JustAnIranianIr | Topic: AI-related discussion; Named items: PEACE, DEMOCRACY, WOMEN, FREEDOM, INNOVATION. | None identified | Verified expansion |
 | 246 | @rkmtimes | Topic: AI-related discussion; Named items: INITIAL, REPORT, The U., LUCAS. | None identified | Verified expansion |
 | 247 | Commentary: JD Vance leaks | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 248 | @Kanthan2030 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 249 | Iran Arabic Media | Topic: AI-related discussion; Named items: NEW, TRUMP, JUST, WENT, INSIDE. | None identified | Visible primary text |
+| 250 | @NiohBerg | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 251 | Mehdi Mirghaderi 👑🇮🇷 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 252 | @IsraelArmyX | Topic: AI-related discussion; Named items: BREAKING, President Trump, Gadi Eisenkot, PBS, The Hindu. | None identified | Verified expansion |
+| 253 | @suri_washere | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 254 | @Truthtellerftm | Topic: AI-related discussion; Named items: Israeli Harpy. | None identified | Verified expansion |
+| 255 | @MarioNawfal | Topic: AI-related discussion; Named items: Treasury Secretary Scott Bessent, Operation Economic Outcast, The President, EricLDaugh. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -267,4 +275,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 16.
+Pending post reviews or unresolved repository operations: 15.
