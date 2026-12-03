@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 174 / 500. Verified repository operations: 108.
+Accepted unique text records: 181 / 500. Verified repository operations: 108.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -179,6 +179,13 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 272 | @JustAnIranianIr | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 273 | 🧚🏻‍♀️🇮🇷🇺🇸🦜Persian Menace | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 274 | Ali Emami 👊🏼👊🏾👊 ⚡️👑⚡️👊🏿👊🏻👊🏼 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 275 | @rkmtimes | Topic: AI-related discussion; Named items: UPDATE, ANALYSIS, NATO. | None identified | Verified expansion |
+| 276 | @NicholasLissack | Topic: AI-related discussion; Named items: King Reza Pahlavi, The Iranian, Free Iran, Javid Shah. | None identified | Visible primary text |
+| 277 | @pedarsagaval | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 278 | @adrift_mp3 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 279 | @NFL | Topic: AI-related discussion; Named items: TURKEY, LEG, DOWN. | None identified | Visible primary text |
+| 280 | @MarioNawfal | Topic: AI-related discussion; Named items: An Iranian, Gray Eagle, The Pentagon, White House, New York Times. | None identified | Verified expansion |
+| 281 | @HowlingWiglet | Topic: AI-related discussion; Named items: The Safavids. | None identified | Visible primary text |
 
 ## Repository inventory
 
@@ -294,4 +301,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 20.
+Pending post reviews or unresolved repository operations: 22.
