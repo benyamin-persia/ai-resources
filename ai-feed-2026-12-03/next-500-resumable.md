@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 103 / 500. Verified repository operations: 105.
+Accepted unique text records: 105 / 500. Verified repository operations: 106.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -108,6 +108,8 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 201 | @rio_in_ai | Topic: AI-related discussion; Named items: BREAKING, LinkedIn. | None identified | Verified expansion |
 | 202 | @GoogleAIStudio | Topic: AI-related discussion; Named items: API. | None identified | Visible primary text |
 | 203 | @rvaniaaaa | Topic: AI-assisted software development; Named items: WhatsApp, OpenClaw, ClawHub, Claude Opus, API. | github.com/openclaw/openc... (unresolved) | Verified expansion |
+| 204 | José Siles \| AI \| Data | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: FROM, NOW, RUNS, YOUR, PROGRAMS. | Repository link mentioned in replies; not recovered (unresolved) | Verified expansion |
+| 205 | taghi molavi تقی مولوی | Repository review: SamurAIGPT/llm-wiki-agent: A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and m; cytostack/openwolf: Portable project memory across Claude Code, Codex and OpenCode, plus token accounting measured from harness transcripts. Local file I/O, no ; letta-ai/letta: Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.; tmolavi/tm-second-brain: Open-Source, Model-Agnostic, Local-First Memory & Knowledge Infrastructure for AI Agents.; vshulcz/deja-vu: Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff.. Check upstream setup and license. | [SamurAIGPT/llm-wiki-agent](https://github.com/benyamin-persia/llm-wiki-agent); [cytostack/openwolf](https://github.com/benyamin-persia/openwolf); [letta-ai/letta](https://github.com/benyamin-persia/letta); [tmolavi/tm-second-brain](https://github.com/benyamin-persia/tm-second-brain); [vshulcz/deja-vu](https://github.com/benyamin-persia/deja-vu); github.com/AgriciDaniel/c... (unresolved); github.com/doobidoo/mcp-m... (unresolved); github.com/simonw/claude-... (unresolved); github.com/tmolavi/molavi... (unresolved) | Verified expansion |
 
 ## Repository inventory
 
@@ -206,6 +208,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | smtg-ai/claude-squad | [Fork](https://github.com/benyamin-persia/claude-squad) | new |
 | storytold/effectcraft | [Fork](https://github.com/benyamin-persia/effectcraft) | existing |
 | Tejashmakwana/motionmaxxing | [Fork](https://github.com/benyamin-persia/motionmaxxing) | existing |
+| tmolavi/tm-second-brain | [Fork](https://github.com/benyamin-persia/tm-second-brain) | new |
 | trufflesecurity/trufflehog | [Fork](https://github.com/benyamin-persia/trufflehog) | new |
 | U-C4N/Autocad-MCP | [Fork](https://github.com/benyamin-persia/Autocad-MCP) | new |
 | upstash/context7 | [Fork](https://github.com/benyamin-persia/context7) | existing |
@@ -220,4 +223,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 13.
+Pending post reviews or unresolved repository operations: 15.
