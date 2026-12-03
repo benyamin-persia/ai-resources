@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 246 / 500. Verified repository operations: 121.
+Accepted unique text records: 250 / 500. Verified repository operations: 121.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -70,7 +70,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 163 | @AlmustyLabs | Topic: media generation and editing, learning and research, business and productivity; Named items: ComfyUI, InvokeAI, AUTOMATIC1111. | None identified | Verified expansion |
 | 164 | @Igor_Buinevici | Topic: agent orchestration and tool integration, learning and research; Named items: Thanks Rakesh Gohel, Enterprise Guide, Agent Systems, Agents Are Here, BCG. | None identified | Verified expansion |
 | 165 | @Vinay_bharambe | Topic: media generation and editing; Named items: HeyGen. | None identified | Verified expansion |
-| 166 | @RodmanAi | Repository review: anthropics/courses: Anthropic's educational courses; anthropics/prompt-eng-interactive-tutorial: Anthropic's Interactive Prompt Engineering Tutorial; dair-ai/Prompt-Engineering-Guide: 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.; karpathy/nn-zero-to-hero: Neural Networks: Zero to Hero; microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents. Check upstream setup and license. | [anthropics/courses](https://github.com/benyamin-persia/courses); [anthropics/prompt-eng-interactive-tutorial](https://github.com/benyamin-persia/prompt-eng-interactive-tutorial); [dair-ai/Prompt-Engineering-Guide](https://github.com/benyamin-persia/Prompt-Engineering-Guide); [karpathy/nn-zero-to-hero](https://github.com/benyamin-persia/nn-zero-to-hero); [microsoft/ai-agents-for-beginners](https://github.com/benyamin-persia/ai-agents-for-beginners); github.com/GoogleCloudPla... (unresolved); github.com/Shubhamsaboo/a... (unresolved); github.com/anthropics/ant... (unresolved); github.com/crewAIInc/crew... (unresolved); github.com/microsoft/auto... (unresolved); github.com/microsoft/gene... (unresolved); github.com/openai/openai-... (unresolved) | Verified expansion |
+| 166 | @RodmanAi | Repository review: anthropics/courses: Anthropic's educational courses; anthropics/prompt-eng-interactive-tutorial: Anthropic's Interactive Prompt Engineering Tutorial; dair-ai/Prompt-Engineering-Guide: 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.; karpathy/nn-zero-to-hero: Neural Networks: Zero to Hero; microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents. Check upstream setup and license. | [anthropics/courses](https://github.com/benyamin-persia/courses); [anthropics/prompt-eng-interactive-tutorial](https://github.com/benyamin-persia/prompt-eng-interactive-tutorial); [dair-ai/Prompt-Engineering-Guide](https://github.com/benyamin-persia/Prompt-Engineering-Guide); [karpathy/nn-zero-to-hero](https://github.com/benyamin-persia/nn-zero-to-hero); [microsoft/ai-agents-for-beginners](https://github.com/benyamin-persia/ai-agents-for-beginners); Discovery retry: help, please include the request ID 9AD0:27DB72:156EC3C:42975D3:6B11DD9C and timestamp 2026-12-03 21:22:36 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
 | 167 | @kinderlayer | Topic: AI-related discussion; Named items: Claude Fable, Claude Opus. | None identified | Verified expansion |
 | 168 | @Officially_Dev_ | Topic: AI-assisted software development, business and productivity; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
 | 169 | @nrqa__ | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: WHAT, THE, THIS, Claude Code. | github.com/Asymptote-Labs... (unresolved) | Verified expansion |
@@ -251,6 +251,10 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 344 | @Bitwise | Topic: AI-assisted software development, learning and research; Named items: On Wednesday, ECC, RSA. | None identified | Verified expansion |
 | 345 | @cz_binance | Topic: AI-related discussion; Named items: FUD, PQC, TradFi. | None identified | Verified expansion |
 | 346 | @TheBlockCo | Topic: AI-assisted software development; Named items: THE, STARTING, BLOCK, MARA, Isabel Foxen Duke. | None identified | Verified expansion |
+| 347 | @TheBlockCo | Topic: AI-assisted software development, learning and research; Named items: THE, BLOCK, Canton Network, Digital Asset, Nomura Research Institute; Media not independently evaluated. | None identified | Verified expansion |
+| 348 | @firuzeijamegan1 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 349 | @nic_carter | Topic: AI-related discussion; Named items: KEM, FUD, CEO. | None identified | Verified expansion |
+| 350 | @AmirAli_Insider | Topic: AI-related discussion; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -379,4 +383,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 22.
+Pending post reviews or unresolved repository operations: 23.
