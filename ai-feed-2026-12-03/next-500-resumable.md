@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 85 / 500. Verified repository operations: 104.
+Accepted unique text records: 89 / 500. Verified repository operations: 105.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -90,6 +90,10 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 183 | @EthanLinAI | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: SDK, DevTools. | github.com/daytonaio/dayt... (unresolved) | Verified expansion |
 | 184 | @heyalexmoore | Topic: AI-related discussion; Named items: BREAKING, Premium Logo. | None identified | Visible primary text |
 | 185 | Elyra Future Tech | Topic: media generation and editing, learning and research; Named items: YouTube. | None identified | Verified expansion |
+| 186 | @kalipusitkk | Repository review: luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT. Check upstream setup and license. | [luka0x12/Lyra](https://github.com/benyamin-persia/Lyra) | Verified expansion |
+| 187 | @X1Kafadzhy | Topic: AI-assisted software development; Named items: Claude Code. | None identified | Verified expansion |
+| 188 | @Akasheth_ | Topic: agent orchestration and tool integration, AI-assisted software development, learning and research; Named items: FREE, GenCode, CLI. | None identified | Verified expansion |
+| 189 | @mr_kozh | Topic: AI-assisted software development, media generation and editing, learning and research; Named items: Deep Research, GitHub, SKU. | None identified | Verified expansion |
 
 ## Repository inventory
 
@@ -159,6 +163,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | letta-ai/letta | [Fork](https://github.com/benyamin-persia/letta) | existing |
 | LottieFiles/motion-design-skill | [Fork](https://github.com/benyamin-persia/motion-design-skill) | existing |
 | LTplus-AG/ifc-lite | [Fork](https://github.com/benyamin-persia/ifc-lite) | new |
+| luka0x12/Lyra | [Fork](https://github.com/benyamin-persia/Lyra) | new |
 | manycore-research/SpatialLM | [Fork](https://github.com/benyamin-persia/SpatialLM) | new |
 | mem0ai/mem0 | [Fork](https://github.com/benyamin-persia/mem0) | existing |
 | mhyrr/sketchup-mcp | [Fork](https://github.com/benyamin-persia/sketchup-mcp) | new |
