@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 208 / 500. Verified repository operations: 121.
+Accepted unique text records: 212 / 500. Verified repository operations: 121.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -213,6 +213,10 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 306 | @taki_auto | Repository review: FFmpeg/FFmpeg: Mirror of https://git.ffmpeg.org/ffmpeg.git; blender/blender: Official mirror of Blender; cocopon/tweakpane: :control_knobs: Compact GUI for fine-tuning parameters and monitoring value changes; greensock/GSAP: GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plu; librosa/librosa: Python library for audio and music analysis. Check upstream setup and license. | [FFmpeg/FFmpeg](https://github.com/benyamin-persia/FFmpeg); [blender/blender](https://github.com/benyamin-persia/blender); [cocopon/tweakpane](https://github.com/benyamin-persia/tweakpane); [greensock/GSAP](https://github.com/benyamin-persia/GSAP); [librosa/librosa](https://github.com/benyamin-persia/librosa); [m-bain/whisperX](https://github.com/benyamin-persia/whisperX); [mrdoob/three.js](https://github.com/benyamin-persia/three.js); [pmndrs/react-postprocessing](https://github.com/benyamin-persia/react-postprocessing); github.com/Alchemist0823 (unresolved); github.com/ManimCommunity... (unresolved); github.com/WordPress/open... (unresolved); github.com/airbnb/lottie-... (unresolved); github.com/annnguyentt/an... (unresolved); github.com/lottiefiles/mo... (unresolved); github.com/lucasmarkes/ha... (unresolved); github.com/motiondivision... (unresolved); github.com/pmndrs/react-t... (unresolved); github.com/remotion-dev/r... (unresolved); github.com/remotion-dev/s... (unresolved); github.com/wheresryan22/a... (unresolved) | Verified expansion |
 | 307 | @OrcaCyberHQ | Topic: local model inference; Named items: OrcaCyber, Original Ergo, DeepSWE, GPT-6, FMR-Bench; Reported figures (unverified): 55B, 459.79 GB. | None identified | Verified expansion |
 | 308 | Sulaiman Ahmed | Topic: AI-related discussion; Named items: BREAKING, NVIDIA, CEO, JENSEN, HUANG; Media not independently evaluated. | None identified | Verified expansion |
+| 309 | منزوی در بی نهایت 𓄂☼ reposted | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 310 | @vexoragta6 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
+| 311 | @H_Arya1 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Verified expansion |
+| 312 | @AmirAli_Insider | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 
 ## Repository inventory
 
