@@ -1,6 +1,6 @@
 # Next 500 X AI posts — checkpoint
 
-Accepted unique text records: 221 / 500. Verified repository operations: 121.
+Accepted unique text records: 224 / 500. Verified repository operations: 121.
 Deduplicated by normalized primary text (conservative: distinct reposts with identical text may be merged). Native X AI UI; exact post IDs, chronology and media are not independently established. Automated notes use observed entities, links and verified repository descriptions. No Telegram operations.
 
 | # | Author | Note | Repositories | Expansion evidence |
@@ -79,7 +79,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 172 | @0xCodila | Topic: agent orchestration and tool integration; Named items: GOD, Andrej Karpathy, ULTIMATE, LLM, ASAP. | None identified | Verified expansion |
 | 173 | @maysamlotfi | Topic: AI-related discussion; Named items: Kimi K3.1 Pro, Amazon Ergo. | None identified | Verified expansion |
 | 174 | @Flandermaxx | Topic: media generation and editing; Named items: WHOEVER, WROTE, THIS, ONE-LINE, PROMPT. | None identified | Verified expansion |
-| 175 | @Sprytixl | Repository review: e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents.; google/adk-go: An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.; mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.. Check upstream setup and license. | [e2b-dev/E2B](https://github.com/benyamin-persia/E2B); [google/adk-go](https://github.com/benyamin-persia/adk-go); [mem0ai/mem0](https://github.com/benyamin-persia/mem0); Discovery retry: help, please include the request ID 958E:15EDA9:130A809:3C0179E:6B11DA8D and timestamp 2026-12-03 21:09:33 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
+| 175 | @Sprytixl | Repository review: e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents.; google/adk-go: An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.; mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.. Check upstream setup and license. | [e2b-dev/E2B](https://github.com/benyamin-persia/E2B); [google/adk-go](https://github.com/benyamin-persia/adk-go); [mem0ai/mem0](https://github.com/benyamin-persia/mem0); github.com/browser-use/br... (unresolved); github.com/github/github-... (unresolved); github.com/google-gemini (unresolved); github.com/google-github-... (unresolved); github.com/langchain-ai/l... (unresolved); github.com/microsoft/play... (unresolved); github.com/modelcontextpr... (unresolved) | Verified expansion |
 | 176 | @FoxNews | Topic: AI-related discussion; Named items: NASA, Jonathan Serrie, Fox News Live. | None identified | Visible primary text |
 | 177 | @AmirStillAlive | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 178 | Nauczymy Cię AI | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: PROS, OpenAI, Google Workspace, GPT, GPT-6.2. | None identified | Verified expansion |
@@ -87,7 +87,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 180 | @xuxiaoxiao666 | Topic: agent orchestration and tool integration, learning and research; Named items: Cua Driver, MCP. | None identified | Verified expansion |
 | 181 | @sefiddev | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 182 | @HuggingModels | Topic: local model inference, media generation and editing; Named items: Meet Parakeet Ultra, TDT, GGUF. | None identified | Visible primary text |
-| 183 | @EthanLinAI | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: SDK, DevTools. | Discovery retry: help, please include the request ID 958C:1DCDD7:1355137:3CDCC3A:6B11DA8D and timestamp 2026-12-03 21:09:33 UTC. For more on scraping GitHub and how it may affect your rights, plea (unresolved) | Verified expansion |
+| 183 | @EthanLinAI | Topic: agent orchestration and tool integration, AI-assisted software development; Named items: SDK, DevTools. | github.com/daytonaio/dayt... (unresolved) | Verified expansion |
 | 184 | @heyalexmoore | Topic: AI-related discussion; Named items: BREAKING, Premium Logo. | None identified | Visible primary text |
 | 185 | Elyra Future Tech | Topic: media generation and editing, learning and research; Named items: YouTube. | None identified | Verified expansion |
 | 186 | @kalipusitkk | Repository review: luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT. Check upstream setup and license. | [luka0x12/Lyra](https://github.com/benyamin-persia/Lyra) | Verified expansion |
@@ -226,6 +226,9 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 319 | @charsogh | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 320 | @mohamma04514609 | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 321 | Sulaiman Ahmed | Topic: AI-related discussion; Named items: MUCH, WINNING. | None identified | Visible primary text |
+| 322 | Satrapirani🇮🇷 reposted | Topic: AI-related discussion; Named items: PahlaviComms. | None identified | Verified expansion |
+| 323 | Bitcoin Magazine | Topic: AI-related discussion; Named items: JUST, Michael Saylor. | None identified | Visible primary text |
+| 324 | @GoddyKing666 | Topic: AI-related discussion; No specific technical artifact identified from the captured text; Media not independently evaluated. | None identified | Visible primary text |
 
 ## Repository inventory
 
@@ -354,4 +357,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 25.
+Pending post reviews or unresolved repository operations: 23.
