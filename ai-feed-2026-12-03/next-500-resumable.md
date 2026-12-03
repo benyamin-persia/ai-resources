@@ -79,7 +79,7 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | 172 | @0xCodila | Topic: agent orchestration and tool integration; Named items: GOD, Andrej Karpathy, ULTIMATE, LLM, ASAP. | None identified | Verified expansion |
 | 173 | @maysamlotfi | Topic: AI-related discussion; Named items: Kimi K3.1 Pro, Amazon Ergo. | None identified | Verified expansion |
 | 174 | @Flandermaxx | Topic: media generation and editing; Named items: WHOEVER, WROTE, THIS, ONE-LINE, PROMPT. | None identified | Verified expansion |
-| 175 | @Sprytixl | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GitHub, MCP, E2B; Reported figures (unverified): 10 repos. | None identified | Verified expansion |
+| 175 | @Sprytixl | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: GitHub, MCP, E2B; Reported figures (unverified): 10 repos. | Discovery retry: Command '['gh', 'api', '-X', 'GET', 'search/repositories', '-f', 'q=user:github github- in:name', '--jq', '.items[].full_name']' timed out after 35 seconds (unresolved) | Verified expansion |
 | 176 | @FoxNews | Topic: AI-related discussion; Named items: NASA, Jonathan Serrie, Fox News Live. | None identified | Visible primary text |
 | 177 | @AmirStillAlive | Topic: AI-related discussion; No specific technical artifact identified from the captured text. | None identified | Visible primary text |
 | 178 | Nauczymy Cię AI | Topic: agent orchestration and tool integration, AI-assisted software development, media generation and editing; Named items: PROS, OpenAI, Google Workspace, GPT, GPT-6.2. | None identified | Verified expansion |
@@ -192,4 +192,4 @@ Deduplicated by normalized primary text (conservative: distinct reposts with ide
 | yamadashy/repomix | [Fork](https://github.com/benyamin-persia/repomix) | new |
 | yunfanye/openhouse-3d | [Fork](https://github.com/benyamin-persia/openhouse-3d) | new |
 
-Pending post reviews or unresolved repository operations: 14.
+Pending post reviews or unresolved repository operations: 9.
