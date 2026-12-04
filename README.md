@@ -46,6 +46,10 @@ See the [workflow and handoff](WORKFLOW_AND_HANDOFF.md) for the project's purpos
 
 - [Five local AI repositories](5-local-ai-repositories-shoumya/README.md) — Local AI & Inference; source-attributed repository list and individual fork checks.
 
+### Retrieval & RAG
+
+- [PixelRAG and Blockify — Akshay Pachaar](pixelrag-blockify-akshay/README.md) — Visual screenshot-native RAG plus the Blockify IdeaBlock approach linked in the quoted article; both individual forks are verified, with benchmark and Blockify license caveats.
+
 ### Marketing & SEO
 
 - [Five marketing repositories](5-marketing-repositories-shoumya/README.md) — OpenSEO, Newsjack, Elmo, ChatbotX, and Awesome Design Stack; individual verified forks and source attribution.
