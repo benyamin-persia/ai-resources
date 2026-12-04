@@ -281,6 +281,10 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 - [Conqueror — SEO + AI-search visibility platform](conqueror/README.md) — Website shared by Khanomzadehh for finding Google-growth opportunities; describes AI-agent-assisted research, content creation/refresh, publishing, rankings, and AI-citation tracking. No GitHub repository was linked to fork.
 - [Five AI SEO Bots Post](julian-goldie-seo-bots/README.md) — Julian Goldie's X video describes five proposed SEO-agent roles and links to a Skool group. No GitHub repositories or the referenced prompt article were linked.
 
+## AI Game Development
+
+- [OhMyGame — Open-Source AI Game Studio](ohmygame/README.md) — WhiteTowerAI's game-making desktop app shared by Jonny; individual fork verified, with beta/platform availability and telemetry caveats noted.
+
 ## Developer Platforms
 
 - [CloakBrowser — Shoumya23](cloakbrowser-shoumya/README.md) — Forked browser automation toolkit with isolated profiles; upstream advertises bot-detection evasion, so the entry includes an authorization and terms-of-use caveat.
