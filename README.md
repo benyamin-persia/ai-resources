@@ -36,6 +36,8 @@ See the [workflow and handoff](WORKFLOW_AND_HANDOFF.md) for the project's purpos
 
 ## Repositories
 
+- [10 GitHub Repositories for AI Workflow Automation](10-ai-workflow-automation-divyansh/README.md) — Activepieces, Windmill, Trigger.dev, Oxylabs Web API MCP, Hatchet, Temporal, Node-RED, Kestra, n8n, and Dify; all ten paired with individually verified forks.
+
 - [30 AI Websites — Sati Rewriter](30-ai-websites-sati/README.md) — Partial capture of the post: Raphael AI and Krea AI are the only visible entries; the other 28 are not inferred. No repositories were linked to fork.
 
 - [X AI feed resource catalog — November 30, 2026](ai-feed-2026-11-30/README.md) — RAG-Anything, verified new fork, technical report, and a clearly marked unverified API lead.
