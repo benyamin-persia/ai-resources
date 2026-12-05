@@ -10,6 +10,8 @@ A searchable Markdown knowledge archive for useful ideas from X and other user-s
 
 ## Agent architectures & automation
 
+- [Grok team for trend analysis and social content adaptation](../grok-viral-content-workflow-sati/README.md)
+
 - [Agent Browser: accessible browser control](agents/browser-accessibility-agent.md)
 - [WebBrain: local browser assistant](agents/local-browser-agent.md)
 - [Separate planning and execution models](agents/planner-executor-routing.md)
