@@ -259,6 +259,7 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 
 ## AI Model Platforms
 
+- [Claude Code with a Local Ollama Model — Mohini Shewale](claude-code-ollama-local-smohinii/README.md) — The post's screenshot shows Qwen3-Coder through Ollama, not a local Claude model; includes official setup references and caveats about billing, rate limits, and data routing. No GitHub repo was linked.
 - [Uzu + DFlash + Weaver — Avi Chawla](uzu-dflash-weaver-avichawla/README.md) — Local speculative-decoding post and quoted technical article, paired with your individually verified Uzu fork; benchmark claims are attributed and kept separate by setup.
 - [OpenSet Local / openset-llm — Maysam Lotfi](openset-llm-maysamlotfi/README.md) — Source post's local CPU inference comparison, paired with your individual upstream fork and a check of hardware and speed claims.
 - [LLM.OS — Qwen in a Browser Tab](browser-llm-os/README.md) — Tesseracted Labs' local WebAssembly demo, its Qwen/Unsloth model notes, and the individual fork results for its `llm.asm` and `unkernel` inspirations.
