@@ -36,6 +36,8 @@ See the [workflow and handoff](WORKFLOW_AND_HANDOFF.md) for the project's purpos
 
 ## Repositories
 
+- [9 Open-Source Tools for Web Intelligence and AI Development](9-web-intelligence-tools-smrati/README.md) — Playwright, Scrapy, Browser Use, OpenSearch, Meilisearch, LlamaIndex, RAGFlow, Oxylabs Web API MCP, and Crawl4AI, each paired with your individually verified fork.
+
 - [10 GitHub Repositories for AI Workflow Automation](10-ai-workflow-automation-divyansh/README.md) — Activepieces, Windmill, Trigger.dev, Oxylabs Web API MCP, Hatchet, Temporal, Node-RED, Kestra, n8n, and Dify; all ten paired with individually verified forks.
 
 - [30 AI Websites — Sati Rewriter](30-ai-websites-sati/README.md) — Partial capture of the post: Raphael AI and Krea AI are the only visible entries; the other 28 are not inferred. No repositories were linked to fork.
