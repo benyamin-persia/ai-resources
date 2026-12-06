@@ -239,6 +239,7 @@ All 14 repositories from 0xnicc0's post, with upstreams and the individual forks
 
 ### Design & Creative Tools
 
+- [UI/UX Pro Max Skill — The Great Payam](ui-ux-pro-max-thegreatpayam/README.md) — Separate source entry for the Persian recommendation; links your existing individually forked MIT upstream and cross-references earlier catalog coverage.
 - [beUI — Animated React and React Native Components](beui-codecloude/README.md) — Code Cloud's component-library post, with the upstream and your individually verified fork; post-advertised counts and claims are attributed.
 - [Five Repositories for Agent-Assisted Blender Work — Kenonews](kenonews-blender-agent-workflow/README.md) — Five-tool workflow with individual upstream/fork links; three missing forks were created one by one.
 - [Stageshow UI Skill](stageshow-skill/README.md) — Product-style React UI guidance for coding agents, with install instructions and your individually verified fork.
@@ -259,6 +260,9 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 
 ## AI Model Platforms
 
+- [Venice and NoTrack — The_MissAI](venice-notrack-missai/README.md) — Two hosted AI services from a Persian post, with their official product and privacy disclosures checked; NoTrack's 30-day chat retention and first-party analytics qualify the homepage's “no memory/no tracking” messaging. No GitHub repos to fork.
+- [NoTrack — ai_ba_reza](notrack-ai-ai-ba-reza/README.md) — Separate source entry for the browser-based, account-free AI recommendation; cross-references the current service/privacy notes. No GitHub repo to fork.
+- [NoTrack — The_MissAI (December 5)](notrack-ai-missai-2026-12-05/README.md) — Separate source entry for the earlier web/mobile post; distinguishes vendor claims from the current policy's chat retention and metadata disclosures. No GitHub repo to fork.
 - [Claude Code with a Local Ollama Model — Mohini Shewale](claude-code-ollama-local-smohinii/README.md) — The post's screenshot shows Qwen3-Coder through Ollama, not a local Claude model; includes official setup references and caveats about billing, rate limits, and data routing. No GitHub repo was linked.
 - [Uzu + DFlash + Weaver — Avi Chawla](uzu-dflash-weaver-avichawla/README.md) — Local speculative-decoding post and quoted technical article, paired with your individually verified Uzu fork; benchmark claims are attributed and kept separate by setup.
 - [OpenSet Local / openset-llm — Maysam Lotfi](openset-llm-maysamlotfi/README.md) — Source post's local CPU inference comparison, paired with your individual upstream fork and a check of hardware and speed claims.
