@@ -85,6 +85,7 @@ See the [workflow and handoff](WORKFLOW_AND_HANDOFF.md) for the project's purpos
 
 ### AI Agent Frameworks & Infrastructure
 
+- [MCPFS — MCP Servers as a Read-Only Filesystem](mcpfs-vi4m/README.md) — Linux developer demo that exposes MCP tools, resources, and skills through FUSE or virtio-fs; includes your individual fork and upstream production-readiness/security cautions.
 - [Total Recall — proactive cross-agent memory](total-recall/README.md) — Early-beta hosted project introduced by its builder as a shared agent memory; the official site describes local-first capture and retrieval. The post links to a waitlist, not a public source repository, so there is no project repo to fork.
 - [Build an AI Agent: Eight Steps to Production — Aamir Ansar](ai-agent-build-eight-steps-aamir/README.md) — Source-attributed planning checklist and tool names; no GitHub repositories were linked to fork.
 - [10 Claude Code Skill Repositories — Suraj Sharma](10-claude-code-skill-repos-suraj/README.md) — All ten projects paired with individually verified upstreams/forks; only the missing Archify fork was newly created.
