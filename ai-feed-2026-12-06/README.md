@@ -2,16 +2,18 @@
 
 600 feed traversal fingerprints, 584 saved post records. Includes unrelated feed items; not a certified chronological AI-only archive.
 
-**Verified GitHub forks:** 121 (76 created during this session). **Status:** 600-post index; additional forks being verified.
+**Verified GitHub forks:** 129 (81 created during this session). **Status:** Exact and previously resolved repository links processed; shortened-link review remains.
 
 ## GitHub repositories
 
 | Upstream | Personal fork | Status |
 |---|---|---|
+| [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | [Fork](https://github.com/benyamin-persia/ChatTTS) | New |
 | [3b1b/manim](https://github.com/3b1b/manim) | [Fork](https://github.com/benyamin-persia/3b1b-manim) | New |
 | [a2aproject/A2A](https://github.com/a2aproject/A2A) | [Fork](https://github.com/benyamin-persia/A2A) | Existing |
 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | [Fork](https://github.com/benyamin-persia/activepieces) | Existing |
 | [Adam-CAD/CADAM](https://github.com/Adam-CAD/CADAM) | [Fork](https://github.com/benyamin-persia/CADAM) | New |
+| [adobe/leonardo](https://github.com/adobe/leonardo) | [Fork](https://github.com/benyamin-persia/leonardo) | New |
 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | [Fork](https://github.com/benyamin-persia/MuseLink) | New |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | [Fork](https://github.com/benyamin-persia/agno) | Existing |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | [Fork](https://github.com/benyamin-persia/mcp-for-blender) | Existing |
@@ -31,12 +33,14 @@
 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | [Fork](https://github.com/benyamin-persia/ruff) | Existing |
 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [Fork](https://github.com/benyamin-persia/ARTEX) | New |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | [Fork](https://github.com/benyamin-persia/litellm) | Existing |
+| [blender/blender](https://github.com/blender/blender) | [Fork](https://github.com/benyamin-persia/blender) | Existing |
 | [CapSoftware/Cap](https://github.com/CapSoftware/Cap) | [Fork](https://github.com/benyamin-persia/Cap) | New |
 | [ccrma/chuck](https://github.com/ccrma/chuck) | [Fork](https://github.com/benyamin-persia/chuck) | New |
 | [csound/csound](https://github.com/csound/csound) | [Fork](https://github.com/benyamin-persia/csound) | New |
 | [DIYgod/pinky](https://github.com/DIYgod/pinky) | [Fork](https://github.com/benyamin-persia/pinky) | New |
 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | [Fork](https://github.com/benyamin-persia/Claude-Code-Game-Studios) | Existing |
 | [DrCintas/quantum-safe](https://github.com/DrCintas/quantum-safe) | [Fork](https://github.com/benyamin-persia/quantum-safe) | New |
+| [e2b-dev/E2B](https://github.com/e2b-dev/E2B) | [Fork](https://github.com/benyamin-persia/E2B) | Existing |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | [Fork](https://github.com/benyamin-persia/Understand-Anything) | New |
 | [Factory-AI/migrate-post-quantum](https://github.com/Factory-AI/migrate-post-quantum) | [Fork](https://github.com/benyamin-persia/migrate-post-quantum) | New |
 | [fatedier/frp](https://github.com/fatedier/frp) | [Fork](https://github.com/benyamin-persia/frp) | New |
@@ -65,6 +69,7 @@
 | [josch/img2pdf](https://github.com/josch/img2pdf) | [Fork](https://github.com/benyamin-persia/img2pdf) | New |
 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [Fork](https://github.com/benyamin-persia/khoj) | New |
 | [kripken/ammo.js](https://github.com/kripken/ammo.js) | [Fork](https://github.com/benyamin-persia/ammo.js) | New |
+| [librosa/librosa](https://github.com/librosa/librosa) | [Fork](https://github.com/benyamin-persia/librosa) | Existing |
 | [LMMS/lmms](https://github.com/LMMS/lmms) | [Fork](https://github.com/benyamin-persia/lmms) | New |
 | [logseq/logseq](https://github.com/logseq/logseq) | [Fork](https://github.com/benyamin-persia/logseq) | New |
 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | [Fork](https://github.com/benyamin-persia/Lyra) | Existing |
@@ -103,6 +108,7 @@
 | [PusuPav/social-radar](https://github.com/PusuPav/social-radar) | [Fork](https://github.com/benyamin-persia/social-radar) | New |
 | [qdrant/qdrant](https://github.com/qdrant/qdrant) | [Fork](https://github.com/benyamin-persia/qdrant) | New |
 | [raine/claude-history](https://github.com/raine/claude-history) | [Fork](https://github.com/benyamin-persia/claude-history) | New |
+| [rany2/edge-tts](https://github.com/rany2/edge-tts) | [Fork](https://github.com/benyamin-persia/edge-tts) | New |
 | [ros2/ros2](https://github.com/ros2/ros2) | [Fork](https://github.com/benyamin-persia/ros2) | New |
 | [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat) | [Fork](https://github.com/benyamin-persia/rowboat) | New |
 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | [Fork](https://github.com/benyamin-persia/rtk) | Existing |
@@ -117,6 +123,7 @@
 | [spotify/pedalboard](https://github.com/spotify/pedalboard) | [Fork](https://github.com/benyamin-persia/pedalboard) | New |
 | [svg/svgo](https://github.com/svg/svgo) | [Fork](https://github.com/benyamin-persia/svgo) | New |
 | [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | [Fork](https://github.com/benyamin-persia/faster-whisper) | Existing |
+| [tanweai/pua](https://github.com/tanweai/pua) | [Fork](https://github.com/benyamin-persia/pua) | New |
 | [tldraw/tldraw](https://github.com/tldraw/tldraw) | [Fork](https://github.com/benyamin-persia/tldraw) | New |
 | [trycua/cua](https://github.com/trycua/cua) | [Fork](https://github.com/benyamin-persia/cua) | Existing |
 | [upscayl/upscayl](https://github.com/upscayl/upscayl) | [Fork](https://github.com/benyamin-persia/upscayl) | Existing |
@@ -129,6 +136,7 @@
 | [XPOZpublic/lead-gen-agent](https://github.com/XPOZpublic/lead-gen-agent) | [Fork](https://github.com/benyamin-persia/lead-gen-agent) | New |
 | [yetone/magpie](https://github.com/yetone/magpie) | [Fork](https://github.com/benyamin-persia/magpie) | New |
 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | [Fork](https://github.com/benyamin-persia/yt-dlp) | Existing |
+| [zahT3/china](https://github.com/zahT3/china) | [Fork](https://github.com/benyamin-persia/china) | New |
 
 ## Resource directory
 
