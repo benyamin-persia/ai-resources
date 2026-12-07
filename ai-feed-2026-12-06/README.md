@@ -1,8 +1,8 @@
 # AI resource collection | December 6, 2026
 
-400 feed traversal fingerprints, 391 saved post records. Includes unrelated feed items; not a certified chronological AI-only archive.
+600 feed traversal fingerprints, 584 saved post records. Includes unrelated feed items; not a certified chronological AI-only archive.
 
-**Verified GitHub forks:** 121 (76 created during this session). **Status:** Exact and previously resolved repository links processed; shortened-link review remains.
+**Verified GitHub forks:** 121 (76 created during this session). **Status:** 600-post index; additional forks being verified.
 
 ## GitHub repositories
 
@@ -136,6 +136,7 @@ Links extracted from public feed text. External destinations and claims are not 
 
 ### Skills and plugins
 
+- [7.ai](https://7.ai)
 - [aaryan1524.github.io/Visualize/](https://aaryan1524.github.io/Visualize/)
 - [agent-browser.dev/desktop](https://agent-browser.dev/desktop)
 - [aitmpl.com](https://aitmpl.com)
@@ -145,6 +146,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [anthropic.skilljar.com/claude-code-101](https://anthropic.skilljar.com/claude-code-101)
 - [anthropic.skilljar.com/claude-code-in](https://anthropic.skilljar.com/claude-code-in)
 - [changedetection.io](https://changedetection.io)
+- [claude.ai](https://claude.ai)
 - [claude.ai/code](https://claude.ai/code)
 - [code.claude.com/docs/en/best-p](https://code.claude.com/docs/en/best-p)
 - [code.claude.com/docs/en/hooks](https://code.claude.com/docs/en/hooks)
@@ -153,6 +155,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [code.claude.com/docs/en/overvi](https://code.claude.com/docs/en/overvi)
 - [code.claude.com/docs/en/skills](https://code.claude.com/docs/en/skills)
 - [code.claude.com/docs/en/sub-ag](https://code.claude.com/docs/en/sub-ag)
+- [draw.io](https://draw.io)
 - [imp.i384100.net/3km3Nr](https://imp.i384100.net/3km3Nr)
 - [imp.i384100.net/5k1x3N](https://imp.i384100.net/5k1x3N)
 - [imp.i384100.net/9Vyr33](https://imp.i384100.net/9Vyr33)
@@ -172,12 +175,17 @@ Links extracted from public feed text. External destinations and claims are not 
 - [modelscope.cn/events/247/](https://modelscope.cn/events/247/)
 - [surething.io](https://surething.io)
 - [transcribe.so](https://transcribe.so)
+- [tryjuice.ai](https://tryjuice.ai)
+- [tryjuice.ai/platform](https://tryjuice.ai/platform)
 - [web.dev/learn/design](https://web.dev/learn/design)
 - [x.ai](https://x.ai)
+- [youtube.com/watch](https://youtube.com/watch)
 
 ### Models and inference
 
+- [7.ai](https://7.ai)
 - [aaryan1524.github.io/Visualize/](https://aaryan1524.github.io/Visualize/)
+- [academy.claude.com](https://academy.claude.com)
 - [academy.openai.com](https://academy.openai.com)
 - [agent-browser.dev/desktop](https://agent-browser.dev/desktop)
 - [ai.meta.com/resources/](https://ai.meta.com/resources/)
@@ -188,6 +196,8 @@ Links extracted from public feed text. External destinations and claims are not 
 - [anthropic.skilljar.com/claude-code-in](https://anthropic.skilljar.com/claude-code-in)
 - [arxiv.org/abs/2603.19461](https://arxiv.org/abs/2603.19461)
 - [arxiv.org/abs/2603.28052](https://arxiv.org/abs/2603.28052)
+- [arxiv.org/abs/2604.18556](https://arxiv.org/abs/2604.18556)
+- [arxiv.org/abs/2605.00649](https://arxiv.org/abs/2605.00649)
 - [arxiv.org/abs/2609.17817](https://arxiv.org/abs/2609.17817)
 - [arxiv.org/abs/2609.30297](https://arxiv.org/abs/2609.30297)
 - [arxiv.org/abs/2610.09239](https://arxiv.org/abs/2610.09239)
@@ -212,6 +222,8 @@ Links extracted from public feed text. External destinations and claims are not 
 - [code.claude.com/docs/en/sub-ag](https://code.claude.com/docs/en/sub-ag)
 - [colab.research.google.com](https://colab.research.google.com)
 - [context.dev](https://context.dev)
+- [course.fast.ai](https://course.fast.ai)
+- [cs50.harvard.edu/ai/](https://cs50.harvard.edu/ai/)
 - [cursor.com](https://cursor.com)
 - [d-id.com](https://d-id.com)
 - [dair.ai](https://dair.ai)
@@ -219,7 +231,9 @@ Links extracted from public feed text. External destinations and claims are not 
 - [deeplearning.ai/courses/](https://deeplearning.ai/courses/)
 - [deepswap.ai](https://deepswap.ai)
 - [developer.nvidia.com/cuda](https://developer.nvidia.com/cuda)
+- [draw.io](https://draw.io)
 - [elevenlabs.io](https://elevenlabs.io)
+- [fast.ai](https://fast.ai)
 - [gamma.app](https://gamma.app)
 - [grok.com/builders](https://grok.com/builders)
 - [huggingface.co/Comfy-Org/YuE2](https://huggingface.co/Comfy-Org/YuE2)
@@ -240,6 +254,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [imp.i384100.net/enkbGz](https://imp.i384100.net/enkbGz)
 - [imp.i384100.net/jR61k5](https://imp.i384100.net/jR61k5)
 - [imp.i384100.net/n4WzQV](https://imp.i384100.net/n4WzQV)
+- [introtodeeplearning.com](https://introtodeeplearning.com)
 - [jasper.ai/free](https://jasper.ai/free)
 - [junie.jetbrains.com](https://junie.jetbrains.com)
 - [kiro.dev/students/](https://kiro.dev/students/)
@@ -248,6 +263,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [langchain.com/blog](https://langchain.com/blog)
 - [learn.microsoft.com/en-us/training/](https://learn.microsoft.com/en-us/training/)
 - [lebrel.ai/chat](https://lebrel.ai/chat)
+- [lite.ego.app](https://lite.ego.app)
 - [magnific.ai](https://magnific.ai)
 - [modelscope.cn](https://modelscope.cn)
 - [modelscope.cn/events/247](https://modelscope.cn/events/247)
@@ -271,14 +287,18 @@ Links extracted from public feed text. External destinations and claims are not 
 - [runable.com](https://runable.com)
 - [runwayml.com](https://runwayml.com)
 - [sadtalker.ai](https://sadtalker.ai)
+- [see.stanford.edu/Course/CS229](https://see.stanford.edu/Course/CS229)
 - [serv00.com](https://serv00.com)
 - [skillsbuild.org](https://skillsbuild.org)
+- [stepfun.com/step-5](https://stepfun.com/step-5)
 - [suno.com](https://suno.com)
 - [surething.io](https://surething.io)
 - [sylvan820.github.io/D-MTP/](https://sylvan820.github.io/D-MTP/)
 - [tavily.com/pricing](https://tavily.com/pricing)
 - [todayai.cn](https://todayai.cn)
 - [transcribe.so](https://transcribe.so)
+- [tryjuice.ai](https://tryjuice.ai)
+- [tryjuice.ai/platform](https://tryjuice.ai/platform)
 - [uizard.io](https://uizard.io)
 - [unrestrictable.ai](https://unrestrictable.ai)
 - [v0.app](https://v0.app)
@@ -286,11 +306,14 @@ Links extracted from public feed text. External destinations and claims are not 
 - [vpsfree.io](https://vpsfree.io)
 - [you.com](https://you.com)
 - [you.com/platform](https://you.com/platform)
+- [youtube.com/watch](https://youtube.com/watch)
 - [zcode.z.ai](https://zcode.z.ai)
 
 ### Learning and documentation
 
+- [7.ai](https://7.ai)
 - [aaryan1524.github.io/Visualize/](https://aaryan1524.github.io/Visualize/)
+- [academy.claude.com](https://academy.claude.com)
 - [agent-browser.dev/desktop](https://agent-browser.dev/desktop)
 - [agentiquette.dev](https://agentiquette.dev)
 - [airmore.ai](https://airmore.ai)
@@ -311,6 +334,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [chatgpt.com/](https://chatgpt.com/)
 - [claude.ai](https://claude.ai)
 - [claude.ai/settings/usage](https://claude.ai/settings/usage)
+- [code.claude.com/docs/en/advisor](https://code.claude.com/docs/en/advisor)
 - [code.claude.com/docs/en/best-p](https://code.claude.com/docs/en/best-p)
 - [code.claude.com/docs/en/hooks](https://code.claude.com/docs/en/hooks)
 - [code.claude.com/docs/en/mcp](https://code.claude.com/docs/en/mcp)
@@ -325,6 +349,8 @@ Links extracted from public feed text. External destinations and claims are not 
 - [consensus.app](https://consensus.app)
 - [copilot.microsoft.com](https://copilot.microsoft.com)
 - [copy.ai](https://copy.ai)
+- [course.fast.ai](https://course.fast.ai)
+- [cs50.harvard.edu/ai/](https://cs50.harvard.edu/ai/)
 - [cursor.com](https://cursor.com)
 - [dair.ai](https://dair.ai)
 - [deepl.com](https://deepl.com)
@@ -335,11 +361,13 @@ Links extracted from public feed text. External destinations and claims are not 
 - [designer.microsoft.com](https://designer.microsoft.com)
 - [doaj.org](https://doaj.org)
 - [downdetector.com](https://downdetector.com)
+- [draw.io](https://draw.io)
 - [elementsofai.com](https://elementsofai.com)
 - [elevenlabs.io](https://elevenlabs.io)
 - [elicit.org](https://elicit.org)
 - [everynoise.com](https://everynoise.com)
 - [explainshell.com](https://explainshell.com)
+- [fast.ai](https://fast.ai)
 - [fast.com](https://fast.com)
 - [file.io](https://file.io)
 - [firefly.adobe.com](https://firefly.adobe.com)
@@ -372,6 +400,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [imp.i384100.net/enkbGz](https://imp.i384100.net/enkbGz)
 - [imp.i384100.net/jR61k5](https://imp.i384100.net/jR61k5)
 - [imp.i384100.net/n4WzQV](https://imp.i384100.net/n4WzQV)
+- [introtodeeplearning.com](https://introtodeeplearning.com)
 - [jasper.ai](https://jasper.ai)
 - [justdelete.me](https://justdelete.me)
 - [justwatch.com](https://justwatch.com)
@@ -429,6 +458,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [runable.com](https://runable.com)
 - [runwayml.com](https://runwayml.com)
 - [scispace.com](https://scispace.com)
+- [see.stanford.edu/Course/CS229](https://see.stanford.edu/Course/CS229)
 - [semanticscholar.org](https://semanticscholar.org)
 - [shots.so](https://shots.so)
 - [similarsites.com](https://similarsites.com)
@@ -445,6 +475,8 @@ Links extracted from public feed text. External destinations and claims are not 
 - [tineye.com](https://tineye.com)
 - [todayai.cn](https://todayai.cn)
 - [transcribe.so](https://transcribe.so)
+- [tryjuice.ai](https://tryjuice.ai)
+- [tryjuice.ai/platform](https://tryjuice.ai/platform)
 - [tunefind.com](https://tunefind.com)
 - [udio.com](https://udio.com)
 - [unpaywall.org](https://unpaywall.org)
@@ -457,6 +489,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [wolframalpha.com](https://wolframalpha.com)
 - [you.com](https://you.com)
 - [you.com/platform](https://you.com/platform)
+- [youtube.com/watch](https://youtube.com/watch)
 - [zapier.com](https://zapier.com)
 - [zcode.z.ai](https://zcode.z.ai)
 
@@ -472,6 +505,8 @@ Links extracted from public feed text. External destinations and claims are not 
 - [anthropic.skilljar.com/claude-code-in](https://anthropic.skilljar.com/claude-code-in)
 - [arxiv.org/abs/2603.19461](https://arxiv.org/abs/2603.19461)
 - [arxiv.org/abs/2603.28052](https://arxiv.org/abs/2603.28052)
+- [arxiv.org/abs/2604.18556](https://arxiv.org/abs/2604.18556)
+- [arxiv.org/abs/2605.00649](https://arxiv.org/abs/2605.00649)
 - [arxiv.org/abs/2609.17817](https://arxiv.org/abs/2609.17817)
 - [arxiv.org/abs/2609.30297](https://arxiv.org/abs/2609.30297)
 - [arxiv.org/abs/2610.09239](https://arxiv.org/abs/2610.09239)
@@ -493,14 +528,17 @@ Links extracted from public feed text. External destinations and claims are not 
 - [code.claude.com/docs/en/overvi](https://code.claude.com/docs/en/overvi)
 - [code.claude.com/docs/en/skills](https://code.claude.com/docs/en/skills)
 - [code.claude.com/docs/en/sub-ag](https://code.claude.com/docs/en/sub-ag)
+- [codewithdhanian.gumroad.com/l/fluhsw](https://codewithdhanian.gumroad.com/l/fluhsw)
 - [context.dev](https://context.dev)
 - [dair.ai](https://dair.ai)
 - [deeplearning.ai](https://deeplearning.ai)
 - [deeplearning.ai/courses/](https://deeplearning.ai/courses/)
+- [devault.design](https://devault.design)
 - [elementsofai.com](https://elementsofai.com)
 - [fontinlogo.com](https://fontinlogo.com)
 - [fontshare.com](https://fontshare.com)
 - [footer.design](https://footer.design)
+- [getshipframe.com](https://getshipframe.com)
 - [gist.github.com/karpathy/442a6](https://gist.github.com/karpathy/442a6)
 - [go.granola.ai/login](https://go.granola.ai/login)
 - [grok.com/builders](https://grok.com/builders)
@@ -520,10 +558,12 @@ Links extracted from public feed text. External destinations and claims are not 
 - [imp.i384100.net/enkbGz](https://imp.i384100.net/enkbGz)
 - [imp.i384100.net/jR61k5](https://imp.i384100.net/jR61k5)
 - [imp.i384100.net/n4WzQV](https://imp.i384100.net/n4WzQV)
+- [inspora.design](https://inspora.design)
 - [junie.jetbrains.com](https://junie.jetbrains.com)
 - [kajisho5.github.io/ffmpeg-skill/](https://kajisho5.github.io/ffmpeg-skill/)
 - [landdding.com](https://landdding.com)
 - [langchain.com/blog](https://langchain.com/blog)
+- [lite.ego.app](https://lite.ego.app)
 - [lnkd.in/eFjkQ2xc](https://lnkd.in/eFjkQ2xc)
 - [lnkd.in/eGGCZFtE](https://lnkd.in/eGGCZFtE)
 - [lnkd.in/eM5ZtkMi](https://lnkd.in/eM5ZtkMi)
@@ -551,8 +591,12 @@ Links extracted from public feed text. External destinations and claims are not 
 - [on.design](https://on.design)
 - [openrouter.ai/recursive](https://openrouter.ai/recursive)
 - [recent.design](https://recent.design)
+- [scrolltide.co](https://scrolltide.co)
 - [serv00.com](https://serv00.com)
 - [studio.motionsites.ai](https://studio.motionsites.ai)
+- [supply.madebyoversight.com](https://supply.madebyoversight.com)
+- [supply.madebyoversight.com/components](https://supply.madebyoversight.com/components)
+- [supply.madebyoversight.com/sections](https://supply.madebyoversight.com/sections)
 - [surething.io](https://surething.io)
 - [tavily.com/pricing](https://tavily.com/pricing)
 - [transcribe.so](https://transcribe.so)
@@ -565,11 +609,14 @@ Links extracted from public feed text. External destinations and claims are not 
 ### Design and media
 
 - [60fps.design](https://60fps.design)
+- [7.ai](https://7.ai)
 - [aaryan1524.github.io/Visualize/](https://aaryan1524.github.io/Visualize/)
 - [agentiquette.dev](https://agentiquette.dev)
 - [airmore.ai](https://airmore.ai)
 - [arxiv.org/abs/2603.19461](https://arxiv.org/abs/2603.19461)
 - [arxiv.org/abs/2603.28052](https://arxiv.org/abs/2603.28052)
+- [arxiv.org/abs/2604.18556](https://arxiv.org/abs/2604.18556)
+- [arxiv.org/abs/2605.00649](https://arxiv.org/abs/2605.00649)
 - [arxiv.org/abs/2609.17817](https://arxiv.org/abs/2609.17817)
 - [arxiv.org/abs/2609.30297](https://arxiv.org/abs/2609.30297)
 - [arxiv.org/abs/2610.09239](https://arxiv.org/abs/2610.09239)
@@ -587,6 +634,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [chatgpt.com/](https://chatgpt.com/)
 - [claude.ai](https://claude.ai)
 - [clipdrop.co](https://clipdrop.co)
+- [code.claude.com/docs/en/advisor](https://code.claude.com/docs/en/advisor)
 - [copilot.microsoft.com](https://copilot.microsoft.com)
 - [copy.ai](https://copy.ai)
 - [cursor.com](https://cursor.com)
@@ -598,7 +646,9 @@ Links extracted from public feed text. External destinations and claims are not 
 - [designmd.app](https://designmd.app)
 - [designmd.co](https://designmd.co)
 - [designmdpro.app](https://designmdpro.app)
+- [devault.design](https://devault.design)
 - [devin.ai/gaming-credits](https://devin.ai/gaming-credits)
+- [draw.io](https://draw.io)
 - [elementsofai.com](https://elementsofai.com)
 - [elevenlabs.io](https://elevenlabs.io)
 - [firefly.adobe.com](https://firefly.adobe.com)
@@ -611,6 +661,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [gamma.app](https://gamma.app)
 - [gemini.google.com](https://gemini.google.com)
 - [genspark.ai](https://genspark.ai)
+- [getshipframe.com](https://getshipframe.com)
 - [github.com](https://github.com)
 - [grammarly.com](https://grammarly.com)
 - [grok.com](https://grok.com)
@@ -620,6 +671,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [iconly.design](https://iconly.design)
 - [ideogram.ai](https://ideogram.ai)
 - [inspomcp.dev](https://inspomcp.dev)
+- [inspora.design](https://inspora.design)
 - [jasper.ai](https://jasper.ai)
 - [jasper.ai/free](https://jasper.ai/free)
 - [kajisho5.github.io/ffmpeg-skill/](https://kajisho5.github.io/ffmpeg-skill/)
@@ -659,15 +711,21 @@ Links extracted from public feed text. External destinations and claims are not 
 - [reve.com](https://reve.com)
 - [runwayml.com](https://runwayml.com)
 - [sadtalker.ai](https://sadtalker.ai)
+- [scrolltide.co](https://scrolltide.co)
 - [shadcn.io/design](https://shadcn.io/design)
 - [slidesai.io](https://slidesai.io)
 - [sora.com](https://sora.com)
 - [stability.ai](https://stability.ai)
 - [studio.motionsites.ai](https://studio.motionsites.ai)
 - [suno.com](https://suno.com)
+- [supply.madebyoversight.com](https://supply.madebyoversight.com)
+- [supply.madebyoversight.com/components](https://supply.madebyoversight.com/components)
+- [supply.madebyoversight.com/sections](https://supply.madebyoversight.com/sections)
 - [surething.io](https://surething.io)
 - [synthesia.io](https://synthesia.io)
 - [transcribe.so](https://transcribe.so)
+- [tryjuice.ai](https://tryjuice.ai)
+- [tryjuice.ai/platform](https://tryjuice.ai/platform)
 - [udio.com](https://udio.com)
 - [uizard.io](https://uizard.io)
 - [ur.io/c](https://ur.io/c)
@@ -680,11 +738,14 @@ Links extracted from public feed text. External destinations and claims are not 
 - [windsurf.com](https://windsurf.com)
 - [wonderlist.design](https://wonderlist.design)
 - [x.ai](https://x.ai)
+- [youtube.com/watch](https://youtube.com/watch)
 - [zapier.com](https://zapier.com)
 
 ### Agents and development
 
+- [7.ai](https://7.ai)
 - [aaryan1524.github.io/Visualize/](https://aaryan1524.github.io/Visualize/)
+- [academy.claude.com](https://academy.claude.com)
 - [academy.openai.com](https://academy.openai.com)
 - [agent-browser.dev/desktop](https://agent-browser.dev/desktop)
 - [agentiquette.dev](https://agentiquette.dev)
@@ -726,10 +787,13 @@ Links extracted from public feed text. External destinations and claims are not 
 - [code.claude.com/docs/en/overvi](https://code.claude.com/docs/en/overvi)
 - [code.claude.com/docs/en/skills](https://code.claude.com/docs/en/skills)
 - [code.claude.com/docs/en/sub-ag](https://code.claude.com/docs/en/sub-ag)
+- [codewithdhanian.gumroad.com/l/fluhsw](https://codewithdhanian.gumroad.com/l/fluhsw)
 - [colab.research.google.com](https://colab.research.google.com)
 - [context.dev](https://context.dev)
 - [copilot.microsoft.com](https://copilot.microsoft.com)
 - [copy.ai](https://copy.ai)
+- [course.fast.ai](https://course.fast.ai)
+- [cs50.harvard.edu/ai/](https://cs50.harvard.edu/ai/)
 - [cursor.com](https://cursor.com)
 - [d-id.com](https://d-id.com)
 - [dair.ai](https://dair.ai)
@@ -741,8 +805,10 @@ Links extracted from public feed text. External destinations and claims are not 
 - [designer.microsoft.com](https://designer.microsoft.com)
 - [developer.nvidia.com/cuda](https://developer.nvidia.com/cuda)
 - [devin.ai/gaming-credits](https://devin.ai/gaming-credits)
+- [draw.io](https://draw.io)
 - [elementsofai.com](https://elementsofai.com)
 - [elevenlabs.io](https://elevenlabs.io)
+- [fast.ai](https://fast.ai)
 - [firefly.adobe.com](https://firefly.adobe.com)
 - [fotor.com](https://fotor.com)
 - [freepik.com](https://freepik.com)
@@ -774,6 +840,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [imp.i384100.net/enkbGz](https://imp.i384100.net/enkbGz)
 - [imp.i384100.net/jR61k5](https://imp.i384100.net/jR61k5)
 - [imp.i384100.net/n4WzQV](https://imp.i384100.net/n4WzQV)
+- [introtodeeplearning.com](https://introtodeeplearning.com)
 - [jasper.ai](https://jasper.ai)
 - [jasper.ai/free](https://jasper.ai/free)
 - [junie.jetbrains.com](https://junie.jetbrains.com)
@@ -785,6 +852,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [langchain.com/blog](https://langchain.com/blog)
 - [learn.microsoft.com/en-us/training/](https://learn.microsoft.com/en-us/training/)
 - [leonardo.ai](https://leonardo.ai)
+- [lite.ego.app](https://lite.ego.app)
 - [lnkd.in/eFjkQ2xc](https://lnkd.in/eFjkQ2xc)
 - [lnkd.in/eGGCZFtE](https://lnkd.in/eGGCZFtE)
 - [lnkd.in/eM5ZtkMi](https://lnkd.in/eM5ZtkMi)
@@ -838,11 +906,13 @@ Links extracted from public feed text. External destinations and claims are not 
 - [runable.com](https://runable.com)
 - [runwayml.com](https://runwayml.com)
 - [sadtalker.ai](https://sadtalker.ai)
+- [see.stanford.edu/Course/CS229](https://see.stanford.edu/Course/CS229)
 - [serv00.com](https://serv00.com)
 - [skillsbuild.org](https://skillsbuild.org)
 - [slidesai.io](https://slidesai.io)
 - [sora.com](https://sora.com)
 - [stability.ai](https://stability.ai)
+- [stepfun.com/step-5](https://stepfun.com/step-5)
 - [suno.com](https://suno.com)
 - [surething.io](https://surething.io)
 - [sylvan820.github.io/D-MTP/](https://sylvan820.github.io/D-MTP/)
@@ -850,6 +920,8 @@ Links extracted from public feed text. External destinations and claims are not 
 - [tavily.com/pricing](https://tavily.com/pricing)
 - [todayai.cn](https://todayai.cn)
 - [transcribe.so](https://transcribe.so)
+- [tryjuice.ai](https://tryjuice.ai)
+- [tryjuice.ai/platform](https://tryjuice.ai/platform)
 - [udio.com](https://udio.com)
 - [uizard.io](https://uizard.io)
 - [ur.io/c](https://ur.io/c)
@@ -862,6 +934,7 @@ Links extracted from public feed text. External destinations and claims are not 
 - [x.ai](https://x.ai)
 - [you.com](https://you.com)
 - [you.com/platform](https://you.com/platform)
+- [youtube.com/watch](https://youtube.com/watch)
 - [zapier.com](https://zapier.com)
 - [zcode.z.ai](https://zcode.z.ai)
 
@@ -870,6 +943,7 @@ Links extracted from public feed text. External destinations and claims are not 
 These are incomplete visible strings, not verified destinations. Raw post text, unrelated content, and credentials are not published.
 
 - `aistudio.google.com/learn/partner-…`
+- `anthropic.com/news/joint-sta…`
 - `anthropic.com/research/build…`
 - `anthropic.com/research/effec…`
 - `anthropic.skilljar.com/claude-code-in…`
@@ -881,6 +955,8 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `code.claude.com/docs/en/overvi…`
 - `code.claude.com/docs/en/sub-ag…`
 - `developers.cloudflare.com/workers-ai/pla…`
+- `developers.google.com/machine-learni…`
+- `developers.openai.com/blog/securing-…`
 - `docs.baseten.co/post-training/…`
 - `docs.pinecone.io/reference/api/…`
 - `docs.trae.cn/ide_kuka-t-mod…`
@@ -898,9 +974,12 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/Acly/krita-ai-…`
 - `github.com/AdvancingTitan…`
 - `github.com/AgentOps-AI/ag…`
+- `github.com/Agents365-ai/d…`
 - `github.com/AgriciDaniel/c…`
+- `github.com/Alchemist0823/…`
 - `github.com/Anil-matcha/AI…`
 - `github.com/Anil-matcha/Op…`
+- `github.com/Anil-matcha/aw…`
 - `github.com/Ar9av/obsidian…`
 - `github.com/Arize-ai/phoen…`
 - `github.com/Breakthrough/P…`
@@ -908,11 +987,13 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/CastIronPlatyp…`
 - `github.com/CastIronPlatyp…）`
 - `github.com/ChromeDevTools…`
+- `github.com/CinderZhang/FI…`
 - `github.com/Coding-Solo/go…`
 - `github.com/Comfy-Org/Comf…`
 - `github.com/CoplayDev/unit…`
 - `github.com/DisturbedMedia…`
 - `github.com/EL4CTEO/blende…`
+- `github.com/Fission-AI/Ope…`
 - `github.com/FlagOpen/FlagE…`
 - `github.com/FlorianBruniau…`
 - `github.com/FluidSynth/flu…`
@@ -924,10 +1005,12 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/HoldMyBeer-gg/…`
 - `github.com/HungryProton/s…`
 - `github.com/ImageMagick/Im…`
+- `github.com/Infisical/agen…`
 - `github.com/Jakeschincario…`
 - `github.com/Javis603/token…`
 - `github.com/JuliusBrussee/…`
 - `github.com/JuneYaooo/rea-…`
+- `github.com/K-Dense-AI/dru…`
 - `github.com/KKKKhazix/agen…`
 - `github.com/KhronosGroup/g…`
 - `github.com/Klipper3d/klip…`
@@ -944,6 +1027,7 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/OpenHands/Open…`
 - `github.com/PIE-xu/WCDuoGl…`
 - `github.com/Panniantong/Ag…`
+- `github.com/PavelDoGreat/W…`
 - `github.com/Piebald-AI/cla…`
 - `github.com/PundarikakshNT…`
 - `github.com/PurpleDoubleD/…`
@@ -954,6 +1038,7 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/Rikorose/DeepF…`
 - `github.com/RobLe3/cc-blen…`
 - `github.com/RodZill4/mater…`
+- `github.com/RooCodeInc/Roo…`
 - `github.com/RubenTorney/ta…`
 - `github.com/Runware/runwar…`
 - `github.com/Scognamiglio19…`
@@ -971,6 +1056,7 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/VAST-AI-Resear…`
 - `github.com/Vincentwei1021…`
 - `github.com/VoltAgent/awes…`
+- `github.com/WordPress/open…`
 - `github.com/XPOZpublic/xpo…`
 - `github.com/YeJe-cpu/wecha…`
 - `github.com/a2aproject/a2a…`
@@ -992,6 +1078,8 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/anthropics/fin…`
 - `github.com/anthropics/lau…`
 - `github.com/anthropics/pro…`
+- `github.com/anthropics/san…`
+- `github.com/aozorae/worker…`
 - `github.com/apimodels/muse…`
 - `github.com/arduino/arduin…`
 - `github.com/arjun988/blend…`
@@ -1002,6 +1090,7 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/assafelovic/gp…`
 - `github.com/audacity/audac…`
 - `github.com/axtr64/Social-…`
+- `github.com/blader/humaniz…`
 - `github.com/bmaltais/kohya…`
 - `github.com/boytchev/tsl-t…`
 - `github.com/browser-use/br…`
@@ -1015,10 +1104,13 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/centminmod/my-…`
 - `github.com/cgtinker/Blend…`
 - `github.com/chiphuyen/snif…`
+- `github.com/clawvisual/cla…`
+- `github.com/cocopon/tweakp…`
 - `github.com/coctostan/pi-h…`
 - `github.com/coctostan/pi-h…）`
 - `github.com/codecrafters-i…`
 - `github.com/coleam00/conte…`
+- `github.com/comfyanonymous…`
 - `github.com/confident-ai/d…`
 - `github.com/coreyhaines31/…`
 - `github.com/crewAIInc/crew…`
@@ -1031,6 +1123,8 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/datou202307-de…`
 - `github.com/davila7/claude…`
 - `github.com/daytonaio/dayt…`
+- `github.com/debpalash/Voic…`
+- `github.com/deepseek-ai/de…`
 - `github.com/deepset-ai/hay…`
 - `github.com/dgreenheck/ez-…`
 - `github.com/dgtlmoon/chang…`
@@ -1050,6 +1144,7 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/finktheartist/…`
 - `github.com/firebase/agent…`
 - `github.com/firecrawl/fire…`
+- `github.com/flowful-ai/cad…`
 - `github.com/friggog/tree-g…`
 - `github.com/funkadelic/ha-…`
 - `github.com/funkadelic/ha-…）`
@@ -1095,13 +1190,17 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/huggingface/sm…`
 - `github.com/humanlayer/12-…`
 - `github.com/hzwer/ECCV2022…`
+- `github.com/hzwer/Practica…`
 - `github.com/inovector/mixp…`
 - `github.com/jackwener/Open…`
 - `github.com/jagenjo/webgls…`
+- `github.com/janestreet/age…`
 - `github.com/jeiel85/caduce…`
 - `github.com/jeiel85/caduce…）`
 - `github.com/jesdga95/basal…`
 - `github.com/jhlee0409/clau…`
+- `github.com/jianchang512/p…`
+- `github.com/jithinolickal/…`
 - `github.com/josix/awesome-…`
 - `github.com/jrowberg/i2cde…`
 - `github.com/juliangarnier/…`
@@ -1116,14 +1215,20 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/karpathy/nn-ze…`
 - `github.com/katspaugh/wave…`
 - `github.com/kgmkm/muse-gro…`
+- `github.com/konnga/skill-b…`
 - `github.com/langchain-ai/d…`
 - `github.com/langchain-ai/l…`
+- `github.com/langfuse/langf…`
 - `github.com/laurent22/jopl…`
 - `github.com/lcapossio/hdld…`
 - `github.com/lemomo-ai/Lemo…`
 - `github.com/lfnovo/open-no…`
+- `github.com/lingster/decod…`
 - `github.com/lllyasviel/sta…`
+- `github.com/lottiefiles/mo…`
 - `github.com/lsp-plugins/ls…`
+- `github.com/lucasmarkes/ha…`
+- `github.com/lucide-icons/l…`
 - `github.com/magicuidesign/…`
 - `github.com/magnitudedev/m…`
 - `github.com/masonmosen/mus…`
@@ -1131,9 +1236,11 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/matt1398/claud…`
 - `github.com/matthewdonsema…`
 - `github.com/mattpocock/ski…`
+- `github.com/mcncarl/agent-…`
 - `github.com/michaelwillis/…`
 - `github.com/micropython/mi…`
 - `github.com/microsoft/AI-F…`
+- `github.com/microsoft/BitN…`
 - `github.com/microsoft/Free…`
 - `github.com/microsoft/ML-F…`
 - `github.com/microsoft/TREL…`
@@ -1156,11 +1263,13 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/mozilla-ai/ota…`
 - `github.com/mromidev/claud…`
 - `github.com/multica-ai/and…`
+- `github.com/muse-skill-col…`
 - `github.com/musistudio/cla…`
 - `github.com/mutonby/opensh…`
 - `github.com/mvanhorn/last3…`
 - `github.com/n-r-w/pi-agent…`
 - `github.com/n-r-w/pi-agent…）`
+- `github.com/nano-muse/nano…`
 - `github.com/nateherkai/cla…`
 - `github.com/nextlevelbuild…`
 - `github.com/nexu-io/open-d…`
@@ -1173,6 +1282,7 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/ooples/token-o…`
 - `github.com/openai/codex-p…`
 - `github.com/openai/openai-…`
+- `github.com/openclaw/openc…`
 - `github.com/opendatalab/Mi…`
 - `github.com/ossu/computer-…`
 - `github.com/oxylabs/web-ap…`
@@ -1182,6 +1292,7 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/phamcuong21478…`
 - `github.com/phuryn/claude-…`
 - `github.com/plastic-labs/h…`
+- `github.com/pmndrs/react-p…`
 - `github.com/pmndrs/react-t…`
 - `github.com/promptfoo/prom…`
 - `github.com/punkpeye/aweso…`
@@ -1191,8 +1302,10 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/remotion-dev/s…`
 - `github.com/resemble-ai/ch…`
 - `github.com/rossark0/rossa…`
+- `github.com/rough-stuff/ro…`
 - `github.com/run-llama/llam…`
 - `github.com/runcomfy-com/s…`
+- `github.com/ruvnet/claude-…`
 - `github.com/ryoppippi/ccus…`
 - `github.com/sarpstar/cinec…`
 - `github.com/sczhou/ProPain…`
@@ -1220,6 +1333,7 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/theatre-js/the…`
 - `github.com/thedotmack/cla…`
 - `github.com/togg53192-cmd/…`
+- `github.com/tomatoparkdao/…`
 - `github.com/topoteretes/co…`
 - `github.com/tweenjs/tween.…`
 - `github.com/ultralytics/ul…`
@@ -1234,6 +1348,9 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/volcengine/Ope…`
 - `github.com/warpdotdev/soc…`
 - `github.com/wention/Beauti…`
+- `github.com/westpoint-io/m…`
+- `github.com/wheresryan22/a…`
+- `github.com/wrencanfly/res…`
 - `github.com/wrong-nebula/f…`
 - `github.com/x1xhlol/system…`
 - `github.com/xai-org/x-algo…`
@@ -1276,13 +1393,16 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `huggingface.co/deepseek-ai/De…`
 - `huggingface.co/fishaudio/s2-p…`
 - `huggingface.co/huihui-ai/Huih…`
+- `huggingface.co/ilumn/Cyber-Fr…`
 - `huggingface.co/jesdga/Qwen4-3…`
 - `huggingface.co/learn/agents-c…`
+- `huggingface.co/learn/llm-cour…`
 - `huggingface.co/mlx-community/…`
 - `huggingface.co/neroued/Qwen4-…`
 - `huggingface.co/openai/whisper…`
 - `huggingface.co/openbmb/MiniCP…`
 - `huggingface.co/orcarouter/Qwe…`
+- `huggingface.co/rSalone/Qwen4-…`
 - `huggingface.co/sliderforthewi…`
 - `huggingface.co/spaces/LiquidA…`
 - `huggingface.co/spaces/Xenova/…`
@@ -1293,6 +1413,7 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `huggingface.co/unsloth/GLM-5.…`
 - `huggingface.co/unsloth/Qwen3.…`
 - `huggingface.co/unsloth/Qwen4-…`
+- `huggingface.co/youshinh/syki-…`
 - `huggingface.co/zai-org/GLM-5.…`
 - `kimi.com/help/kimi-blac…`
 - `landing.ai/pricing-agenti…`
@@ -1302,6 +1423,7 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `modelscope.cn/docs/notebook/…`
 - `modelscope.cn/models/piggysh…`
 - `nlp.elvissaravia.com/p/top-10-rsi-p…`
+- `openai.com/academy/ai-fun…`
 - `openrouter.ai/models/stealth…`
 - `openrouter.ai/particle-ai/pa…`
 - `openrouter.ai/stealth/tinsel…`
