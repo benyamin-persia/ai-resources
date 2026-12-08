@@ -36,6 +36,8 @@ See the [workflow and handoff](WORKFLOW_AND_HANDOFF.md) for the project's purpos
 
 ## Repositories
 
+- [X AI feed resource catalog — December 6–7, 2026 (latest cumulative report)](ai-feed-2026-12-07/README.md) — 800 posts traversed, 781 saved records, 310 verified forks (226 newly created), and categorized AI resource links. Incomplete references are documented separately.
+
 - [X AI feed resource catalog — December 6, 2026](ai-feed-2026-12-06/README.md) — 400 traversed posts, verified forks, and categorized AI resource links.
 
 - [9 Open-Source Tools for Web Intelligence and AI Development](9-web-intelligence-tools-smrati/README.md) — Playwright, Scrapy, Browser Use, OpenSearch, Meilisearch, LlamaIndex, RAGFlow, Oxylabs Web API MCP, and Crawl4AI, each paired with your individually verified fork.
