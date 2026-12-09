@@ -359,3 +359,9 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 - [8 AI Design Websites](8-ai-design-websites/README.md) — Design tools and inspiration links from Viktor Oddy's November 3, 2026 post, listed individually with TXT/JSON copies.
 - [MotionSites MCP](motionsites-mcp/README.md) — Hosted MCP connector for website design prompts in Claude, Claude Code, Cursor, and Codex; the full library is paid, with a limited free tier.
 - [SceneAI Prompt Library](sceneai-prompt-library/README.md) — Copy-ready AI prompts for landing pages, animated backgrounds, and gradients, shared in Nakamoto's post.
+
+## December 9, 2026 — detailed knowledge and project documentation
+
+- [Technical knowledge notes](knowledge/2026-12-09/README.md) — 22 substantive notes from 32 captured records.
+- [Individual project detail pages](knowledge/projects/2026-12-09/README.md) — 62 additional verified projects, categorized with upstream, fork, metadata and adoption checks.
+- [Cumulative report](ai-feed-2026-12-09/README.md) — 1,300 traversals, 416 verified forks (315 newly created).

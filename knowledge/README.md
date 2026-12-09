@@ -71,3 +71,11 @@ A searchable Markdown knowledge archive for useful ideas from X and other user-s
 - [Scrncode developer workflow lead](unverified/scrncode-lead.md)
 
 Eight additional useful visible-text records cataloged. One mixed quoted-post capture excluded from review totals; exact status IDs remain unavailable.
+
+## December 9, 2026 — detailed source documentation
+
+- [Technical notes by subject](2026-12-09/README.md) — 22 notes from 32 records.
+- [Individual project records](projects/2026-12-09/README.md) — 62 additional verified projects, with upstream and fork links.
+- [Collection evidence](../ai-feed-2026-12-09/README.md) — 1,300 traversals; 1,273 saved; 416 verified forks.
+
+Source-note coverage is partial; previous notes and archives remain intact.

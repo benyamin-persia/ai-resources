@@ -153,3 +153,7 @@ My requirement: “fork every repo one by one” means individually verify and f
 ## Simple rule for future sessions
 
 Take each URL seriously, investigate it, preserve what it actually points to, fork each missing GitHub repo individually, update the categorized catalog, verify the work, and clearly report what happened. The latest source is not necessarily a replacement for older work; add it to this continuing library.
+
+## December 9, 2026 — detailed documentation follow-up
+
+The cumulative collection reached 1,300 traversals, 1,273 saved records and 416 verified forks (315 new). Latest batch: 55 new forks and 7 existing forks newly counted. [62 individual project pages](knowledge/projects/2026-12-09/README.md) and [22 technical notes from 32 records](knowledge/2026-12-09/README.md) were added. Source notes for remaining captures and unresolved shortened references are outstanding. Existing records were preserved.
