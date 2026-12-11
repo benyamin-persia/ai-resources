@@ -2,16 +2,18 @@
 
 1800 feed traversal fingerprints, 1763 saved post records. Includes unrelated feed items; not a certified chronological AI-only archive.
 
-**Verified GitHub forks:** 453 (350 created during this session). **Status:** Exact and previously resolved repository links processed; shortened-link review remains.
+**Verified GitHub forks:** 510 (401 created during this session). **Status:** Exact links and uniquely resolved shortened repository references processed; remaining incomplete references listed.
 
 ## GitHub repositories
 
 | Upstream | Personal fork | Status |
 |---|---|---|
 | [0sec-labs/0security](https://github.com/0sec-labs/0security) | [Fork](https://github.com/benyamin-persia/0security) | New |
+| [0xquinto/bcherny-claude](https://github.com/0xquinto/bcherny-claude) | [Fork](https://github.com/benyamin-persia/bcherny-claude) | New |
 | [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | [Fork](https://github.com/benyamin-persia/magic-mcp) | New |
 | [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | [Fork](https://github.com/benyamin-persia/ChatTTS) | New |
 | [3b1b/manim](https://github.com/3b1b/manim) | [Fork](https://github.com/benyamin-persia/3b1b-manim) | New |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | [Fork](https://github.com/benyamin-persia/all-uncensored-ai) | New |
 | [7ohnson/VLM-Generation-Harness](https://github.com/7ohnson/VLM-Generation-Harness) | [Fork](https://github.com/benyamin-persia/VLM-Generation-Harness) | New |
 | [a2aproject/A2A](https://github.com/a2aproject/A2A) | [Fork](https://github.com/benyamin-persia/A2A) | Existing |
 | [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | [Fork](https://github.com/benyamin-persia/a2ui) | Existing |
@@ -22,13 +24,16 @@
 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | [Fork](https://github.com/benyamin-persia/activepieces) | Existing |
 | [Adam-CAD/CADAM](https://github.com/Adam-CAD/CADAM) | [Fork](https://github.com/benyamin-persia/CADAM) | New |
 | [adbar/trafilatura](https://github.com/adbar/trafilatura) | [Fork](https://github.com/benyamin-persia/trafilatura) | Existing |
+| [adefossez/demucs](https://github.com/adefossez/demucs) | [Fork](https://github.com/benyamin-persia/demucs) | New |
 | [adobe/leonardo](https://github.com/adobe/leonardo) | [Fork](https://github.com/benyamin-persia/leonardo) | New |
 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | [Fork](https://github.com/benyamin-persia/MuseLink) | New |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | [Fork](https://github.com/benyamin-persia/ECC) | Existing |
 | [ag2ai/ag2](https://github.com/ag2ai/ag2) | [Fork](https://github.com/benyamin-persia/ag2) | New |
 | [agentreacher/skills](https://github.com/agentreacher/skills) | [Fork](https://github.com/benyamin-persia/agentreacher-skills) | New |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | [Fork](https://github.com/benyamin-persia/agno) | Existing |
+| [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust) | [Fork](https://github.com/benyamin-persia/ohmyrust) | New |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | [Fork](https://github.com/benyamin-persia/mcp-for-blender) | Existing |
+| [AIFansX/Antigravity-Chrome](https://github.com/AIFansX/Antigravity-Chrome) | [Fork](https://github.com/benyamin-persia/Antigravity-Chrome) | New |
 | [airwindows/airwindows](https://github.com/airwindows/airwindows) | [Fork](https://github.com/benyamin-persia/airwindows) | New |
 | [alexfoxy/lax.js](https://github.com/alexfoxy/lax.js) | [Fork](https://github.com/benyamin-persia/lax.js) | New |
 | [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) | [Fork](https://github.com/benyamin-persia/anidoodle) | Existing |
@@ -36,6 +41,7 @@
 | [All-Hands-AI/openhands-resolver](https://github.com/All-Hands-AI/openhands-resolver) | [Fork](https://github.com/benyamin-persia/openhands-resolver) | New |
 | [altansaid/ai-social-engagement-engine](https://github.com/altansaid/ai-social-engagement-engine) | [Fork](https://github.com/benyamin-persia/ai-social-engagement-engine) | New |
 | [ALwrity/ALwrity](https://github.com/ALwrity/ALwrity) | [Fork](https://github.com/benyamin-persia/ALwrity) | New |
+| [AMAP-ML/SkillClaw](https://github.com/AMAP-ML/SkillClaw) | [Fork](https://github.com/benyamin-persia/SkillClaw) | New |
 | [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) | [Fork](https://github.com/benyamin-persia/delegate-skills) | New |
 | [amir-ghz/Auto-EDA](https://github.com/amir-ghz/Auto-EDA) | [Fork](https://github.com/benyamin-persia/Auto-EDA) | New |
 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | [Fork](https://github.com/benyamin-persia/openworker) | New |
@@ -66,8 +72,10 @@
 | [barbajs/barba](https://github.com/barbajs/barba) | [Fork](https://github.com/benyamin-persia/barba) | New |
 | [bentoml/BentoML](https://github.com/bentoml/BentoML) | [Fork](https://github.com/benyamin-persia/BentoML) | New |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | [Fork](https://github.com/benyamin-persia/litellm) | Existing |
+| [BIT-DataLab/Edit-Banana](https://github.com/BIT-DataLab/Edit-Banana) | [Fork](https://github.com/benyamin-persia/Edit-Banana) | New |
 | [blader/humanizer](https://github.com/blader/humanizer) | [Fork](https://github.com/benyamin-persia/humanizer) | Existing |
 | [blender/blender](https://github.com/blender/blender) | [Fork](https://github.com/benyamin-persia/blender) | Existing |
+| [boona13/image-extender](https://github.com/boona13/image-extender) | [Fork](https://github.com/benyamin-persia/image-extender) | New |
 | [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind) | [Fork](https://github.com/benyamin-persia/obsidian-mind) | New |
 | [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | [Fork](https://github.com/benyamin-persia/jev-ultrafast) | New |
 | [camel-ai/camel](https://github.com/camel-ai/camel) | [Fork](https://github.com/benyamin-persia/camel) | Existing |
@@ -78,8 +86,10 @@
 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | [Fork](https://github.com/benyamin-persia/ccxt) | New |
 | [celery/celery](https://github.com/celery/celery) | [Fork](https://github.com/benyamin-persia/celery) | New |
 | [Chakazul/Lenia](https://github.com/Chakazul/Lenia) | [Fork](https://github.com/benyamin-persia/Lenia) | New |
+| [chawlaaditya/NanoBananaASO](https://github.com/chawlaaditya/NanoBananaASO) | [Fork](https://github.com/benyamin-persia/NanoBananaASO) | New |
 | [chentaymane/Postly](https://github.com/chentaymane/Postly) | [Fork](https://github.com/benyamin-persia/Postly) | New |
 | [chiphuyen/sniffly](https://github.com/chiphuyen/sniffly) | [Fork](https://github.com/benyamin-persia/sniffly) | New |
+| [Cinnamon/kotaemon](https://github.com/Cinnamon/kotaemon) | [Fork](https://github.com/benyamin-persia/kotaemon) | New |
 | [clawvisual/clawvisual](https://github.com/clawvisual/clawvisual) | [Fork](https://github.com/benyamin-persia/clawvisual) | New |
 | [cn-vhql/StoryCraft](https://github.com/cn-vhql/StoryCraft) | [Fork](https://github.com/benyamin-persia/StoryCraft) | New |
 | [cntryl/jev-review](https://github.com/cntryl/jev-review) | [Fork](https://github.com/benyamin-persia/jev-review) | New |
@@ -106,17 +116,22 @@
 | [DIYgod/pinky](https://github.com/DIYgod/pinky) | [Fork](https://github.com/benyamin-persia/pinky) | New |
 | [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | [Fork](https://github.com/benyamin-persia/RSSHub) | New |
 | [dizzyx/daily-social-report](https://github.com/dizzyx/daily-social-report) | [Fork](https://github.com/benyamin-persia/daily-social-report) | New |
+| [DLR-RM/BlenderProc](https://github.com/DLR-RM/BlenderProc) | [Fork](https://github.com/benyamin-persia/BlenderProc) | New |
 | [docker/compose](https://github.com/docker/compose) | [Fork](https://github.com/benyamin-persia/compose) | New |
 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | [Fork](https://github.com/benyamin-persia/Claude-Code-Game-Studios) | Existing |
 | [DrCintas/quantum-safe](https://github.com/DrCintas/quantum-safe) | [Fork](https://github.com/benyamin-persia/quantum-safe) | New |
 | [drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient) | [Fork](https://github.com/benyamin-persia/claude-token-efficient) | New |
 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | [Fork](https://github.com/benyamin-persia/duckdb) | New |
+| [dzhng/deep-research](https://github.com/dzhng/deep-research) | [Fork](https://github.com/benyamin-persia/deep-research) | Existing |
 | [e2b-dev/E2B](https://github.com/e2b-dev/E2B) | [Fork](https://github.com/benyamin-persia/E2B) | Existing |
 | [easyshell-ai/easyshell](https://github.com/easyshell-ai/easyshell) | [Fork](https://github.com/benyamin-persia/easyshell) | New |
+| [EftikharAzim/youtube-to-skill](https://github.com/EftikharAzim/youtube-to-skill) | [Fork](https://github.com/benyamin-persia/youtube-to-skill) | New |
+| [egeozin/open-scenes](https://github.com/egeozin/open-scenes) | [Fork](https://github.com/benyamin-persia/open-scenes) | New |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | [Fork](https://github.com/benyamin-persia/Understand-Anything) | New |
 | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | [Fork](https://github.com/benyamin-persia/el4cteo-blender-skills) | Existing |
 | [erincatto/box2d](https://github.com/erincatto/box2d) | [Fork](https://github.com/benyamin-persia/box2d) | New |
 | [escape9th/x-post-reader](https://github.com/escape9th/x-post-reader) | [Fork](https://github.com/benyamin-persia/x-post-reader) | New |
+| [ethanplusai/designtaste](https://github.com/ethanplusai/designtaste) | [Fork](https://github.com/benyamin-persia/designtaste) | New |
 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | [Fork](https://github.com/benyamin-persia/sellbird) | New |
 | [evo-hq/evo](https://github.com/evo-hq/evo) | [Fork](https://github.com/benyamin-persia/evo) | New |
 | [ezzarw/hermes_swarm](https://github.com/ezzarw/hermes_swarm) | [Fork](https://github.com/benyamin-persia/hermes_swarm) | New |
@@ -134,9 +149,11 @@
 | [fogleman/sdf](https://github.com/fogleman/sdf) | [Fork](https://github.com/benyamin-persia/sdf) | New |
 | [frankbria/ralph-claude-code](https://github.com/frankbria/ralph-claude-code) | [Fork](https://github.com/benyamin-persia/ralph-claude-code) | New |
 | [friggog/tree-gen](https://github.com/friggog/tree-gen) | [Fork](https://github.com/benyamin-persia/tree-gen) | New |
+| [Future-House/paper-qa](https://github.com/Future-House/paper-qa) | [Fork](https://github.com/benyamin-persia/paper-qa) | New |
 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | [Fork](https://github.com/benyamin-persia/gbrain) | New |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | [Fork](https://github.com/benyamin-persia/gstack) | Existing |
 | [gastownhall/beads](https://github.com/gastownhall/beads) | [Fork](https://github.com/benyamin-persia/beads) | New |
+| [gavrielc/Nano-PDF](https://github.com/gavrielc/Nano-PDF) | [Fork](https://github.com/benyamin-persia/Nano-PDF) | New |
 | [GD4AI/obsidian-llm-wiki](https://github.com/GD4AI/obsidian-llm-wiki) | [Fork](https://github.com/benyamin-persia/obsidian-llm-wiki) | New |
 | [genguzzz/mailhub-oss](https://github.com/genguzzz/mailhub-oss) | [Fork](https://github.com/benyamin-persia/mailhub-oss) | New |
 | [genguzzz/oci-signup-helper](https://github.com/genguzzz/oci-signup-helper) | [Fork](https://github.com/benyamin-persia/oci-signup-helper) | New |
@@ -181,12 +198,14 @@
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | [Fork](https://github.com/benyamin-persia/CLI-Anything) | Existing |
 | [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) | [Fork](https://github.com/benyamin-persia/DeepCode) | New |
 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | [Fork](https://github.com/benyamin-persia/DeepTutor) | New |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | [Fork](https://github.com/benyamin-persia/Game-Anything) | New |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | [Fork](https://github.com/benyamin-persia/LightRAG) | New |
 | [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | [Fork](https://github.com/benyamin-persia/RAG-Anything) | Existing |
 | [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | [Fork](https://github.com/benyamin-persia/ViMax) | Existing |
 | [HongChenGG/agy-cli-bridge](https://github.com/HongChenGG/agy-cli-bridge) | [Fork](https://github.com/benyamin-persia/agy-cli-bridge) | New |
 | [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | [Fork](https://github.com/benyamin-persia/VideoLingo) | New |
 | [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents) | [Fork](https://github.com/benyamin-persia/12-factor-agents) | New |
+| [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) | [Fork](https://github.com/benyamin-persia/COG-second-brain) | New |
 | [hyperfx-ai/marketing-skills](https://github.com/hyperfx-ai/marketing-skills) | [Fork](https://github.com/benyamin-persia/hyperfx-ai-marketing-skills) | New |
 | [hzwer/ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE) | [Fork](https://github.com/benyamin-persia/ECCV2022-RIFE) | New |
 | [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | [Fork](https://github.com/benyamin-persia/Practical-RIFE) | New |
@@ -198,6 +217,7 @@
 | [incoai/splash](https://github.com/incoai/splash) | [Fork](https://github.com/benyamin-persia/splash) | New |
 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | [Fork](https://github.com/benyamin-persia/agy-fast) | Existing |
 | [IST-DASLab/GSQ](https://github.com/IST-DASLab/GSQ) | [Fork](https://github.com/benyamin-persia/GSQ) | New |
+| [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | [Fork](https://github.com/benyamin-persia/Vane) | New |
 | [JackalZheng/deskbridge-windows](https://github.com/JackalZheng/deskbridge-windows) | [Fork](https://github.com/benyamin-persia/deskbridge-windows) | New |
 | [jacob-bd/gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | [Fork](https://github.com/benyamin-persia/gemini-notebook-mcp-cli) | New |
 | [jagenjo/webglstudio.js](https://github.com/jagenjo/webglstudio.js) | [Fork](https://github.com/benyamin-persia/webglstudio.js) | New |
@@ -219,23 +239,28 @@
 | [K-Dense-AI/drug-discovery-agent-skills](https://github.com/K-Dense-AI/drug-discovery-agent-skills) | [Fork](https://github.com/benyamin-persia/drug-discovery-agent-skills) | New |
 | [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) | [Fork](https://github.com/benyamin-persia/OmniVoice) | New |
 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | [Fork](https://github.com/benyamin-persia/logo-design-skill) | Existing |
+| [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) | [Fork](https://github.com/benyamin-persia/research-agent-skills) | New |
 | [kangyou04/qwen4-local-ko-patch](https://github.com/kangyou04/qwen4-local-ko-patch) | [Fork](https://github.com/benyamin-persia/qwen4-local-ko-patch) | New |
 | [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) | [Fork](https://github.com/benyamin-persia/karakeep) | New |
 | [karotkriss/remove-background](https://github.com/karotkriss/remove-background) | [Fork](https://github.com/benyamin-persia/remove-background) | New |
 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | [Fork](https://github.com/benyamin-persia/autoresearch) | Existing |
 | [karpathy/llm.c](https://github.com/karpathy/llm.c) | [Fork](https://github.com/benyamin-persia/llm.c) | New |
 | [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | [Fork](https://github.com/benyamin-persia/nn-zero-to-hero) | Existing |
+| [kasimlohar/engram](https://github.com/kasimlohar/engram) | [Fork](https://github.com/benyamin-persia/engram) | New |
 | [kepano/defuddle](https://github.com/kepano/defuddle) | [Fork](https://github.com/benyamin-persia/defuddle) | New |
+| [kepano/kepano-obsidian](https://github.com/kepano/kepano-obsidian) | [Fork](https://github.com/benyamin-persia/kepano-obsidian) | Existing |
 | [keyut-shah/gemini-mem](https://github.com/keyut-shah/gemini-mem) | [Fork](https://github.com/benyamin-persia/gemini-mem) | New |
 | [kgmkm/muse-grok-x-search](https://github.com/kgmkm/muse-grok-x-search) | [Fork](https://github.com/benyamin-persia/muse-grok-x-search) | New |
 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [Fork](https://github.com/benyamin-persia/khoj) | New |
 | [kitepon/repopatch-mcp](https://github.com/kitepon/repopatch-mcp) | [Fork](https://github.com/benyamin-persia/repopatch-mcp) | New |
 | [kitepon/repopeek-mcp](https://github.com/kitepon/repopeek-mcp) | [Fork](https://github.com/benyamin-persia/repopeek-mcp) | New |
 | [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | [Fork](https://github.com/benyamin-persia/agent-autoloop) | New |
+| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | [Fork](https://github.com/benyamin-persia/khazix-skills) | New |
 | [konnga/skill-buddy](https://github.com/konnga/skill-buddy) | [Fork](https://github.com/benyamin-persia/skill-buddy) | New |
 | [kostja94/marketing-skills](https://github.com/kostja94/marketing-skills) | [Fork](https://github.com/benyamin-persia/marketing-skills) | New |
 | [kripken/ammo.js](https://github.com/kripken/ammo.js) | [Fork](https://github.com/benyamin-persia/ammo.js) | New |
 | [kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransformers) | [Fork](https://github.com/benyamin-persia/ktransformers) | New |
+| [lamaalrajih/kicad-mcp](https://github.com/lamaalrajih/kicad-mcp) | [Fork](https://github.com/benyamin-persia/kicad-mcp) | New |
 | [lammps/lammps](https://github.com/lammps/lammps) | [Fork](https://github.com/benyamin-persia/lammps) | New |
 | [langgenius/dify](https://github.com/langgenius/dify) | [Fork](https://github.com/benyamin-persia/dify) | Existing |
 | [lcapossio/hdldiagZero](https://github.com/lcapossio/hdldiagZero) | [Fork](https://github.com/benyamin-persia/hdldiagZero) | New |
@@ -248,6 +273,7 @@
 | [lizhian/pi-context-freehand](https://github.com/lizhian/pi-context-freehand) | [Fork](https://github.com/benyamin-persia/pi-context-freehand) | New |
 | [lm-sys/RouteLLM](https://github.com/lm-sys/RouteLLM) | [Fork](https://github.com/benyamin-persia/RouteLLM) | New |
 | [LMMS/lmms](https://github.com/LMMS/lmms) | [Fork](https://github.com/benyamin-persia/lmms) | New |
+| [Lnta-Li/musekong-zhi-tai](https://github.com/Lnta-Li/musekong-zhi-tai) | [Fork](https://github.com/benyamin-persia/musekong-zhi-tai) | New |
 | [logseq/logseq](https://github.com/logseq/logseq) | [Fork](https://github.com/benyamin-persia/logseq) | New |
 | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | [Fork](https://github.com/benyamin-persia/motion-design-skill) | Existing |
 | [lovell/sharp](https://github.com/lovell/sharp) | [Fork](https://github.com/benyamin-persia/sharp) | New |
@@ -257,6 +283,8 @@
 | [m-bain/whisperX](https://github.com/m-bain/whisperX) | [Fork](https://github.com/benyamin-persia/whisperX) | Existing |
 | [majd/ipatool](https://github.com/majd/ipatool) | [Fork](https://github.com/benyamin-persia/ipatool) | New |
 | [mani-skill/ManiSkill](https://github.com/mani-skill/ManiSkill) | [Fork](https://github.com/benyamin-persia/ManiSkill) | New |
+| [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | [Fork](https://github.com/benyamin-persia/banana3-25d-parallax) | New |
+| [markfulton/NanoBananaEditor](https://github.com/markfulton/NanoBananaEditor) | [Fork](https://github.com/benyamin-persia/NanoBananaEditor) | New |
 | [masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | [Fork](https://github.com/benyamin-persia/muse-video-prompt-skill) | New |
 | [matt1398/claude-devtools](https://github.com/matt1398/claude-devtools) | [Fork](https://github.com/benyamin-persia/claude-devtools) | New |
 | [mattboldt/typed.js](https://github.com/mattboldt/typed.js) | [Fork](https://github.com/benyamin-persia/typed.js) | New |
@@ -266,18 +294,22 @@
 | [mesa/mesa](https://github.com/mesa/mesa) | [Fork](https://github.com/benyamin-persia/mesa) | New |
 | [meta/astryx](https://github.com/meta/astryx) | [Fork](https://github.com/benyamin-persia/astryx) | New |
 | [metafizzy/zdog](https://github.com/metafizzy/zdog) | [Fork](https://github.com/benyamin-persia/zdog) | Existing |
+| [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) | [Fork](https://github.com/benyamin-persia/threejs-cinematic-skill-for-agents) | New |
 | [michalsnik/aos](https://github.com/michalsnik/aos) | [Fork](https://github.com/benyamin-persia/aos) | New |
 | [mikedh/trimesh](https://github.com/mikedh/trimesh) | [Fork](https://github.com/benyamin-persia/trimesh) | New |
 | [mikf/gallery-dl](https://github.com/mikf/gallery-dl) | [Fork](https://github.com/benyamin-persia/gallery-dl) | New |
 | [mindsdb/mindshub](https://github.com/mindsdb/mindshub) | [Fork](https://github.com/benyamin-persia/mindshub) | New |
 | [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | [Fork](https://github.com/benyamin-persia/dsh-jailbreak-workflow) | New |
+| [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | [Fork](https://github.com/benyamin-persia/langcore-live2d-studio) | New |
 | [mizorewww/pi-extension-telegram-agent](https://github.com/mizorewww/pi-extension-telegram-agent) | [Fork](https://github.com/benyamin-persia/pi-extension-telegram-agent) | New |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | [Fork](https://github.com/benyamin-persia/context-mode) | New |
 | [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | [Fork](https://github.com/benyamin-persia/llm-course) | Existing |
 | [mmp/pbrt-v4](https://github.com/mmp/pbrt-v4) | [Fork](https://github.com/benyamin-persia/pbrt-v4) | New |
 | [Mobiuslqm/PAct](https://github.com/Mobiuslqm/PAct) | [Fork](https://github.com/benyamin-persia/PAct) | New |
+| [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) | [Fork](https://github.com/benyamin-persia/SurfSense) | New |
 | [mojs/mojs](https://github.com/mojs/mojs) | [Fork](https://github.com/benyamin-persia/mojs) | New |
 | [morluto/rea](https://github.com/morluto/rea) | [Fork](https://github.com/benyamin-persia/rea) | Existing |
+| [mr-pewpy/model-forge](https://github.com/mr-pewpy/model-forge) | [Fork](https://github.com/benyamin-persia/model-forge) | New |
 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | [Fork](https://github.com/benyamin-persia/three.js) | Existing |
 | [MTG/essentia](https://github.com/MTG/essentia) | [Fork](https://github.com/benyamin-persia/essentia) | New |
 | [mtytel/helm](https://github.com/mtytel/helm) | [Fork](https://github.com/benyamin-persia/helm) | New |
@@ -309,6 +341,7 @@
 | [Octonove/octorig-studio](https://github.com/Octonove/octorig-studio) | [Fork](https://github.com/benyamin-persia/octorig-studio) | New |
 | [Octosift/OctoSift](https://github.com/Octosift/OctoSift) | [Fork](https://github.com/benyamin-persia/OctoSift) | New |
 | [oframe/ogl](https://github.com/oframe/ogl) | [Fork](https://github.com/benyamin-persia/ogl) | New |
+| [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) | [Fork](https://github.com/benyamin-persia/piper1-gpl) | New |
 | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | [Fork](https://github.com/benyamin-persia/oil-ui) | New |
 | [ollama/ollama](https://github.com/ollama/ollama) | [Fork](https://github.com/benyamin-persia/ollama) | Existing |
 | [onecli/onecli](https://github.com/onecli/onecli) | [Fork](https://github.com/benyamin-persia/onecli) | New |
@@ -324,6 +357,7 @@
 | [openai/whisper](https://github.com/openai/whisper) | [Fork](https://github.com/benyamin-persia/whisper) | Existing |
 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | [Fork](https://github.com/benyamin-persia/VoxCPM) | Existing |
 | [OpenClaudia/openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills) | [Fork](https://github.com/benyamin-persia/openclaudia-skills) | New |
+| [openclaw/clawhub](https://github.com/openclaw/clawhub) | [Fork](https://github.com/benyamin-persia/clawhub) | New |
 | [openclaw/gogcli](https://github.com/openclaw/gogcli) | [Fork](https://github.com/benyamin-persia/gogcli) | New |
 | [opencv/opencv](https://github.com/opencv/opencv) | [Fork](https://github.com/benyamin-persia/opencv) | New |
 | [OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A) | [Fork](https://github.com/benyamin-persia/GameFactory-3A) | New |
@@ -336,6 +370,8 @@
 | [OyadotAI/keel](https://github.com/OyadotAI/keel) | [Fork](https://github.com/benyamin-persia/keel) | New |
 | [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) | [Fork](https://github.com/benyamin-persia/WebGL-Fluid-Simulation) | Existing |
 | [penpot/penpot](https://github.com/penpot/penpot) | [Fork](https://github.com/benyamin-persia/penpot) | Existing |
+| [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | [Fork](https://github.com/benyamin-persia/no-ai-slop) | Existing |
+| [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) | [Fork](https://github.com/benyamin-persia/Awesome-Nano-Banana-images) | New |
 | [PIE-xu/WCDuoGlass](https://github.com/PIE-xu/WCDuoGlass) | [Fork](https://github.com/benyamin-persia/WCDuoGlass) | New |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [Fork](https://github.com/benyamin-persia/t3code) | New |
 | [pithings/advocaat](https://github.com/pithings/advocaat) | [Fork](https://github.com/benyamin-persia/advocaat) | New |
@@ -344,6 +380,9 @@
 | [poteto/noodle](https://github.com/poteto/noodle) | [Fork](https://github.com/benyamin-persia/noodle) | New |
 | [preporato/claude-certification-guide](https://github.com/preporato/claude-certification-guide) | [Fork](https://github.com/benyamin-persia/claude-certification-guide) | New |
 | [pretzelai/openlingo](https://github.com/pretzelai/openlingo) | [Fork](https://github.com/benyamin-persia/openlingo) | New |
+| [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT) | [Fork](https://github.com/benyamin-persia/finBERT) | New |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | [Fork](https://github.com/benyamin-persia/public-apis) | Existing |
+| [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | [Fork](https://github.com/benyamin-persia/puppeteer-puppeteer) | New |
 | [PusuPav/social-radar](https://github.com/PusuPav/social-radar) | [Fork](https://github.com/benyamin-persia/social-radar) | New |
 | [pytorch/pytorch](https://github.com/pytorch/pytorch) | [Fork](https://github.com/benyamin-persia/pytorch) | Existing |
 | [Q00/ouroboros](https://github.com/Q00/ouroboros) | [Fork](https://github.com/benyamin-persia/ouroboros) | New |
@@ -351,9 +390,11 @@
 | [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | [Fork](https://github.com/benyamin-persia/CosyVoice) | New |
 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | [Fork](https://github.com/benyamin-persia/Qwen-SVG) | New |
 | [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | [Fork](https://github.com/benyamin-persia/Qwen3-TTS) | New |
+| [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | [Fork](https://github.com/benyamin-persia/fastsh) | New |
 | [radix-ui/colors](https://github.com/radix-ui/colors) | [Fork](https://github.com/benyamin-persia/colors) | New |
 | [radix-ui/primitives](https://github.com/radix-ui/primitives) | [Fork](https://github.com/benyamin-persia/primitives) | New |
 | [raine/claude-history](https://github.com/raine/claude-history) | [Fork](https://github.com/benyamin-persia/claude-history) | New |
+| [ranjian0/building_tools](https://github.com/ranjian0/building_tools) | [Fork](https://github.com/benyamin-persia/building_tools) | New |
 | [rany2/edge-tts](https://github.com/rany2/edge-tts) | [Fork](https://github.com/benyamin-persia/edge-tts) | New |
 | [reacherhq/check-if-email-exists](https://github.com/reacherhq/check-if-email-exists) | [Fork](https://github.com/benyamin-persia/check-if-email-exists) | New |
 | [rebelytics/one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) | [Fork](https://github.com/benyamin-persia/one-skill-to-rule-them-all) | New |
@@ -370,17 +411,24 @@
 | [RubenTorney/tarkh](https://github.com/RubenTorney/tarkh) | [Fork](https://github.com/benyamin-persia/tarkh) | New |
 | [runcomfy-com/skills](https://github.com/runcomfy-com/skills) | [Fork](https://github.com/benyamin-persia/runcomfy-com-skills) | New |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | [Fork](https://github.com/benyamin-persia/ruflo) | New |
+| [SakanaAI/ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve) | [Fork](https://github.com/benyamin-persia/ShinkaEvolve) | New |
+| [salitronic/eda-agent](https://github.com/salitronic/eda-agent) | [Fork](https://github.com/benyamin-persia/eda-agent) | New |
+| [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | [Fork](https://github.com/benyamin-persia/davinci-resolve-mcp) | Existing |
 | [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | [Fork](https://github.com/benyamin-persia/TrendRadar) | New |
 | [sarpstar/cinecode](https://github.com/sarpstar/cinecode) | [Fork](https://github.com/benyamin-persia/cinecode) | New |
+| [sarwarner/dark-social-attribution](https://github.com/sarwarner/dark-social-attribution) | [Fork](https://github.com/benyamin-persia/dark-social-attribution) | New |
 | [ScrapeAtlas/social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills) | [Fork](https://github.com/benyamin-persia/social-media-agent-skills) | New |
+| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | [Fork](https://github.com/benyamin-persia/ai-studio-skill) | Existing |
 | [sczhou/CodeFormer](https://github.com/sczhou/CodeFormer) | [Fork](https://github.com/benyamin-persia/CodeFormer) | New |
 | [searxng/searxng](https://github.com/searxng/searxng) | [Fork](https://github.com/benyamin-persia/searxng) | New |
 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | [Fork](https://github.com/benyamin-persia/semgrep) | Existing |
+| [sentient-agi/EvoSkill](https://github.com/sentient-agi/EvoSkill) | [Fork](https://github.com/benyamin-persia/EvoSkill) | New |
 | [sergeant82d/strix-halo-llm-tests](https://github.com/sergeant82d/strix-halo-llm-tests) | [Fork](https://github.com/benyamin-persia/strix-halo-llm-tests) | New |
 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | [Fork](https://github.com/benyamin-persia/ui) | Existing |
 | [shaftoe/pi-coding-agent-action](https://github.com/shaftoe/pi-coding-agent-action) | [Fork](https://github.com/benyamin-persia/pi-coding-agent-action) | New |
 | [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | [Fork](https://github.com/benyamin-persia/learn-claude-code) | New |
 | [shariqriazz/pi-power-pack](https://github.com/shariqriazz/pi-power-pack) | [Fork](https://github.com/benyamin-persia/pi-power-pack) | New |
+| [shinpr/mcp-image](https://github.com/shinpr/mcp-image) | [Fork](https://github.com/benyamin-persia/mcp-image) | New |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | [Fork](https://github.com/benyamin-persia/agentic-awesome-skills) | New |
 | [simonw/llm](https://github.com/simonw/llm) | [Fork](https://github.com/benyamin-persia/llm) | New |
 | [simstudioai/sim](https://github.com/simstudioai/sim) | [Fork](https://github.com/benyamin-persia/sim) | New |
@@ -410,6 +458,7 @@
 | [thednp/kute.js](https://github.com/thednp/kute.js) | [Fork](https://github.com/benyamin-persia/kute.js) | New |
 | [theopopov/x-viral-tracker](https://github.com/theopopov/x-viral-tracker) | [Fork](https://github.com/benyamin-persia/x-viral-tracker) | New |
 | [TideSand/tidelet](https://github.com/TideSand/tidelet) | [Fork](https://github.com/benyamin-persia/tidelet) | New |
+| [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | [Fork](https://github.com/benyamin-persia/code-review-graph) | New |
 | [tldraw/tldraw](https://github.com/tldraw/tldraw) | [Fork](https://github.com/benyamin-persia/tldraw) | New |
 | [tobi/qmd](https://github.com/tobi/qmd) | [Fork](https://github.com/benyamin-persia/qmd) | New |
 | [tomerglick57/Jevstiller](https://github.com/tomerglick57/Jevstiller) | [Fork](https://github.com/benyamin-persia/Jevstiller) | New |
@@ -424,12 +473,14 @@
 | [udaysrinu/viral-video-analyzer](https://github.com/udaysrinu/viral-video-analyzer) | [Fork](https://github.com/benyamin-persia/viral-video-analyzer) | New |
 | [UditAkhourii/adhd](https://github.com/UditAkhourii/adhd) | [Fork](https://github.com/benyamin-persia/adhd) | New |
 | [upscayl/upscayl](https://github.com/upscayl/upscayl) | [Fork](https://github.com/benyamin-persia/upscayl) | Existing |
+| [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) | [Fork](https://github.com/benyamin-persia/ai-goofish-monitor) | New |
 | [usememos/memos](https://github.com/usememos/memos) | [Fork](https://github.com/benyamin-persia/memos) | New |
 | [valkor-ai/loom](https://github.com/valkor-ai/loom) | [Fork](https://github.com/benyamin-persia/loom) | New |
 | [vanna-ai/vanna](https://github.com/vanna-ai/vanna) | [Fork](https://github.com/benyamin-persia/vanna) | New |
 | [veltman/flubber](https://github.com/veltman/flubber) | [Fork](https://github.com/benyamin-persia/flubber) | New |
 | [vercel/satori](https://github.com/vercel/satori) | [Fork](https://github.com/benyamin-persia/satori) | New |
 | [vibe-motion/skills](https://github.com/vibe-motion/skills) | [Fork](https://github.com/benyamin-persia/vibe-motion-skills) | New |
+| [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | [Fork](https://github.com/benyamin-persia/ai-hedge-fund) | New |
 | [virattt/dexter](https://github.com/virattt/dexter) | [Fork](https://github.com/benyamin-persia/dexter) | New |
 | [vladkens/twscrape](https://github.com/vladkens/twscrape) | [Fork](https://github.com/benyamin-persia/twscrape) | New |
 | [VladUZH/harken](https://github.com/VladUZH/harken) | [Fork](https://github.com/benyamin-persia/harken) | New |
@@ -439,6 +490,7 @@
 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | [Fork](https://github.com/benyamin-persia/agy-powertools) | New |
 | [winfunc/opcode](https://github.com/winfunc/opcode) | [Fork](https://github.com/benyamin-persia/opcode) | New |
 | [woolcoxm/Axera-AX8850-GGUF-Support](https://github.com/woolcoxm/Axera-AX8850-GGUF-Support) | [Fork](https://github.com/benyamin-persia/Axera-AX8850-GGUF-Support) | New |
+| [wquguru/dsh-interview-coach](https://github.com/wquguru/dsh-interview-coach) | [Fork](https://github.com/benyamin-persia/dsh-interview-coach) | New |
 | [wquguru/shisei](https://github.com/wquguru/shisei) | [Fork](https://github.com/benyamin-persia/shisei) | New |
 | [wrencanfly/research-loop-skills](https://github.com/wrencanfly/research-loop-skills) | [Fork](https://github.com/benyamin-persia/research-loop-skills) | New |
 | [wshobson/agents](https://github.com/wshobson/agents) | [Fork](https://github.com/benyamin-persia/agents) | Existing |
@@ -448,6 +500,9 @@
 | [xai-org/plugin-marketplace](https://github.com/xai-org/plugin-marketplace) | [Fork](https://github.com/benyamin-persia/plugin-marketplace) | New |
 | [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) | [Fork](https://github.com/benyamin-persia/x-algorithm) | New |
 | [xai-org/xai-cookbook](https://github.com/xai-org/xai-cookbook) | [Fork](https://github.com/benyamin-persia/xai-cookbook) | Existing |
+| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | [Fork](https://github.com/benyamin-persia/ai-money-maker-handbook) | New |
+| [xikhar/playbanana3](https://github.com/xikhar/playbanana3) | [Fork](https://github.com/benyamin-persia/playbanana3) | New |
+| [xikhar/terrabanana](https://github.com/xikhar/terrabanana) | [Fork](https://github.com/benyamin-persia/terrabanana) | New |
 | [xinghe-labs/easy-websearch](https://github.com/xinghe-labs/easy-websearch) | [Fork](https://github.com/benyamin-persia/easy-websearch) | New |
 | [XPOZpublic/lead-gen-agent](https://github.com/XPOZpublic/lead-gen-agent) | [Fork](https://github.com/benyamin-persia/lead-gen-agent) | New |
 | [YeJe-cpu/wechat-draft-push](https://github.com/YeJe-cpu/wechat-draft-push) | [Fork](https://github.com/benyamin-persia/wechat-draft-push) | New |
@@ -455,6 +510,8 @@
 | [yixin2021/pi-desktop](https://github.com/yixin2021/pi-desktop) | [Fork](https://github.com/benyamin-persia/pi-desktop) | New |
 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | [Fork](https://github.com/benyamin-persia/yt-dlp) | Existing |
 | [yuzutech/kroki](https://github.com/yuzutech/kroki) | [Fork](https://github.com/benyamin-persia/kroki) | New |
+| [yxssxn/skilluminati](https://github.com/yxssxn/skilluminati) | [Fork](https://github.com/benyamin-persia/skilluminati) | New |
+| [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | [Fork](https://github.com/benyamin-persia/gpu-unlock) | New |
 | [zahT3/china](https://github.com/zahT3/china) | [Fork](https://github.com/benyamin-persia/china) | New |
 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | [Fork](https://github.com/benyamin-persia/meshoptimizer) | New |
 | [zhenzk/muse-desktop](https://github.com/zhenzk/muse-desktop) | [Fork](https://github.com/benyamin-persia/muse-desktop) | New |
@@ -2070,23 +2127,14 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `gist.github.com/Cavemanmining/…`
 - `gist.github.com/jxmorris12/e46…`
 - `gist.github.com/karpathy/442a6…`
-- `github.com/0sec-labs/0sec…`
-- `github.com/0xquinto/bcher…`
 - `github.com/199-biotechnol…`
-- `github.com/21st-dev/magic…`
-- `github.com/51bodila/all-u…`
 - `github.com/567-labs/instr…`
-- `github.com/7ohnson/VLM-Ge…`
 - `github.com/AFLplusplus/AF…`
 - `github.com/AFLplusplus/Li…`
 - `github.com/AI4Finance-Fou…`
-- `github.com/AIFansX/Antigr…`
-- `github.com/AMAP-ML/SkillC…`
-- `github.com/Aaryan1524/Vis…`
 - `github.com/AbdelftahZowai…`
 - `github.com/Abhishek-B-R/s…`
 - `github.com/AcademySoftwar…`
-- `github.com/Acly/krita-ai-…`
 - `github.com/AdvancingTitan…`
 - `github.com/AgentOps-AI/ag…`
 - `github.com/Agenta-AI/agen…`
@@ -2094,7 +2142,6 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/AgriciDaniel/b…`
 - `github.com/AgriciDaniel/c…`
 - `github.com/Alchemist0823/…`
-- `github.com/All-Hands-AI/O…`
 - `github.com/AlwaysLearning…`
 - `github.com/AnandChowdhary…`
 - `github.com/Anil-matcha/AI…`
@@ -2102,14 +2149,11 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/Anil-matcha/aw…`
 - `github.com/Anil-matcha/su…`
 - `github.com/Anionex/banana…`
-- `github.com/Ar9av/obsidian…`
 - `github.com/ArduPilot/ardu…`
 - `github.com/Arize-ai/phoen…`
-- `github.com/AshuaiStudio/D…`
 - `github.com/AtomicBot-ai/A…`
 - `github.com/AtomicBot-ai/a…`
 - `github.com/AtsushiSakai/P…`
-- `github.com/BIT-DataLab/Ed…`
 - `github.com/BasedHardware/…`
 - `github.com/BraaMohammed/b…`
 - `github.com/Breakthrough/P…`
@@ -2121,90 +2165,59 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/CastIronPlatyp…）`
 - `github.com/ChromeDevTools…`
 - `github.com/CinderZhang/FI…`
-- `github.com/Cinnamon/kotae…`
-- `github.com/Coding-Solo/go…`
 - `github.com/Comfy-Org/Comf…`
-- `github.com/CoplayDev/unit…`
 - `github.com/CryptoYuyyy02/…`
 - `github.com/D4Vinci/Scrapl…`
-- `github.com/DLR-RM/Blender…`
 - `github.com/DeadInternetSt…`
-- `github.com/DeusData/codeb…`
 - `github.com/Dicklesworthst…`
 - `github.com/DietrichGebert…`
 - `github.com/DisturbedMedia…`
-- `github.com/EL4CTEO/blende…`
-- `github.com/EftikharAzim/y…`
 - `github.com/EricJujianZou/…`
 - `github.com/EverMind-AI/Ev…`
 - `github.com/EveryInc/compo…`
 - `github.com/Farama-Foundat…`
-- `github.com/Firstp1ck/pi-c…`
-- `github.com/Fission-AI/Ope…`
 - `github.com/FlagOpen/FlagE…`
 - `github.com/FlorianBruniau…`
 - `github.com/FluidSynth/flu…`
 - `github.com/Forward-Future…`
 - `github.com/FoundationAgen…`
 - `github.com/FrigadeHQ/yogu…`
-- `github.com/Future-House/p…`
-- `github.com/GD4AI/obsidian…`
-- `github.com/GHSaiMo/antigr…`
 - `github.com/Genesis-Embodi…`
 - `github.com/Gentleman-Prog…`
-- `github.com/Goochbeater/Sp…`
 - `github.com/GoogleChrome/m…`
 - `github.com/GoogleCloudPla…`
 - `github.com/Graphify-Labs/…`
-- `github.com/HKUDS/Game-Any…`
-- `github.com/HKUDS/RAG-Anyt…`
 - `github.com/HaD0Yun/CozyCl…`
 - `github.com/HarleyCoops/Ma…`
 - `github.com/HarnessTax/har…`
-- `github.com/HasData/social…`
 - `github.com/Helicone/helic…`
-- `github.com/Hemanth-hexo/i…`
 - `github.com/HoldMyBeer-gg/…`
-- `github.com/HongChenGG/agy…`
 - `github.com/Human-Agent-So…`
 - `github.com/HungryProton/s…`
 - `github.com/HybridRobotics…`
-- `github.com/Illyism/seo-sk…`
 - `github.com/ImageMagick/Im…`
 - `github.com/Infisical/agen…`
 - `github.com/Inochi2D/inoch…`
 - `github.com/InteractiveCom…`
-- `github.com/ItzCrazyKns/Va…`
 - `github.com/JCodesMore/ai-…`
-- `github.com/JackalZheng/de…`
 - `github.com/JacquesLucke/b…`
 - `github.com/Jakeschincario…`
 - `github.com/Javis603/token…`
-- `github.com/JenkinWoo/shee…`
 - `github.com/JimLiu/baoyu-s…`
 - `github.com/Joooook/12306-…`
 - `github.com/JuliusBrussee/…`
 - `github.com/JuneYaooo/rea-…`
-- `github.com/K-Dense-AI/dru…`
-- `github.com/KKKKhazix/agen…`
-- `github.com/KKKKhazix/khaz…`
-- `github.com/KalarisLabs/re…`
 - `github.com/KhronosGroup/g…`
 - `github.com/KiCad/kicad-so…`
 - `github.com/Klipper3d/klip…`
 - `github.com/LangerSword/mo…`
 - `github.com/LangerSword/mo…）`
-- `github.com/Leonxlnx/escap…`
 - `github.com/Leonxlnx/taste…`
 - `github.com/Lightricks/LTX…`
 - `github.com/Lil-Clanky/pol…`
 - `github.com/Lil-Clanky/pol…）`
-- `github.com/Lnta-Li/museko…`
-- `github.com/LottieFiles/mo…`
 - `github.com/LucianoCirino/…`
 - `github.com/Lumiwealth/lum…`
-- `github.com/LuoJiangYong/m…`
-- `github.com/MODSetter/Surf…`
 - `github.com/Maciek-roboblo…`
 - `github.com/MangoButtermil…`
 - `github.com/ManimCommunity…`
@@ -2212,63 +2225,40 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/MiaAI-Lab/Qwen…`
 - `github.com/MichaelZelbel/…`
 - `github.com/MichaelZelbel/…）`
-- `github.com/Minglink/dsh-j…`
 - `github.com/MiniMax-AI/min…`
-- `github.com/Misakago/langc…`
 - `github.com/MrForExample/C…`
 - `github.com/MuseAiBot/Top-…`
 - `github.com/NVIDIA-ISAAC-R…`
 - `github.com/NVIDIA/Isaac-G…`
 - `github.com/NiazMorshed200…`
-- `github.com/Niko1221/Strat…`
 - `github.com/NousResearch/h…`
 - `github.com/Novada-proxy/n…`
 - `github.com/Novada-proxy/n…）`
 - `github.com/Nutlope/llamac…`
-- `github.com/O0000-code/met…`
-- `github.com/OHF-Voice/pipe…`
 - `github.com/OSU-NLP-Group/…`
-- `github.com/Octonove/octor…`
 - `github.com/OpenBB-finance…`
-- `github.com/OpenClaudia/op…`
 - `github.com/OpenCut-app/Op…`
-- `github.com/OpenDCAI/GameF…`
 - `github.com/OpenFOAM/OpenF…`
 - `github.com/OpenHands/Open…`
 - `github.com/OpenMontageInc…`
 - `github.com/Orange-OpenSou…`
 - `github.com/OthmanAdi/plan…`
-- `github.com/PIE-xu/WCDuoGl…`
 - `github.com/Panniantong/Ag…`
-- `github.com/PavelDoGreat/W…`
 - `github.com/PennyroyalTea/…`
 - `github.com/Physical-Intel…`
-- `github.com/PicoTrex/Aweso…`
 - `github.com/Piebald-AI/cla…`
-- `github.com/Portkey-AI/gat…`
 - `github.com/PrefectHQ/pref…`
-- `github.com/ProsusAI/finBE…`
 - `github.com/PundarikakshNT…`
 - `github.com/PurpleDoubleD/…`
-- `github.com/QwenAudio/Cosy…`
-- `github.com/QwenLM/Qwen-SV…`
-- `github.com/QwenLM/Qwen3-T…`
-- `github.com/QwinkleTee/fas…`
-- `github.com/RFingAdam/sili…`
 - `github.com/ROCm/FastFlowL…`
 - `github.com/RVC-Project/Re…`
 - `github.com/Rhys-Lindmark/…`
 - `github.com/Rhys-Lindmark/…）`
-- `github.com/RightNow-AI/op…`
 - `github.com/Rikorose/DeepF…`
-- `github.com/RinDig/icm-arc…`
-- `github.com/RobLe3/cc-blen…`
 - `github.com/RodZill4/mater…`
 - `github.com/RooCodeInc/Roo…`
-- `github.com/RubenTorney/ta…`
 - `github.com/Runware/runwar…`
 - `github.com/SWE-agent/mini…`
-- `github.com/SakanaAI/Shink…`
 - `github.com/SamurAIGPT/llm…`
 - `github.com/Santrionlineco…`
 - `github.com/Santrionlineco…）`
@@ -2285,60 +2275,41 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/Stirling-Tools…`
 - `github.com/SuperClaude-Or…`
 - `github.com/Supra-3D/SUPRA…`
-- `github.com/Sylvan820/sgla…`
 - `github.com/TA-Lib/ta-lib-…`
 - `github.com/THU-MAIC/OpenM…`
 - `github.com/TauricResearch…`
 - `github.com/Tejashmakwana/…`
 - `github.com/Tencent/LoopFo…`
 - `github.com/Tencent/WeMM-E…`
-- `github.com/TencentARC/GFP…`
 - `github.com/TencentCloud/T…`
 - `github.com/Th0rgal/open-r…`
 - `github.com/ThamJiaHe/clau…`
 - `github.com/TheRobotStudio…`
 - `github.com/ThinkOffApp/Te…`
 - `github.com/ThinkOffApp/te…`
-- `github.com/TideSand/tidel…`
-- `github.com/Trierner/socia…`
-- `github.com/UditAkhourii/a…`
 - `github.com/Unstructured-I…`
-- `github.com/Usagi-org/ai-g…`
 - `github.com/VAST-AI-Resear…`
 - `github.com/Vincentwei1021…`
 - `github.com/VoltAgent/awes…`
 - `github.com/VoltAgent/volt…`
-- `github.com/WhiteBr1ck/agy…`
 - `github.com/WordPress/open…`
 - `github.com/XBuilderLAB/ch…`
 - `github.com/XPOZpublic/xpo…`
 - `github.com/Xiangyu-CAS/xi…`
-- `github.com/XiaomingX/ai-m…`
-- `github.com/YeJe-cpu/wecha…`
 - `github.com/YishenTu/claud…`
 - `github.com/YouMind-OpenLa…`
 - `github.com/Z-Anatomy/Mode…`
 - `github.com/ZeroLu/awesome…`
 - `github.com/ZeroPointRepo/…`
-- `github.com/ZhuAndiliba/on…`
 - `github.com/a2aproject/a2a…`
-- `github.com/a2ui-project/a…`
 - `github.com/aaaronmiller/c…`
 - `github.com/aaronsb/google…`
-- `github.com/aatirar/churn-…`
-- `github.com/aatirar/churn-…）`
 - `github.com/abhigyanpatwar…`
-- `github.com/achimala/dream…`
 - `github.com/adafruit/circu…`
 - `github.com/adarshkshitij/…`
-- `github.com/adbar/trafilat…`
 - `github.com/addyosmani/age…`
-- `github.com/adefossez/demu…`
 - `github.com/adelaidasofia/…`
-- `github.com/agentreacher/s…`
 - `github.com/agentscope-ai/…`
-- `github.com/agnogad/ohmyru…`
-- `github.com/agnogad/ohmyru…）`
 - `github.com/agronholm/apsc…`
 - `github.com/aholachek/reac…`
 - `github.com/ahujasid/blend…`
@@ -2354,13 +2325,9 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/algorithmicsup…`
 - `github.com/alibaba/open-c…`
 - `github.com/alpacahq/alpac…`
-- `github.com/amElnagdy/dele…`
 - `github.com/amanaiproduct/…`
-- `github.com/amir-ghz/Auto-…`
 - `github.com/andrewalumkal/…`
 - `github.com/andrewngcanton…`
-- `github.com/andrewyng/open…`
-- `github.com/annnguyentt/an…`
 - `github.com/anomalyco/open…`
 - `github.com/anpicasso/herm…`
 - `github.com/anpicasso/herm…）`
@@ -2373,47 +2340,31 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/anthropics/lau…`
 - `github.com/anthropics/pro…`
 - `github.com/anthropics/san…`
-- `github.com/aozorae/worker…`
-- `github.com/apimodels/muse…`
-- `github.com/archetyx/teleg…`
 - `github.com/arduino/arduin…`
 - `github.com/arize-ai/phoen…`
-- `github.com/arjun988/blend…`
-- `github.com/armoriq/armorH…`
-- `github.com/armoriq/armorH…）`
 - `github.com/armory3d/armor…`
 - `github.com/artemnovitckii…`
-- `github.com/ashhart/Tensor…`
 - `github.com/assafelovic/gp…`
 - `github.com/audacity/audac…`
 - `github.com/aurelio-labs/s…`
 - `github.com/awesomeguy2323…`
 - `github.com/awslabs/agent-…`
-- `github.com/axtr64/Social-…`
-- `github.com/azmym/gemini-m…`
 - `github.com/badlogic/pi-sk…`
-- `github.com/balukosuri/llm…`
 - `github.com/bangtutorial/b…`
 - `github.com/basicmachines-…`
 - `github.com/ben-vargas/pi-…`
 - `github.com/bilibili/Index…`
 - `github.com/bitbonsai/mcpv…`
-- `github.com/blader/humaniz…`
 - `github.com/blendi-remade/…`
 - `github.com/bmad-code-org/…`
 - `github.com/bmaltais/kohya…`
-- `github.com/boona13/image-…`
 - `github.com/boytchev/tsl-t…`
-- `github.com/breferrari/obs…`
 - `github.com/brianlee0113/h…`
 - `github.com/brightbeanxyz/…`
 - `github.com/browser-use/br…`
-- `github.com/browser-use/je…`
 - `github.com/browser-use/vi…`
 - `github.com/buaacyw/MeshAn…`
 - `github.com/caddyserver/ca…`
-- `github.com/canyrtcn/cross…`
-- `github.com/canyrtcn/cross…）`
 - `github.com/carson-katri/d…`
 - `github.com/carson-katri/g…`
 - `github.com/cartographer-p…`
@@ -2422,47 +2373,29 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/cbsshekhawat18…`
 - `github.com/centminmod/my-…`
 - `github.com/cgtinker/Blend…`
-- `github.com/chawlaaditya/N…`
 - `github.com/chenglou/react…`
-- `github.com/chentaymane/Po…`
 - `github.com/chidiwilliams/…`
-- `github.com/chiphuyen/snif…`
 - `github.com/chroma-core/ch…`
 - `github.com/clawnify/OpenP…`
-- `github.com/clawvisual/cla…`
 - `github.com/cli117/antigra…`
 - `github.com/cloudflare/sec…`
-- `github.com/cn-vhql/StoryC…`
-- `github.com/cntryl/jev-rev…`
-- `github.com/cntryl/jev-rev…）`
-- `github.com/cobra91/Strata…`
 - `github.com/cobusgreyling/…`
 - `github.com/cobusgreyling/…）`
-- `github.com/cocopon/tweakp…`
-- `github.com/coctostan/pi-h…`
-- `github.com/coctostan/pi-h…）`
 - `github.com/coddingtonbear…`
 - `github.com/codecrafters-i…`
 - `github.com/colbymchenry/c…`
-- `github.com/coleam00/conte…`
 - `github.com/coleam00/secon…`
 - `github.com/comfyanonymous…`
 - `github.com/confident-ai/d…`
 - `github.com/coreyhaines31/…`
 - `github.com/crewAIInc/crew…`
-- `github.com/cursor/plugins…`
 - `github.com/cutterbl/Sound…`
 - `github.com/cyanheads/obsi…`
-- `github.com/daaain/claude-…`
 - `github.com/dagster-io/dag…`
-- `github.com/dair-ai/Prompt…`
-- `github.com/danielfm/pybre…`
 - `github.com/danielgatis/re…`
 - `github.com/danielmiessler…`
 - `github.com/danieltyukov/a…`
 - `github.com/danieltyukov/c…`
-- `github.com/danyuchn/asd-s…`
-- `github.com/datalab-to/mar…`
 - `github.com/datou202307-de…`
 - `github.com/davila7/claude…`
 - `github.com/dawoodabdullah…`
@@ -2471,64 +2404,39 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/deepseek-ai/De…`
 - `github.com/deepseek-ai/de…`
 - `github.com/deepset-ai/hay…`
-- `github.com/dgreenheck/ez-…`
 - `github.com/dgtlmoon/chang…`
-- `github.com/disit-tech/vir…`
 - `github.com/disler/claude-…`
-- `github.com/dizzyx/daily-s…`
 - `github.com/docling-projec…`
 - `github.com/domynai/domyn-…`
 - `github.com/donmccurdy/glT…`
 - `github.com/dreadpon/godot…`
-- `github.com/drona23/claude…`
 - `github.com/dusty-nv/jetso…`
-- `github.com/dzhng/deep-res…`
 - `github.com/earendil-works…`
-- `github.com/easyshell-ai/e…`
-- `github.com/egeozin/open-s…`
 - `github.com/emcie-co/parla…`
 - `github.com/emilkowalski/s…`
 - `github.com/eracle/OpenOut…`
-- `github.com/escape9th/x-po…`
 - `github.com/espressif/ardu…`
-- `github.com/ethanplusai/de…`
-- `github.com/ethanplusai/de…）`
-- `github.com/ethanplusai/se…`
 - `github.com/eugeniughelbur…`
 - `github.com/excalidraw/exc…`
 - `github.com/eyaltoledano/c…`
 - `github.com/eyaltoledano/t…`
 - `github.com/eyaltoledano/t…）`
-- `github.com/ezzarw/hermes_…`
-- `github.com/ezzarw/hermes_…）`
 - `github.com/facebookresear…`
-- `github.com/fastrepl/anarl…`
-- `github.com/feitangyuan/on…`
 - `github.com/ffroliva/gflow…`
 - `github.com/finktheartist/…`
 - `github.com/firebase/agent…`
 - `github.com/firebase/fireb…`
 - `github.com/firecrawl/fire…`
 - `github.com/firecrawl/skil…`
-- `github.com/firstmuse-ai/l…`
 - `github.com/fishaudio/fish…`
 - `github.com/flagopen/flage…`
-- `github.com/flowful-ai/cad…`
-- `github.com/frankbria/ralp…`
 - `github.com/freerouting/fr…`
 - `github.com/freqtrade/freq…`
-- `github.com/friggog/tree-g…`
 - `github.com/funkadelic/ha-…`
 - `github.com/funkadelic/ha-…）`
-- `github.com/gastownhall/be…`
 - `github.com/gastownhall/ga…`
-- `github.com/gavrielc/Nano-…`
 - `github.com/gemini-cli-ext…`
-- `github.com/genguzzz/mailh…`
-- `github.com/genguzzz/oci-s…`
 - `github.com/genkit-ai/genk…`
-- `github.com/georgealways/l…`
-- `github.com/getagentseal/c…`
 - `github.com/getopenscreen/…`
 - `github.com/ggerganov/llam…`
 - `github.com/ggml-org/llama…`
@@ -2538,7 +2446,6 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/github/github-…`
 - `github.com/gitroomhq/post…`
 - `github.com/gitstq/trend-p…`
-- `github.com/givemotion/giv…`
 - `github.com/glassray/good-…`
 - `github.com/glitchless-gg/…`
 - `github.com/godotengine/go…`
@@ -2548,7 +2455,6 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/google-antigra…`
 - `github.com/google-deepmin…`
 - `github.com/google-gemini/…`
-- `github.com/google-gemma/c…`
 - `github.com/google-labs-co…`
 - `github.com/google-researc…`
 - `github.com/google/adk-pyt…`
@@ -2566,7 +2472,6 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/googleapis/mcp…`
 - `github.com/googleapis/pyt…`
 - `github.com/googlecolab/co…`
-- `github.com/googlecolab/go…`
 - `github.com/googleworkspac…`
 - `github.com/gosom/google-m…`
 - `github.com/grame-cncm/fau…`
@@ -2579,12 +2484,10 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/harbor-framewo…`
 - `github.com/hardikpandya/s…`
 - `github.com/harperreed/dot…`
-- `github.com/harry0703/Mone…`
 - `github.com/headroomlabs-a…`
 - `github.com/healthyjackie-…`
 - `github.com/helixdb/helix-…`
 - `github.com/hentai-joshu/d…`
-- `github.com/henu-os/HENU-S…`
 - `github.com/hesreallyhim/a…`
 - `github.com/heygen-com/hyp…`
 - `github.com/hindsightai/hi…`
@@ -2592,20 +2495,12 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/huggingface/le…`
 - `github.com/huggingface/se…`
 - `github.com/huggingface/sm…`
-- `github.com/humanlayer/12-…`
 - `github.com/humanlayer/hum…`
 - `github.com/hummingbot/hum…`
 - `github.com/hunar4321/part…`
-- `github.com/huytieu/COG-se…`
-- `github.com/hyperfx-ai/mar…`
-- `github.com/hyperfx-ai/mar…）`
-- `github.com/hzwer/ECCV2022…`
-- `github.com/hzwer/Practica…`
 - `github.com/i-am-bee/beeai…`
-- `github.com/iamevandrake/o…`
 - `github.com/ib-api-reloade…`
 - `github.com/imgly/backgrou…`
-- `github.com/imraywang/wewr…`
 - `github.com/index-tts/inde…`
 - `github.com/infiniflow/rag…`
 - `github.com/ingram-project…`
@@ -2615,56 +2510,32 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/isaac-sim/Isaa…`
 - `github.com/jacksteamdev/o…`
 - `github.com/jackwener/Open…`
-- `github.com/jacob-bd/gemin…`
-- `github.com/jagenjo/webgls…`
-- `github.com/jakubkrehel/sk…`
-- `github.com/jamiepine/voic…`
 - `github.com/janestreet/age…`
 - `github.com/jarrodwatts/cl…`
 - `github.com/jeiel85/caduce…`
 - `github.com/jeiel85/caduce…）`
 - `github.com/jerryfane/omp-…`
 - `github.com/jerryfane/omp-…）`
-- `github.com/jesdga95/basal…`
 - `github.com/jhlee0409/clau…`
 - `github.com/jianchang512/p…`
 - `github.com/jithinolickal/…`
 - `github.com/josix/awesome-…`
-- `github.com/jrowberg/i2cde…`
 - `github.com/juliangarnier/…`
 - `github.com/julianshapiro/…`
-- `github.com/jundot/omlx/pu…`
 - `github.com/jungwoos/herme…`
 - `github.com/jungwoos/herme…）`
 - `github.com/junhoyeo/toksc…`
-- `github.com/k2-fsa/OmniVoi…`
-- `github.com/kaankiziltug/l…`
 - `github.com/kajisho5/ffmpe…`
-- `github.com/kangyou04/qwen…`
-- `github.com/karakeep-app/k…`
-- `github.com/karotkriss/rem…`
-- `github.com/karpathy/autor…`
-- `github.com/karpathy/nn-ze…`
 - `github.com/karpetrosyan/h…`
-- `github.com/kasimlohar/eng…`
 - `github.com/katspaugh/wave…`
-- `github.com/kepano/kepano-…`
 - `github.com/kepano/obsidia…`
-- `github.com/keyut-shah/gem…`
 - `github.com/kgarbacinski/A…`
-- `github.com/kgmkm/muse-gro…`
 - `github.com/khayyamsaleem/…`
 - `github.com/khayyamsaleem/…）`
 - `github.com/khronosgroup/g…`
 - `github.com/kingbootoshi/n…`
-- `github.com/kitepon/repopa…`
-- `github.com/kitepon/repope…`
 - `github.com/kkoppenhaver/c…`
-- `github.com/konnga/skill-b…`
-- `github.com/kostja94/marke…`
-- `github.com/kvcache-ai/ktr…`
 - `github.com/kydlikebtc/awe…`
-- `github.com/lamaalrajih/ki…`
 - `github.com/langchain-ai/d…`
 - `github.com/langchain-ai/l…`
 - `github.com/langchain-ai/o…`
@@ -2673,37 +2544,24 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/larashero3-dot…`
 - `github.com/lastmile-ai/mc…`
 - `github.com/laurent22/jopl…`
-- `github.com/lcapossio/hdld…`
-- `github.com/ldjx7/multi-ag…`
 - `github.com/lemomo-ai/Lemo…`
 - `github.com/lfnovo/open-no…`
 - `github.com/liabru/matter-…`
-- `github.com/liaohch3/claud…`
 - `github.com/liebridunin197…`
 - `github.com/lightpanda-io/…`
-- `github.com/limin112/min-s…`
 - `github.com/lingster/decod…`
-- `github.com/lizhian/pi-con…`
 - `github.com/lllyasviel/sta…`
 - `github.com/localsend/loca…`
 - `github.com/logancyang/obs…`
-- `github.com/lottiefiles/mo…`
 - `github.com/lovisdotio/fal…`
 - `github.com/lsdefine/Gener…`
 - `github.com/lsp-plugins/ls…`
-- `github.com/lucasmarkes/ha…`
 - `github.com/lucide-icons/l…`
 - `github.com/lukasz-madon/a…`
 - `github.com/lumizone/posts…`
 - `github.com/magicuidesign/…`
 - `github.com/magnitudedev/m…`
-- `github.com/mani-skill/Man…`
-- `github.com/maobao-ai/bana…`
-- `github.com/markfulton/Nan…`
-- `github.com/masonmosen/mus…`
 - `github.com/mastra-ai/mast…`
-- `github.com/matt1398/claud…`
-- `github.com/mattboldt/type…`
 - `github.com/mattdesl/canva…`
 - `github.com/matthewdonsema…`
 - `github.com/mattpocock/ski…`
@@ -2714,8 +2572,6 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/mcncarl/agent-…`
 - `github.com/mendableai/fir…`
 - `github.com/meta-llama/lla…`
-- `github.com/michaelheina/t…`
-- `github.com/michaelheina/t…）`
 - `github.com/michaelshimele…`
 - `github.com/michaelwillis/…`
 - `github.com/micropython/mi…`
@@ -2749,30 +2605,20 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/mitmproxy/mitm…`
 - `github.com/mitsuhiko/agen…`
 - `github.com/mixelpixx/KiCA…`
-- `github.com/mizorewww/pi-e…`
-- `github.com/mizorewww/pi-e…）`
 - `github.com/mjmirza/app-st…`
-- `github.com/mksglu/context…`
-- `github.com/mlabonne/llm-c…`
 - `github.com/modelcontextpr…`
 - `github.com/moeghashim/int…`
 - `github.com/moeghashim/int…）`
 - `github.com/motion-canvas/…`
 - `github.com/motiondivision…`
 - `github.com/mozilla-ai/ota…`
-- `github.com/mr-pewpy/model…`
-- `github.com/mr-pewpy/model…）`
 - `github.com/mromidev/claud…`
 - `github.com/msitarzewski/a…`
-- `github.com/mu4to/persian-…`
-- `github.com/multica-ai/and…`
 - `github.com/multica-ai/mul…`
 - `github.com/muse-skill-col…`
 - `github.com/musistudio/cla…`
 - `github.com/mutonby/opensh…`
 - `github.com/mvanhorn/last3…`
-- `github.com/n-r-w/pi-agent…`
-- `github.com/n-r-w/pi-agent…）`
 - `github.com/najmuzzaman-mo…`
 - `github.com/nano-muse/nano…`
 - `github.com/nateherkai/cla…`
@@ -2784,24 +2630,19 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/nihui/h3-ncnn-…`
 - `github.com/noahshinn/refl…`
 - `github.com/nortikin/sverc…`
-- `github.com/nutti/fake-bpy…`
 - `github.com/obra/superpowe…`
 - `github.com/obris-dev/open…`
 - `github.com/obsidianmd/obs…`
 - `github.com/obsproject/obs…`
 - `github.com/ocrmypdf/OCRmy…`
-- `github.com/ooples/token-o…`
-- `github.com/op7418/Humaniz…`
 - `github.com/open-source-on…`
 - `github.com/open-webui/ope…`
 - `github.com/openai/codex-p…`
 - `github.com/openai/openai-…`
-- `github.com/openclaw/clawh…`
 - `github.com/openclaw/openc…`
 - `github.com/opendatalab/Mi…`
 - `github.com/openinterprete…`
 - `github.com/opentoonz/open…`
-- `github.com/oso95/scroll-w…`
 - `github.com/ossu/computer-…`
 - `github.com/oxylabs/web-ap…`
 - `github.com/paperclipai/pa…`
@@ -2813,102 +2654,65 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/pbakaus/impecc…`
 - `github.com/peterfriese/sy…`
 - `github.com/peterfriese/sy…）`
-- `github.com/petergyang/no-…`
 - `github.com/petergyang/vid…`
 - `github.com/phamcuong21478…`
 - `github.com/phuryn/claude-…`
-- `github.com/pithings/advoc…`
-- `github.com/pithings/advoc…）`
 - `github.com/plastic-labs/h…`
 - `github.com/pmndrs/postpro…`
 - `github.com/pmndrs/react-p…`
 - `github.com/pmndrs/react-s…`
 - `github.com/pmndrs/react-t…`
 - `github.com/podman-contain…`
-- `github.com/portkey-ai/gat…`
 - `github.com/postmill-ai/po…`
 - `github.com/prefecthq/pref…`
-- `github.com/preporato/clau…`
-- `github.com/pretzelai/open…`
 - `github.com/princeton-vl/i…`
 - `github.com/processing/p5.…`
 - `github.com/promptfoo/prom…`
-- `github.com/public-apis/pu…`
 - `github.com/punkpeye/aweso…`
-- `github.com/puppeteer/pupp…`
 - `github.com/pyang5166/gbro…`
 - `github.com/pydantic/pydan…`
 - `github.com/python-pillow/…`
-- `github.com/radix-ui/primi…`
-- `github.com/ranjian0/build…`
-- `github.com/reacherhq/chec…`
 - `github.com/real-stanford/…`
-- `github.com/rebelytics/one…`
-- `github.com/remi-kailli/bl…`
-- `github.com/remi-kailli/bl…）`
 - `github.com/remotion-dev/r…`
 - `github.com/remotion-dev/s…`
 - `github.com/requests-cache…`
 - `github.com/resemble-ai/ch…`
 - `github.com/ripienaar/free…`
 - `github.com/rive-app/rive-…`
-- `github.com/robbietilton/E…`
 - `github.com/rohitg00/agent…`
 - `github.com/rohitg00/ai-en…`
 - `github.com/ros-navigation…`
 - `github.com/rossark0/rossa…`
 - `github.com/rough-stuff/ro…`
 - `github.com/run-llama/llam…`
-- `github.com/runcomfy-com/s…`
 - `github.com/ruvnet/claude-…`
 - `github.com/ryoppippi/ccus…`
 - `github.com/salismt/hermes…`
 - `github.com/salismt/hermes…）`
-- `github.com/salitronic/eda…`
 - `github.com/samirlindskog5…`
-- `github.com/samuelgursky/d…`
-- `github.com/sarpstar/cinec…`
-- `github.com/sarwarner/dark…`
-- `github.com/sarwarner/dark…）`
 - `github.com/scenario-labs/…`
 - `github.com/screenpipe/scr…`
-- `github.com/scrolltide/ai-…`
 - `github.com/sczhou/ProPain…`
 - `github.com/seezatnap/nano…`
-- `github.com/sentient-agi/E…`
-- `github.com/sergeant82d/st…`
 - `github.com/sgl-project/sg…`
-- `github.com/shaftoe/pi-cod…`
 - `github.com/shanraisshan/c…`
-- `github.com/shareAI-lab/le…`
-- `github.com/shariqriazz/pi…`
-- `github.com/shariqriazz/pi…）`
-- `github.com/shinpr/mcp-ima…`
 - `github.com/shixinzhang/ti…`
 - `github.com/shiyu-coder/Kr…`
 - `github.com/shuo4476-ship-…`
-- `github.com/sickn33/agenti…`
-- `github.com/sickn33/agenti…）`
 - `github.com/simplefoc/Ardu…`
 - `github.com/sinaptik-ai/pa…`
 - `github.com/sindresorhus/a…`
-- `github.com/sirmalloc/ccst…`
-- `github.com/siteboon/claud…`
 - `github.com/siyuan-note/si…`
 - `github.com/smixs/visual-s…`
-- `github.com/smtg-ai/claude…`
 - `github.com/sno-ai/sno-sta…`
 - `github.com/sno-ai/sno-sta…）`
-- `github.com/socai-io/jev-s…`
 - `github.com/social-media-s…`
-- `github.com/socialityio/so…`
 - `github.com/sonlovinbot-te…`
 - `github.com/specstoryai/ge…`
 - `github.com/spiritLHLS/Ora…`
 - `github.com/spite/ccapture…`
 - `github.com/spotify/basic-…`
 - `github.com/stanford-oval/…`
-- `github.com/stanfordnlp/ds…`
 - `github.com/steipete/Codex…`
 - `github.com/steipete/Peeka…`
 - `github.com/steipete/agent…`
@@ -2918,33 +2722,25 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/storybookjs/st…`
 - `github.com/storytold/cadc…`
 - `github.com/storytold/effe…`
-- `github.com/storytold/film…`
-- `github.com/sudoingX/qwen4…`
 - `github.com/superagent-ai/…`
 - `github.com/supercollider/…`
 - `github.com/supercorp-ai/s…`
 - `github.com/supercorp-ai/s…）`
 - `github.com/supermemoryai/…`
 - `github.com/surge-synthesi…`
-- `github.com/tadshino/free-…`
 - `github.com/taichi-dev/tai…`
 - `github.com/tailwindlabs/t…`
 - `github.com/tavily-ai/tavi…`
 - `github.com/temporalio/tem…`
 - `github.com/tencent-hunyua…`
-- `github.com/tensorzero/ten…`
 - `github.com/tesseract-ocr/…`
 - `github.com/theatre-js/the…`
 - `github.com/thedotmack/cla…`
-- `github.com/theopopov/x-vi…`
 - `github.com/threerocks/swe…`
 - `github.com/tianma-if/edge…`
 - `github.com/tigerless-labs…`
-- `github.com/tirth8205/code…`
 - `github.com/togg53192-cmd/…`
 - `github.com/tomatoparkdao/…`
-- `github.com/tomerglick57/J…`
-- `github.com/tomerglick57/J…）`
 - `github.com/topoteretes/co…`
 - `github.com/traceloop/open…`
 - `github.com/trailofbits/bu…`
@@ -2954,7 +2750,6 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/tscircuit/tsci…`
 - `github.com/tsparticles/ts…`
 - `github.com/tweenjs/tween.…`
-- `github.com/udaysrinu/vira…`
 - `github.com/uditgoenka/aut…`
 - `github.com/ultralytics/ul…`
 - `github.com/unclecode/craw…`
@@ -2967,56 +2762,29 @@ These are incomplete visible strings, not verified destinations. Raw post text, 
 - `github.com/vercel-labs/sk…`
 - `github.com/vercel/next.js…`
 - `github.com/vercel/turbore…`
-- `github.com/vibe-motion/sk…`
-- `github.com/virattt/ai-hed…`
 - `github.com/virgiliojr94/b…`
 - `github.com/vitest-dev/vit…`
-- `github.com/vladkens/twscr…`
 - `github.com/vllm-project/v…`
 - `github.com/volcengine/Ope…`
-- `github.com/walkinglabs/le…`
-- `github.com/wangjiake666/d…`
 - `github.com/warpdotdev/soc…`
 - `github.com/weightspacelab…`
 - `github.com/wention/Beauti…`
-- `github.com/westpoint-io/m…`
 - `github.com/wheresryan22/a…`
 - `github.com/windmill-labs/…`
 - `github.com/wonderwhy-er/D…`
-- `github.com/woolcoxm/Axera…`
-- `github.com/wquguru/dsh-in…`
-- `github.com/wrencanfly/res…`
 - `github.com/wrong-nebula/f…`
 - `github.com/wrong-nebula/s…`
-- `github.com/x1xhlol/system…`
 - `github.com/xai-org/grok-b…`
-- `github.com/xai-org/grok-p…`
-- `github.com/xai-org/plugin…`
-- `github.com/xai-org/x-algo…`
-- `github.com/xai-org/xai-co…`
 - `github.com/xai-org/xai-sd…`
 - `github.com/xavier150/Blen…`
 - `github.com/xdevplatform/x…`
-- `github.com/xikhar/playban…`
-- `github.com/xikhar/terraba…`
-- `github.com/xinghe-labs/ea…`
 - `github.com/xinntao/Real-E…`
 - `github.com/yamadashy/repo…`
 - `github.com/yelle233/MoonB…`
 - `github.com/yihui-dev/awes…`
-- `github.com/yixin2021/pi-d…`
-- `github.com/yixin2021/pi-d…）`
 - `github.com/ykdojo/claude-…`
-- `github.com/yxssxn/skillum…`
-- `github.com/yxssxn/skillum…）`
-- `github.com/zagitta/gpu-un…`
 - `github.com/zarazhangrui/f…`
-- `github.com/zeux/meshoptim…`
-- `github.com/zhenzk/muse-de…`
 - `github.com/zhouxiaoka/aut…`
-- `github.com/zilliztech/GPT…`
-- `github.com/zilliztech/cla…`
-- `github.com/zilliztech/gpt…`
 - `github.com/znc15/MuseConn…`
 - `gitlab.com/kicad/code/kic…`
 - `glitchless.gg/starlift-case-…`
