@@ -157,3 +157,7 @@ Take each URL seriously, investigate it, preserve what it actually points to, fo
 ## December 9, 2026 — detailed documentation follow-up
 
 The cumulative collection reached 1,300 traversals, 1,273 saved records and 416 verified forks (315 new). Latest batch: 55 new forks and 7 existing forks newly counted. [62 individual project pages](knowledge/projects/2026-12-09/README.md) and [22 technical notes from 32 records](knowledge/2026-12-09/README.md) were added. Source notes for remaining captures and unresolved shortened references are outstanding. Existing records were preserved.
+
+## December 10, 2026 - collection documentation
+
+1,800 traversals, 1763 saved records, 510 verified forks. Added 94 individual project records and 16 non-repository resource records. The 490 latest saved records remain queued for substantive technical analysis; do not equate automated resource notes with reviewed technical summaries. Previous records preserved.

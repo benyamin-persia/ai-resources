@@ -367,3 +367,8 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 - [Technical knowledge notes](knowledge/2026-12-09/README.md) — 22 substantive notes from 32 captured records.
 - [Individual project detail pages](knowledge/projects/2026-12-09/README.md) — 62 additional verified projects, categorized with upstream, fork, metadata and adoption checks.
 - [Cumulative report](ai-feed-2026-12-09/README.md) — 1,300 traversals, 416 verified forks (315 newly created).
+
+## December 10, 2026 - detailed project and resource documentation
+
+- [Individual project records](knowledge/projects/2026-12-10/README.md) - 94 additional verified projects.
+- [Non-repository resource records](knowledge/2026-12-10/README.md) - 16 resources with provenance; substantive review pending.

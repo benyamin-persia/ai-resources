@@ -79,3 +79,11 @@ Eight additional useful visible-text records cataloged. One mixed quoted-post ca
 - [Collection evidence](../ai-feed-2026-12-09/README.md) — 1,300 traversals; 1,273 saved; 416 verified forks.
 
 Source-note coverage is partial; previous notes and archives remain intact.
+
+## December 10, 2026 - individual project and resource records
+
+- [Individual project pages](projects/2026-12-10/README.md) - 94 additional verified projects.
+- [Non-repository resources](2026-12-10/README.md) - 16 individual records; substantive review pending.
+- [Cumulative collection evidence](../ai-feed-2026-12-10/README.md) - 1,800 traversals, 1763 saved records and 510 verified forks.
+
+All previous content preserved. New source records are queued locally for review.
