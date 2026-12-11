@@ -2,7 +2,7 @@
 
 1800 feed traversal fingerprints, 1763 saved post records. Includes unrelated feed items; not a certified chronological AI-only archive.
 
-**Verified GitHub forks:** 416 (315 created during this session). **Status:** 1800-post index; additional forks being verified.
+**Verified GitHub forks:** 453 (350 created during this session). **Status:** Exact and previously resolved repository links processed; shortened-link review remains.
 
 ## GitHub repositories
 
@@ -58,6 +58,7 @@
 | [AshuaiStudio/DesignFirst-Pro](https://github.com/AshuaiStudio/DesignFirst-Pro) | [Fork](https://github.com/benyamin-persia/DesignFirst-Pro) | New |
 | [assimp/assimp](https://github.com/assimp/assimp) | [Fork](https://github.com/benyamin-persia/assimp) | New |
 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | [Fork](https://github.com/benyamin-persia/ruff) | Existing |
+| [atopile/atopile](https://github.com/atopile/atopile) | [Fork](https://github.com/benyamin-persia/atopile) | New |
 | [axtr64/Social-Pulse](https://github.com/axtr64/Social-Pulse) | [Fork](https://github.com/benyamin-persia/Social-Pulse) | New |
 | [azmym/gemini-mcp](https://github.com/azmym/gemini-mcp) | [Fork](https://github.com/benyamin-persia/gemini-mcp) | New |
 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [Fork](https://github.com/benyamin-persia/ARTEX) | New |
@@ -74,6 +75,7 @@
 | [CapSoftware/Cap](https://github.com/CapSoftware/Cap) | [Fork](https://github.com/benyamin-persia/Cap) | New |
 | [ccrma/chuck](https://github.com/ccrma/chuck) | [Fork](https://github.com/benyamin-persia/chuck) | New |
 | [ccusage/ccusage](https://github.com/ccusage/ccusage) | [Fork](https://github.com/benyamin-persia/ccusage) | New |
+| [ccxt/ccxt](https://github.com/ccxt/ccxt) | [Fork](https://github.com/benyamin-persia/ccxt) | New |
 | [celery/celery](https://github.com/celery/celery) | [Fork](https://github.com/benyamin-persia/celery) | New |
 | [Chakazul/Lenia](https://github.com/Chakazul/Lenia) | [Fork](https://github.com/benyamin-persia/Lenia) | New |
 | [chentaymane/Postly](https://github.com/chentaymane/Postly) | [Fork](https://github.com/benyamin-persia/Postly) | New |
@@ -87,6 +89,7 @@
 | [coleam00/context-engineering-intro](https://github.com/coleam00/context-engineering-intro) | [Fork](https://github.com/benyamin-persia/context-engineering-intro) | New |
 | [comet-ml/opik](https://github.com/comet-ml/opik) | [Fork](https://github.com/benyamin-persia/opik) | New |
 | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | [Fork](https://github.com/benyamin-persia/unity-mcp) | Existing |
+| [csa7mdm/mizan](https://github.com/csa7mdm/mizan) | [Fork](https://github.com/benyamin-persia/mizan) | New |
 | [csound/csound](https://github.com/csound/csound) | [Fork](https://github.com/benyamin-persia/csound) | New |
 | [cursor/plugins](https://github.com/cursor/plugins) | [Fork](https://github.com/benyamin-persia/plugins) | Existing |
 | [cv/pi-action](https://github.com/cv/pi-action) | [Fork](https://github.com/benyamin-persia/pi-action) | New |
@@ -96,14 +99,18 @@
 | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | [Fork](https://github.com/benyamin-persia/asd-ste100-skill) | New |
 | [datalab-to/marker](https://github.com/datalab-to/marker) | [Fork](https://github.com/benyamin-persia/marker) | New |
 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | [Fork](https://github.com/benyamin-persia/codebase-memory-mcp) | New |
+| [devbisme/skidl](https://github.com/devbisme/skidl) | [Fork](https://github.com/benyamin-persia/skidl) | New |
 | [dgreenheck/ez-tree](https://github.com/dgreenheck/ez-tree) | [Fork](https://github.com/benyamin-persia/ez-tree) | New |
 | [dimforge/rapier](https://github.com/dimforge/rapier) | [Fork](https://github.com/benyamin-persia/rapier) | Existing |
 | [disit-tech/viral-scout](https://github.com/disit-tech/viral-scout) | [Fork](https://github.com/benyamin-persia/viral-scout) | New |
 | [DIYgod/pinky](https://github.com/DIYgod/pinky) | [Fork](https://github.com/benyamin-persia/pinky) | New |
+| [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | [Fork](https://github.com/benyamin-persia/RSSHub) | New |
 | [dizzyx/daily-social-report](https://github.com/dizzyx/daily-social-report) | [Fork](https://github.com/benyamin-persia/daily-social-report) | New |
+| [docker/compose](https://github.com/docker/compose) | [Fork](https://github.com/benyamin-persia/compose) | New |
 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | [Fork](https://github.com/benyamin-persia/Claude-Code-Game-Studios) | Existing |
 | [DrCintas/quantum-safe](https://github.com/DrCintas/quantum-safe) | [Fork](https://github.com/benyamin-persia/quantum-safe) | New |
 | [drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient) | [Fork](https://github.com/benyamin-persia/claude-token-efficient) | New |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | [Fork](https://github.com/benyamin-persia/duckdb) | New |
 | [e2b-dev/E2B](https://github.com/e2b-dev/E2B) | [Fork](https://github.com/benyamin-persia/E2B) | Existing |
 | [easyshell-ai/easyshell](https://github.com/easyshell-ai/easyshell) | [Fork](https://github.com/benyamin-persia/easyshell) | New |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | [Fork](https://github.com/benyamin-persia/Understand-Anything) | New |
@@ -111,6 +118,7 @@
 | [erincatto/box2d](https://github.com/erincatto/box2d) | [Fork](https://github.com/benyamin-persia/box2d) | New |
 | [escape9th/x-post-reader](https://github.com/escape9th/x-post-reader) | [Fork](https://github.com/benyamin-persia/x-post-reader) | New |
 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | [Fork](https://github.com/benyamin-persia/sellbird) | New |
+| [evo-hq/evo](https://github.com/evo-hq/evo) | [Fork](https://github.com/benyamin-persia/evo) | New |
 | [ezzarw/hermes_swarm](https://github.com/ezzarw/hermes_swarm) | [Fork](https://github.com/benyamin-persia/hermes_swarm) | New |
 | [Factory-AI/migrate-post-quantum](https://github.com/Factory-AI/migrate-post-quantum) | [Fork](https://github.com/benyamin-persia/migrate-post-quantum) | New |
 | [fand/vfx-js](https://github.com/fand/vfx-js) | [Fork](https://github.com/benyamin-persia/vfx-js) | New |
@@ -123,6 +131,7 @@
 | [Firstp1ck/pi-coding-agent-forge](https://github.com/Firstp1ck/pi-coding-agent-forge) | [Fork](https://github.com/benyamin-persia/pi-coding-agent-forge) | New |
 | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | [Fork](https://github.com/benyamin-persia/OpenSpec) | Existing |
 | [flowful-ai/cad-skill](https://github.com/flowful-ai/cad-skill) | [Fork](https://github.com/benyamin-persia/cad-skill) | New |
+| [fogleman/sdf](https://github.com/fogleman/sdf) | [Fork](https://github.com/benyamin-persia/sdf) | New |
 | [frankbria/ralph-claude-code](https://github.com/frankbria/ralph-claude-code) | [Fork](https://github.com/benyamin-persia/ralph-claude-code) | New |
 | [friggog/tree-gen](https://github.com/friggog/tree-gen) | [Fork](https://github.com/benyamin-persia/tree-gen) | New |
 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | [Fork](https://github.com/benyamin-persia/gbrain) | New |
@@ -133,6 +142,7 @@
 | [genguzzz/oci-signup-helper](https://github.com/genguzzz/oci-signup-helper) | [Fork](https://github.com/benyamin-persia/oci-signup-helper) | New |
 | [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [Fork](https://github.com/benyamin-persia/genkit) | New |
 | [georgealways/lil-gui](https://github.com/georgealways/lil-gui) | [Fork](https://github.com/benyamin-persia/lil-gui) | New |
+| [gepa-ai/gepa](https://github.com/gepa-ai/gepa) | [Fork](https://github.com/benyamin-persia/gepa) | New |
 | [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | [Fork](https://github.com/benyamin-persia/codeburn) | New |
 | [getzep/graphiti](https://github.com/getzep/graphiti) | [Fork](https://github.com/benyamin-persia/graphiti) | Existing |
 | [GHSaiMo/antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile) | [Fork](https://github.com/benyamin-persia/antigravity-mobile) | New |
@@ -153,9 +163,11 @@
 | [google/brax](https://github.com/google/brax) | [Fork](https://github.com/benyamin-persia/brax) | New |
 | [google/mantis](https://github.com/google/mantis) | [Fork](https://github.com/benyamin-persia/mantis) | New |
 | [google/oss-fuzz](https://github.com/google/oss-fuzz) | [Fork](https://github.com/benyamin-persia/oss-fuzz) | New |
+| [google/perfetto](https://github.com/google/perfetto) | [Fork](https://github.com/benyamin-persia/perfetto) | New |
 | [google/skills](https://github.com/google/skills) | [Fork](https://github.com/benyamin-persia/google-skills) | Existing |
 | [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) | [Fork](https://github.com/benyamin-persia/google-colab-cli) | New |
 | [GortexAI/franco](https://github.com/GortexAI/franco) | [Fork](https://github.com/benyamin-persia/franco) | New |
+| [grafana/k6](https://github.com/grafana/k6) | [Fork](https://github.com/benyamin-persia/k6) | New |
 | [greensock/GSAP](https://github.com/greensock/GSAP) | [Fork](https://github.com/benyamin-persia/GSAP) | Existing |
 | [gvisor/gvisor](https://github.com/gvisor/gvisor) | [Fork](https://github.com/benyamin-persia/gvisor) | New |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [Fork](https://github.com/benyamin-persia/MoneyPrinterTurbo) | Existing |
@@ -164,9 +176,12 @@
 | [henu-os/HENU-SOCIAL](https://github.com/henu-os/HENU-SOCIAL) | [Fork](https://github.com/benyamin-persia/HENU-SOCIAL) | New |
 | [hexgrad/kokoro](https://github.com/hexgrad/kokoro) | [Fork](https://github.com/benyamin-persia/kokoro) | Existing |
 | [heydamir/unslop](https://github.com/heydamir/unslop) | [Fork](https://github.com/benyamin-persia/unslop) | Existing |
+| [HisMax/RedInk](https://github.com/HisMax/RedInk) | [Fork](https://github.com/benyamin-persia/RedInk) | New |
+| [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) | [Fork](https://github.com/benyamin-persia/AI-Trader) | New |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | [Fork](https://github.com/benyamin-persia/CLI-Anything) | Existing |
 | [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) | [Fork](https://github.com/benyamin-persia/DeepCode) | New |
 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | [Fork](https://github.com/benyamin-persia/DeepTutor) | New |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | [Fork](https://github.com/benyamin-persia/LightRAG) | New |
 | [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | [Fork](https://github.com/benyamin-persia/RAG-Anything) | Existing |
 | [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | [Fork](https://github.com/benyamin-persia/ViMax) | Existing |
 | [HongChenGG/agy-cli-bridge](https://github.com/HongChenGG/agy-cli-bridge) | [Fork](https://github.com/benyamin-persia/agy-cli-bridge) | New |
@@ -176,9 +191,11 @@
 | [hzwer/ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE) | [Fork](https://github.com/benyamin-persia/ECCV2022-RIFE) | New |
 | [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | [Fork](https://github.com/benyamin-persia/Practical-RIFE) | New |
 | [iamevandrake/opensoul](https://github.com/iamevandrake/opensoul) | [Fork](https://github.com/benyamin-persia/opensoul) | New |
+| [IBM/plex](https://github.com/IBM/plex) | [Fork](https://github.com/benyamin-persia/plex) | New |
 | [Illyism/seo-skills](https://github.com/Illyism/seo-skills) | [Fork](https://github.com/benyamin-persia/seo-skills) | New |
 | [ImageOptim/gifski](https://github.com/ImageOptim/gifski) | [Fork](https://github.com/benyamin-persia/gifski) | New |
 | [imraywang/wewrite](https://github.com/imraywang/wewrite) | [Fork](https://github.com/benyamin-persia/wewrite) | New |
+| [incoai/splash](https://github.com/incoai/splash) | [Fork](https://github.com/benyamin-persia/splash) | New |
 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | [Fork](https://github.com/benyamin-persia/agy-fast) | Existing |
 | [IST-DASLab/GSQ](https://github.com/IST-DASLab/GSQ) | [Fork](https://github.com/benyamin-persia/GSQ) | New |
 | [JackalZheng/deskbridge-windows](https://github.com/JackalZheng/deskbridge-windows) | [Fork](https://github.com/benyamin-persia/deskbridge-windows) | New |
@@ -190,7 +207,9 @@
 | [jax-md/jax-md](https://github.com/jax-md/jax-md) | [Fork](https://github.com/benyamin-persia/jax-md) | New |
 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | [Fork](https://github.com/benyamin-persia/line-art-animation) | Existing |
 | [JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) | [Fork](https://github.com/benyamin-persia/sheeridVerify) | New |
+| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | [Fork](https://github.com/benyamin-persia/dgm) | New |
 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | [Fork](https://github.com/benyamin-persia/basalt) | New |
+| [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | [Fork](https://github.com/benyamin-persia/jesse) | New |
 | [jgm/pandoc](https://github.com/jgm/pandoc) | [Fork](https://github.com/benyamin-persia/pandoc) | New |
 | [jina-ai/reader](https://github.com/jina-ai/reader) | [Fork](https://github.com/benyamin-persia/reader) | New |
 | [josch/img2pdf](https://github.com/josch/img2pdf) | [Fork](https://github.com/benyamin-persia/img2pdf) | New |
@@ -204,7 +223,9 @@
 | [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) | [Fork](https://github.com/benyamin-persia/karakeep) | New |
 | [karotkriss/remove-background](https://github.com/karotkriss/remove-background) | [Fork](https://github.com/benyamin-persia/remove-background) | New |
 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | [Fork](https://github.com/benyamin-persia/autoresearch) | Existing |
+| [karpathy/llm.c](https://github.com/karpathy/llm.c) | [Fork](https://github.com/benyamin-persia/llm.c) | New |
 | [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | [Fork](https://github.com/benyamin-persia/nn-zero-to-hero) | Existing |
+| [kepano/defuddle](https://github.com/kepano/defuddle) | [Fork](https://github.com/benyamin-persia/defuddle) | New |
 | [keyut-shah/gemini-mem](https://github.com/keyut-shah/gemini-mem) | [Fork](https://github.com/benyamin-persia/gemini-mem) | New |
 | [kgmkm/muse-grok-x-search](https://github.com/kgmkm/muse-grok-x-search) | [Fork](https://github.com/benyamin-persia/muse-grok-x-search) | New |
 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [Fork](https://github.com/benyamin-persia/khoj) | New |
@@ -229,16 +250,19 @@
 | [LMMS/lmms](https://github.com/LMMS/lmms) | [Fork](https://github.com/benyamin-persia/lmms) | New |
 | [logseq/logseq](https://github.com/logseq/logseq) | [Fork](https://github.com/benyamin-persia/logseq) | New |
 | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | [Fork](https://github.com/benyamin-persia/motion-design-skill) | Existing |
+| [lovell/sharp](https://github.com/lovell/sharp) | [Fork](https://github.com/benyamin-persia/sharp) | New |
 | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | [Fork](https://github.com/benyamin-persia/hairline) | New |
 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | [Fork](https://github.com/benyamin-persia/Lyra) | Existing |
 | [LuoJiangYong/muse-video-skill](https://github.com/LuoJiangYong/muse-video-skill) | [Fork](https://github.com/benyamin-persia/muse-video-skill) | New |
 | [m-bain/whisperX](https://github.com/m-bain/whisperX) | [Fork](https://github.com/benyamin-persia/whisperX) | Existing |
+| [majd/ipatool](https://github.com/majd/ipatool) | [Fork](https://github.com/benyamin-persia/ipatool) | New |
 | [mani-skill/ManiSkill](https://github.com/mani-skill/ManiSkill) | [Fork](https://github.com/benyamin-persia/ManiSkill) | New |
 | [masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | [Fork](https://github.com/benyamin-persia/muse-video-prompt-skill) | New |
 | [matt1398/claude-devtools](https://github.com/matt1398/claude-devtools) | [Fork](https://github.com/benyamin-persia/claude-devtools) | New |
 | [mattboldt/typed.js](https://github.com/mattboldt/typed.js) | [Fork](https://github.com/benyamin-persia/typed.js) | New |
 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | [Fork](https://github.com/benyamin-persia/mem0) | Existing |
 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | [Fork](https://github.com/benyamin-persia/mempalace) | New |
+| [memvid/memvid](https://github.com/memvid/memvid) | [Fork](https://github.com/benyamin-persia/memvid) | Existing |
 | [mesa/mesa](https://github.com/mesa/mesa) | [Fork](https://github.com/benyamin-persia/mesa) | New |
 | [meta/astryx](https://github.com/meta/astryx) | [Fork](https://github.com/benyamin-persia/astryx) | New |
 | [metafizzy/zdog](https://github.com/metafizzy/zdog) | [Fork](https://github.com/benyamin-persia/zdog) | Existing |
@@ -251,6 +275,7 @@
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | [Fork](https://github.com/benyamin-persia/context-mode) | New |
 | [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | [Fork](https://github.com/benyamin-persia/llm-course) | Existing |
 | [mmp/pbrt-v4](https://github.com/mmp/pbrt-v4) | [Fork](https://github.com/benyamin-persia/pbrt-v4) | New |
+| [Mobiuslqm/PAct](https://github.com/Mobiuslqm/PAct) | [Fork](https://github.com/benyamin-persia/PAct) | New |
 | [mojs/mojs](https://github.com/mojs/mojs) | [Fork](https://github.com/benyamin-persia/mojs) | New |
 | [morluto/rea](https://github.com/morluto/rea) | [Fork](https://github.com/benyamin-persia/rea) | Existing |
 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | [Fork](https://github.com/benyamin-persia/three.js) | Existing |
@@ -260,6 +285,7 @@
 | [mu4to/persian-language-datasets](https://github.com/mu4to/persian-language-datasets) | [Fork](https://github.com/benyamin-persia/persian-language-datasets) | New |
 | [mudler/LocalAI](https://github.com/mudler/LocalAI) | [Fork](https://github.com/benyamin-persia/LocalAI) | Existing |
 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | [Fork](https://github.com/benyamin-persia/andrej-karpathy-skills) | Existing |
+| [murongg/cove](https://github.com/murongg/cove) | [Fork](https://github.com/benyamin-persia/cove) | New |
 | [Mwni/blender-animation-retargeting](https://github.com/Mwni/blender-animation-retargeting) | [Fork](https://github.com/benyamin-persia/blender-animation-retargeting) | New |
 | [n-r-w/pi-agent-suite](https://github.com/n-r-w/pi-agent-suite) | [Fork](https://github.com/benyamin-persia/pi-agent-suite) | New |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | [Fork](https://github.com/benyamin-persia/n8n) | Existing |
@@ -267,10 +293,12 @@
 | [nari-labs/dia](https://github.com/nari-labs/dia) | [Fork](https://github.com/benyamin-persia/dia) | New |
 | [Neroued/ninfer](https://github.com/Neroued/ninfer) | [Fork](https://github.com/benyamin-persia/ninfer) | New |
 | [NetLogo/NetLogo](https://github.com/NetLogo/NetLogo) | [Fork](https://github.com/benyamin-persia/NetLogo) | New |
+| [neuml/txtai](https://github.com/neuml/txtai) | [Fork](https://github.com/benyamin-persia/txtai) | New |
 | [nexusrun/flixty](https://github.com/nexusrun/flixty) | [Fork](https://github.com/benyamin-persia/flixty) | New |
 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | [Fork](https://github.com/benyamin-persia/Strata) | Existing |
 | [nizos/tdd-guard](https://github.com/nizos/tdd-guard) | [Fork](https://github.com/benyamin-persia/tdd-guard) | New |
 | [nocodb/nocodb](https://github.com/nocodb/nocodb) | [Fork](https://github.com/benyamin-persia/nocodb) | Existing |
+| [numpy/numpy](https://github.com/numpy/numpy) | [Fork](https://github.com/benyamin-persia/numpy) | New |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [Fork](https://github.com/benyamin-persia/hallmark) | Existing |
 | [nutti/fake-bpy-module](https://github.com/nutti/fake-bpy-module) | [Fork](https://github.com/benyamin-persia/fake-bpy-module) | Existing |
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | [Fork](https://github.com/benyamin-persia/garak) | Existing |
@@ -296,6 +324,7 @@
 | [openai/whisper](https://github.com/openai/whisper) | [Fork](https://github.com/benyamin-persia/whisper) | Existing |
 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | [Fork](https://github.com/benyamin-persia/VoxCPM) | Existing |
 | [OpenClaudia/openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills) | [Fork](https://github.com/benyamin-persia/openclaudia-skills) | New |
+| [openclaw/gogcli](https://github.com/openclaw/gogcli) | [Fork](https://github.com/benyamin-persia/gogcli) | New |
 | [opencv/opencv](https://github.com/opencv/opencv) | [Fork](https://github.com/benyamin-persia/opencv) | New |
 | [OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A) | [Fork](https://github.com/benyamin-persia/GameFactory-3A) | New |
 | [openmm/openmm](https://github.com/openmm/openmm) | [Fork](https://github.com/benyamin-persia/openmm) | New |
@@ -316,16 +345,20 @@
 | [preporato/claude-certification-guide](https://github.com/preporato/claude-certification-guide) | [Fork](https://github.com/benyamin-persia/claude-certification-guide) | New |
 | [pretzelai/openlingo](https://github.com/pretzelai/openlingo) | [Fork](https://github.com/benyamin-persia/openlingo) | New |
 | [PusuPav/social-radar](https://github.com/PusuPav/social-radar) | [Fork](https://github.com/benyamin-persia/social-radar) | New |
+| [pytorch/pytorch](https://github.com/pytorch/pytorch) | [Fork](https://github.com/benyamin-persia/pytorch) | Existing |
 | [Q00/ouroboros](https://github.com/Q00/ouroboros) | [Fork](https://github.com/benyamin-persia/ouroboros) | New |
 | [qdrant/qdrant](https://github.com/qdrant/qdrant) | [Fork](https://github.com/benyamin-persia/qdrant) | New |
 | [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | [Fork](https://github.com/benyamin-persia/CosyVoice) | New |
+| [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | [Fork](https://github.com/benyamin-persia/Qwen-SVG) | New |
 | [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | [Fork](https://github.com/benyamin-persia/Qwen3-TTS) | New |
+| [radix-ui/colors](https://github.com/radix-ui/colors) | [Fork](https://github.com/benyamin-persia/colors) | New |
 | [radix-ui/primitives](https://github.com/radix-ui/primitives) | [Fork](https://github.com/benyamin-persia/primitives) | New |
 | [raine/claude-history](https://github.com/raine/claude-history) | [Fork](https://github.com/benyamin-persia/claude-history) | New |
 | [rany2/edge-tts](https://github.com/rany2/edge-tts) | [Fork](https://github.com/benyamin-persia/edge-tts) | New |
 | [reacherhq/check-if-email-exists](https://github.com/reacherhq/check-if-email-exists) | [Fork](https://github.com/benyamin-persia/check-if-email-exists) | New |
 | [rebelytics/one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) | [Fork](https://github.com/benyamin-persia/one-skill-to-rule-them-all) | New |
 | [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill) | [Fork](https://github.com/benyamin-persia/blender-procedural-animation-skill) | New |
+| [rerun-io/rerun](https://github.com/rerun-io/rerun) | [Fork](https://github.com/benyamin-persia/rerun) | New |
 | [RFingAdam/siliconsmith](https://github.com/RFingAdam/siliconsmith) | [Fork](https://github.com/benyamin-persia/siliconsmith) | New |
 | [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) | [Fork](https://github.com/benyamin-persia/openfang) | New |
 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | [Fork](https://github.com/benyamin-persia/icm-architect) | New |
@@ -349,6 +382,7 @@
 | [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | [Fork](https://github.com/benyamin-persia/learn-claude-code) | New |
 | [shariqriazz/pi-power-pack](https://github.com/shariqriazz/pi-power-pack) | [Fork](https://github.com/benyamin-persia/pi-power-pack) | New |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | [Fork](https://github.com/benyamin-persia/agentic-awesome-skills) | New |
+| [simonw/llm](https://github.com/simonw/llm) | [Fork](https://github.com/benyamin-persia/llm) | New |
 | [simstudioai/sim](https://github.com/simstudioai/sim) | [Fork](https://github.com/benyamin-persia/sim) | New |
 | [sirmalloc/ccstatusline](https://github.com/sirmalloc/ccstatusline) | [Fork](https://github.com/benyamin-persia/ccstatusline) | New |
 | [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | [Fork](https://github.com/benyamin-persia/claudecodeui) | New |
@@ -386,6 +420,7 @@
 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | [Fork](https://github.com/benyamin-persia/archify) | Existing |
 | [tum-pbs/PhiFlow](https://github.com/tum-pbs/PhiFlow) | [Fork](https://github.com/benyamin-persia/PhiFlow) | New |
 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | [Fork](https://github.com/benyamin-persia/twenty) | Existing |
+| [typst/typst](https://github.com/typst/typst) | [Fork](https://github.com/benyamin-persia/typst) | New |
 | [udaysrinu/viral-video-analyzer](https://github.com/udaysrinu/viral-video-analyzer) | [Fork](https://github.com/benyamin-persia/viral-video-analyzer) | New |
 | [UditAkhourii/adhd](https://github.com/UditAkhourii/adhd) | [Fork](https://github.com/benyamin-persia/adhd) | New |
 | [upscayl/upscayl](https://github.com/upscayl/upscayl) | [Fork](https://github.com/benyamin-persia/upscayl) | Existing |
@@ -404,6 +439,7 @@
 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | [Fork](https://github.com/benyamin-persia/agy-powertools) | New |
 | [winfunc/opcode](https://github.com/winfunc/opcode) | [Fork](https://github.com/benyamin-persia/opcode) | New |
 | [woolcoxm/Axera-AX8850-GGUF-Support](https://github.com/woolcoxm/Axera-AX8850-GGUF-Support) | [Fork](https://github.com/benyamin-persia/Axera-AX8850-GGUF-Support) | New |
+| [wquguru/shisei](https://github.com/wquguru/shisei) | [Fork](https://github.com/benyamin-persia/shisei) | New |
 | [wrencanfly/research-loop-skills](https://github.com/wrencanfly/research-loop-skills) | [Fork](https://github.com/benyamin-persia/research-loop-skills) | New |
 | [wshobson/agents](https://github.com/wshobson/agents) | [Fork](https://github.com/benyamin-persia/agents) | Existing |
 | [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | [Fork](https://github.com/benyamin-persia/auto-editor) | Existing |
@@ -418,6 +454,7 @@
 | [yetone/magpie](https://github.com/yetone/magpie) | [Fork](https://github.com/benyamin-persia/magpie) | New |
 | [yixin2021/pi-desktop](https://github.com/yixin2021/pi-desktop) | [Fork](https://github.com/benyamin-persia/pi-desktop) | New |
 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | [Fork](https://github.com/benyamin-persia/yt-dlp) | Existing |
+| [yuzutech/kroki](https://github.com/yuzutech/kroki) | [Fork](https://github.com/benyamin-persia/kroki) | New |
 | [zahT3/china](https://github.com/zahT3/china) | [Fork](https://github.com/benyamin-persia/china) | New |
 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | [Fork](https://github.com/benyamin-persia/meshoptimizer) | New |
 | [zhenzk/muse-desktop](https://github.com/zhenzk/muse-desktop) | [Fork](https://github.com/benyamin-persia/muse-desktop) | New |
