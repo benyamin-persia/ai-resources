@@ -36,6 +36,8 @@ See the [workflow and handoff](WORKFLOW_AND_HANDOFF.md) for the project's purpos
 
 ## Repositories
 
+- [X AI feed resource catalog - December 6-25, 2026 (latest cumulative report)](ai-feed-2026-12-25/README.md) - 2302 posts traversed, 2264 saved records, 676 verified forks (551 newly created), and categorized resource links. Incomplete references remain documented.
+
 - [X AI feed resource catalog - December 6-10, 2026 (latest cumulative report)](ai-feed-2026-12-10/README.md) - 1800 posts traversed, 1763 saved records, 510 verified forks (401 newly created), and categorized resource links. Incomplete references remain documented.
 
 - [X AI feed resource catalog - December 6-9, 2026 (latest cumulative report)](ai-feed-2026-12-09/README.md) - 1300 posts traversed, 1273 saved records, 416 verified forks (315 newly created), and categorized resource links. Incomplete references remain documented.
