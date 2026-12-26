@@ -2,7 +2,7 @@
 
 2302 feed traversal fingerprints, 2264 saved post records. Includes unrelated feed items; not a certified chronological AI-only archive.
 
-**Verified GitHub forks:** 772 (642 created during this session). **Status:** 823 distinct GitHub fragments. 390 map to verified forks, including inferred matches. 433 remain unconfirmed. Collection stopped at 2,302 traversals by request..
+**Verified GitHub forks:** 782 (652 created during this session). **Status:** 823 distinct GitHub fragments. 400 map to verified forks, including inferred matches. 423 remain unconfirmed. Collection stopped at 2,302 traversals by request..
 
 ## GitHub repositories
 
@@ -760,6 +760,7 @@
 | [xiaoan13joy/realistic-video-prompts](https://github.com/xiaoan13joy/realistic-video-prompts) | [Fork](https://github.com/benyamin-persia/realistic-video-prompts) | New |
 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | [Fork](https://github.com/benyamin-persia/ai-money-maker-handbook) | New |
 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | [Fork](https://github.com/benyamin-persia/papercraft) | Existing |
+| [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | [Fork](https://github.com/benyamin-persia/pixelcore) | New |
 | [xikhar/playbanana3](https://github.com/xikhar/playbanana3) | [Fork](https://github.com/benyamin-persia/playbanana3) | New |
 | [xikhar/terrabanana](https://github.com/xikhar/terrabanana) | [Fork](https://github.com/benyamin-persia/terrabanana) | New |
 | [xinghe-labs/easy-websearch](https://github.com/xinghe-labs/easy-websearch) | [Fork](https://github.com/benyamin-persia/easy-websearch) | New |
@@ -767,15 +768,24 @@
 | [YeJe-cpu/wechat-draft-push](https://github.com/YeJe-cpu/wechat-draft-push) | [Fork](https://github.com/benyamin-persia/wechat-draft-push) | New |
 | [yetone/alma](https://github.com/yetone/alma) | [Fork](https://github.com/benyamin-persia/alma) | New |
 | [yetone/magpie](https://github.com/yetone/magpie) | [Fork](https://github.com/benyamin-persia/magpie) | New |
+| [yihao-meng/AniDoc_demo](https://github.com/yihao-meng/AniDoc_demo) | [Fork](https://github.com/benyamin-persia/AniDoc_demo) | New |
 | [yixin2021/pi-desktop](https://github.com/yixin2021/pi-desktop) | [Fork](https://github.com/benyamin-persia/pi-desktop) | New |
+| [yonetomo113/musedoctor](https://github.com/yonetomo113/musedoctor) | [Fork](https://github.com/benyamin-persia/musedoctor) | New |
 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | [Fork](https://github.com/benyamin-persia/yt-dlp) | Existing |
+| [Yusufkuscu/nobody-designed-this-animal](https://github.com/Yusufkuscu/nobody-designed-this-animal) | [Fork](https://github.com/benyamin-persia/nobody-designed-this-animal) | New |
+| [Yusufkuscu/rustwind-last-tide](https://github.com/Yusufkuscu/rustwind-last-tide) | [Fork](https://github.com/benyamin-persia/rustwind-last-tide) | New |
 | [yuzutech/kroki](https://github.com/yuzutech/kroki) | [Fork](https://github.com/benyamin-persia/kroki) | New |
 | [yxssxn/skilluminati](https://github.com/yxssxn/skilluminati) | [Fork](https://github.com/benyamin-persia/skilluminati) | New |
 | [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | [Fork](https://github.com/benyamin-persia/gpu-unlock) | New |
 | [zahT3/china](https://github.com/zahT3/china) | [Fork](https://github.com/benyamin-persia/china) | New |
+| [Zambrini/squirrel-view-opus-5-6](https://github.com/Zambrini/squirrel-view-opus-5-6) | [Fork](https://github.com/benyamin-persia/squirrel-view-opus-5-6) | New |
+| [zanwei/design-dna](https://github.com/zanwei/design-dna) | [Fork](https://github.com/benyamin-persia/design-dna) | New |
+| [zenstory-ai/video-recap-skills](https://github.com/zenstory-ai/video-recap-skills) | [Fork](https://github.com/benyamin-persia/video-recap-skills) | New |
 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | [Fork](https://github.com/benyamin-persia/meshoptimizer) | New |
+| [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) | [Fork](https://github.com/benyamin-persia/GPT-code-video-skills) | New |
 | [zhenzk/muse-desktop](https://github.com/zhenzk/muse-desktop) | [Fork](https://github.com/benyamin-persia/muse-desktop) | New |
 | [ZhuAndiliba/one-host-pilot](https://github.com/ZhuAndiliba/one-host-pilot) | [Fork](https://github.com/benyamin-persia/one-host-pilot) | New |
+| [ziguishian/xhs-visual-director-skill](https://github.com/ziguishian/xhs-visual-director-skill) | [Fork](https://github.com/benyamin-persia/xhs-visual-director-skill) | New |
 | [zilliztech/claude-context](https://github.com/zilliztech/claude-context) | [Fork](https://github.com/benyamin-persia/claude-context) | New |
 | [zilliztech/GPTCache](https://github.com/zilliztech/GPTCache) | [Fork](https://github.com/benyamin-persia/GPTCache) | New |
 | [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel) | [Fork](https://github.com/benyamin-persia/Easel) | New |
