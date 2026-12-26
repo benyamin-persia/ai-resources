@@ -165,3 +165,7 @@ The cumulative collection reached 1,300 traversals, 1,273 saved records and 416 
 ## December 25, 2026 - collection documentation
 
 2,302 traversals, 2264 saved records, 676 verified forks. Added 166 individual project records and 9 non-repository resource records. The 501 latest saved records remain queued for substantive technical analysis; do not equate automated resource notes with reviewed technical summaries. Previous records preserved.
+
+## Follow-up verification
+
+The December 25 collection now has 782 verified upstream records after retries.

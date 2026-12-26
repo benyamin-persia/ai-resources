@@ -185,3 +185,129 @@
 - [mlc-ai/mlc-llm](mlc-ai--mlc-llm.md) - new
 - [openai/codex-action](openai--codex-action.md) - new
 - [rasbt/reasoning-from-scratch](rasbt--reasoning-from-scratch.md) - new
+
+## Additional verified fork records after retry
+
+## Agents & automation
+
+- [myths-labs/muse](myths-labs--muse.md) - new
+- [Neeeophytee/last-1-year](neeeophytee--last-1-year.md) - new
+- [nikships/muse-cli](nikships--muse-cli.md) - new
+- [NVIDIA/NOCA](nvidia--noca.md) - new
+- [openai/symphony](openai--symphony.md) - new
+- [openclaw/acpx](openclaw--acpx.md) - new
+- [openclaw/crabbox](openclaw--crabbox.md) - new
+- [openclaw/mcporter](openclaw--mcporter.md) - new
+- [openclaw/Peekaboo](openclaw--peekaboo.md) - new
+- [opensec-git/Pi-Bolt](opensec-git--pi-bolt.md) - new
+- [pedrambuilds/youtube-agent-skill](pedrambuilds--youtube-agent-skill.md) - new
+- [rcarmo/piclaw](rcarmo--piclaw.md) - new
+- [ReARCLabs/sparkguard](rearclabs--sparkguard.md) - new
+- [reblox01/LearnMuse](reblox01--learnmuse.md) - new
+- [rinke-zk/muse-doctor](rinke-zk--muse-doctor.md) - new
+- [robotmcp/ros-mcp-server](robotmcp--ros-mcp-server.md) - new
+- [rody8708/zendrhax-link](rody8708--zendrhax-link.md) - new
+- [rthomas24/grok-bot-mcp](rthomas24--grok-bot-mcp.md) - new
+- [song2h/metacog](song2h--metacog.md) - new
+- [steipete/oracle](steipete--oracle.md) - new
+- [svkozak/pi-acp](svkozak--pi-acp.md) - new
+- [ToDieOrNot/xiaohongshu-mcp-nodejs](todieornot--xiaohongshu-mcp-nodejs.md) - new
+- [trrrrrryg/muse-computeruse](trrrrrryg--muse-computeruse.md) - new
+- [useburner/burner](useburner--burner.md) - new
+- [usestrix/strix](usestrix--strix.md) - new
+- [Valen-Team/open-skydive](valen-team--open-skydive.md) - new
+- [vercel/ai](vercel--ai.md) - existing
+- [web-casa/divemakeup](web-casa--divemakeup.md) - new
+- [Weizhena/Deep-Research-skills](weizhena--deep-research-skills.md) - new
+- [wquguru/harness-books](wquguru--harness-books.md) - new
+- [yetone/alma](yetone--alma.md) - new
+- [yonetomo113/musedoctor](yonetomo113--musedoctor.md) - new
+- [ziguishian/xhs-visual-director-skill](ziguishian--xhs-visual-director-skill.md) - new
+- [ZJU-REAL/Easel](zju-real--easel.md) - new
+
+## Creative & media
+
+- [mengto/skills](mengto--skills.md) - existing
+- [Moh4696/open-3d-skills](moh4696--open-3d-skills.md) - new
+- [MugaSofer/king-of-the-birds](mugasofer--king-of-the-birds.md) - new
+- [museaigen/awesome-muse-prompts](museaigen--awesome-muse-prompts.md) - new
+- [nexu-io/opentv](nexu-io--opentv.md) - new
+- [niivue/niivue](niivue--niivue.md) - new
+- [ntsc-rs/ntsc-rs](ntsc-rs--ntsc-rs.md) - new
+- [NVlabs/nanolize](nvlabs--nanolize.md) - new
+- [petergpt/cpp-3d-styles](petergpt--cpp-3d-styles.md) - new
+- [pixiv/three-vrm](pixiv--three-vrm.md) - new
+- [playcanvas/engine](playcanvas--engine.md) - existing
+- [PopostAI/popost](popostai--popost.md) - new
+- [Prithvi-Web/cinematic-city-blender](prithvi-web--cinematic-city-blender.md) - new
+- [QuadeFlux/beat-story](quadeflux--beat-story.md) - new
+- [raysan5/raylib](raysan5--raylib.md) - new
+- [refvid/awesome-reference-to-video-prompts](refvid--awesome-reference-to-video-prompts.md) - new
+- [RenderKit/oidn](renderkit--oidn.md) - new
+- [retpara645/muse-paradox](retpara645--muse-paradox.md) - new
+- [rezabz/muse-animated-shorts](rezabz--muse-animated-shorts.md) - new
+- [rsms/inter](rsms--inter.md) - new
+- [scottstts/Threejs-Awesome-Graphics-Agent-Skills](scottstts--threejs-awesome-graphics-agent-skills.md) - new
+- [serhat961/gece-vardiyasi](serhat961--gece-vardiyasi.md) - new
+- [sharbelxyz/motion-director](sharbelxyz--motion-director.md) - new
+- [siri2moon/moonreel](siri2moon--moonreel.md) - new
+- [suoha888/muse-swap](suoha888--muse-swap.md) - new
+- [techfireco/what-if-story-video](techfireco--what-if-story-video.md) - new
+- [tencentarc/instantmesh](tencentarc--instantmesh.md) - existing
+- [THATMUCH/Muse_portal](thatmuch--muse_portal.md) - new
+- [TiElixir/blender-anything](tielixir--blender-anything.md) - new
+- [tixl3d/tixl](tixl3d--tixl.md) - new
+- [uniqaiapp/awesome-ai-video-prompts](uniqaiapp--awesome-ai-video-prompts.md) - new
+- [uniqaiapp/video-director](uniqaiapp--video-director.md) - new
+- [vargHQ/skills](varghq--skills.md) - new
+- [viliusle/miniPaint](viliusle--minipaint.md) - new
+- [voyager-so/physika](voyager-so--physika.md) - new
+- [voyager-so/vork](voyager-so--vork.md) - new
+- [vvoovv/blosm](vvoovv--blosm.md) - new
+- [xiaoan13joy/realistic-video-prompts](xiaoan13joy--realistic-video-prompts.md) - new
+- [xikhar/papercraft](xikhar--papercraft.md) - existing
+- [xikhar/pixelcore](xikhar--pixelcore.md) - new
+- [yihao-meng/AniDoc_demo](yihao-meng--anidoc_demo.md) - new
+- [Yusufkuscu/nobody-designed-this-animal](yusufkuscu--nobody-designed-this-animal.md) - new
+- [Zambrini/squirrel-view-opus-5-6](zambrini--squirrel-view-opus-5-6.md) - new
+- [zanwei/design-dna](zanwei--design-dna.md) - new
+- [zenstory-ai/video-recap-skills](zenstory-ai--video-recap-skills.md) - new
+- [zhenbai123/GPT-code-video-skills](zhenbai123--gpt-code-video-skills.md) - new
+
+## Data & retrieval
+
+- [NirDiamant/RAG_Techniques](nirdiamant--rag_techniques.md) - new
+
+## Engineering & testing
+
+- [optuna/optuna](optuna--optuna.md) - new
+- [phaserjs/phaser](phaserjs--phaser.md) - new
+- [pydantic/monty](pydantic--monty.md) - new
+- [python/cpython](python--cpython.md) - new
+- [Some1sm/MuseBridge](some1sm--musebridge.md) - new
+- [tu95/Skypro](tu95--skypro.md) - new
+- [zju3dv/GVHMR](zju3dv--gvhmr.md) - new
+
+## Models & inference
+
+- [OmniJev/Flide](omnijev--flide.md) - new
+
+## Other verified projects
+
+- [moveit/moveit2](moveit--moveit2.md) - new
+- [mozman/ezdxf](mozman--ezdxf.md) - new
+- [Mugen87/yuka](mugen87--yuka.md) - new
+- [Nixtla/statsforecast](nixtla--statsforecast.md) - new
+- [nv-tlabs/kimodo](nv-tlabs--kimodo.md) - new
+- [Poly-Haven/Public-API](poly-haven--public-api.md) - new
+- [RVC-Boss/GPT-SoVITS](rvc-boss--gpt-sovits.md) - new
+- [scipy/scipy](scipy--scipy.md) - new
+- [shap/shap](shap--shap.md) - new
+- [SkyTNT/anime-segmentation](skytnt--anime-segmentation.md) - new
+- [Telep-IO/omusey](telep-io--omusey.md) - new
+- [TencentARC/ToonComposer](tencentarc--tooncomposer.md) - new
+- [Turfjs/turf](turfjs--turf.md) - new
+- [wonderunit/storyboarder](wonderunit--storyboarder.md) - new
+- [x-half/code-driven-mv-skill](x-half--code-driven-mv-skill.md) - new
+- [xai-org/grok-1](xai-org--grok-1.md) - new
+- [Yusufkuscu/rustwind-last-tide](yusufkuscu--rustwind-last-tide.md) - new
