@@ -87,3 +87,11 @@ Source-note coverage is partial; previous notes and archives remain intact.
 - [Cumulative collection evidence](../ai-feed-2026-12-10/README.md) - 1,800 traversals, 1763 saved records and 510 verified forks.
 
 All previous content preserved. New source records are queued locally for review.
+
+## December 25, 2026 - individual project and resource records
+
+- [Individual project pages](projects/2026-12-25/README.md) - 166 additional verified projects.
+- [Non-repository resources](2026-12-25/README.md) - 9 individual records; substantive review pending.
+- [Cumulative collection evidence](../ai-feed-2026-12-25/README.md) - 2,302 traversals, 2264 saved records and 676 verified forks.
+
+All previous content preserved. New source records are queued locally for review.

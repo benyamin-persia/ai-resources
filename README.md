@@ -374,3 +374,8 @@ See the full [7 GitHub Repositories for Designers collection](7-github-repos-for
 
 - [Individual project records](knowledge/projects/2026-12-10/README.md) - 94 additional verified projects.
 - [Non-repository resource records](knowledge/2026-12-10/README.md) - 16 resources with provenance; substantive review pending.
+
+## December 25, 2026 - detailed project and resource documentation
+
+- [Individual project records](knowledge/projects/2026-12-25/README.md) - 166 additional verified projects.
+- [Non-repository resource records](knowledge/2026-12-25/README.md) - 9 resources with provenance; substantive review pending.
