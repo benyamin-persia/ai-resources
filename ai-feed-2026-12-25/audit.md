@@ -1,6 +1,6 @@
 # December 25 repository audit
 
-823 distinct GitHub fragments. 390 map to verified forks, including inferred matches. 433 remain unconfirmed. Collection stopped at 2,302 traversals by request.
+823 distinct GitHub fragments. 400 map to verified forks, including inferred matches. 423 remain unconfirmed. Collection stopped at 2,302 traversals by request.
 
 501 new saved records. Each row retains the observed GitHub owner and repository fragment, including incomplete strings. Record numbers refer to the local collection. Prefix matches are inferred from public repositories and may differ from the original destination.
 
@@ -799,7 +799,7 @@
 | <code>xiaoan13joy/re…</code> | 2017 | unique prefix inference | xiaoan13joy/realistic-video-prompts | [new](https://github.com/benyamin-persia/realistic-video-prompts) |
 | <code>xiaoan13joy/re……</code> | 2017 | unique prefix inference | xiaoan13joy/realistic-video-prompts | [new](https://github.com/benyamin-persia/realistic-video-prompts) |
 | <code>xikhar/papercr…</code> | 1834, 1878, 1938 | unique prefix inference | xikhar/papercraft | [existing](https://github.com/benyamin-persia/papercraft) |
-| <code>xikhar/pixelco…</code> | 1785, 1867, 1885 | unique prefix inference | xikhar/pixelcore | Unconfirmed |
+| <code>xikhar/pixelco…</code> | 1785, 1867, 1885 | unique prefix inference | xikhar/pixelcore | [new](https://github.com/benyamin-persia/pixelcore) |
 | <code>xinntao/real-e…</code> | 1908, 1938, 1973 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>xpzouying/xiao…</code> | 2042 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>xwang152-jack/…</code> | 2042 | missing owner or repository | Unresolved | Unconfirmed |
@@ -807,17 +807,17 @@
 | <code>yeachan-heo/oh…</code> | 1903 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>yeemachine/kal…</code> | 1946 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>yetone/alma</code> | 1991, 2188 | exact in prior log | yetone/alma | [new](https://github.com/benyamin-persia/alma) |
-| <code>yihao-meng/ani…</code> | 1973 | unique prefix inference | yihao-meng/anidoc_demo | Unconfirmed |
+| <code>yihao-meng/ani…</code> | 1973 | unique prefix inference | yihao-meng/anidoc_demo | [new](https://github.com/benyamin-persia/AniDoc_demo) |
 | <code>yishentu/claud…</code> | 1827 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>yonetomo113/mu…</code> | 1987 | unique prefix inference | yonetomo113/musedoctor | Unconfirmed |
+| <code>yonetomo113/mu…</code> | 1987 | unique prefix inference | yonetomo113/musedoctor | [new](https://github.com/benyamin-persia/musedoctor) |
 | <code>youlim-bot/mus…</code> | 1995 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>yusufkuscu/nob…</code> | 1943 | unique prefix inference | yusufkuscu/nobody-designed-this-animal | Unconfirmed |
-| <code>yusufkuscu/rus…</code> | 1943 | unique prefix inference | yusufkuscu/rustwind-last-tide | Unconfirmed |
-| <code>zambrini/squir…</code> | 1943 | unique prefix inference | zambrini/squirrel-view-opus-5-6 | Unconfirmed |
-| <code>zanwei/design-…</code> | 1878 | unique prefix inference | zanwei/design-dna | Unconfirmed |
-| <code>zenstory-ai/vi…</code> | 2167 | unique prefix inference | zenstory-ai/video-recap-skills | Unconfirmed |
+| <code>yusufkuscu/nob…</code> | 1943 | unique prefix inference | yusufkuscu/nobody-designed-this-animal | [new](https://github.com/benyamin-persia/nobody-designed-this-animal) |
+| <code>yusufkuscu/rus…</code> | 1943 | unique prefix inference | yusufkuscu/rustwind-last-tide | [new](https://github.com/benyamin-persia/rustwind-last-tide) |
+| <code>zambrini/squir…</code> | 1943 | unique prefix inference | zambrini/squirrel-view-opus-5-6 | [new](https://github.com/benyamin-persia/squirrel-view-opus-5-6) |
+| <code>zanwei/design-…</code> | 1878 | unique prefix inference | zanwei/design-dna | [new](https://github.com/benyamin-persia/design-dna) |
+| <code>zenstory-ai/vi…</code> | 2167 | unique prefix inference | zenstory-ai/video-recap-skills | [new](https://github.com/benyamin-persia/video-recap-skills) |
 | <code>zeux/meshoptim…</code> | 1793 | unique prefix inference | zeux/meshoptimizer | [new](https://github.com/benyamin-persia/meshoptimizer) |
-| <code>zhenbai123/gpt…</code> | 1952 | unique prefix inference | zhenbai123/gpt-code-video-skills | Unconfirmed |
+| <code>zhenbai123/gpt…</code> | 1952 | unique prefix inference | zhenbai123/gpt-code-video-skills | [new](https://github.com/benyamin-persia/GPT-code-video-skills) |
 | <code>zhenbai123/mus…</code> | 1952, 1987 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>zhenliang123/m…</code> | 1954 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>zhenzk/muse-de…</code> | 1995 | unique prefix inference | zhenzk/muse-desktop | [new](https://github.com/benyamin-persia/muse-desktop) |
@@ -825,7 +825,7 @@
 | <code>zhouwei713/fac……</code> | 2017 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>zhouwei713/see…</code> | 2017 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>zhouxiaoka/aut…</code> | 2218 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>ziguishian/xhs…</code> | 2147 | unique prefix inference | ziguishian/xhs-visual-director-skill | Unconfirmed |
+| <code>ziguishian/xhs…</code> | 2147 | unique prefix inference | ziguishian/xhs-visual-director-skill | [new](https://github.com/benyamin-persia/xhs-visual-director-skill) |
 | <code>zju-real/easel</code> | 2167 | exact in prior log | zju-real/easel | [new](https://github.com/benyamin-persia/Easel) |
 | <code>zju3dv/gvhmr</code> | 1838, 1853 | exact in prior log | zju3dv/gvhmr | [new](https://github.com/benyamin-persia/GVHMR) |
 | <code>zombico/mojulo…</code> | 1967 | ambiguous or unavailable | Unresolved | Unconfirmed |
