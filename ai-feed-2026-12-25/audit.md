@@ -1,6 +1,6 @@
 # December 25 repository audit
 
-823 distinct GitHub fragments. 287 map to verified forks, including inferred matches. 536 remain unconfirmed. Collection stopped at 2,302 traversals by request.
+823 distinct GitHub fragments. 312 map to verified forks, including inferred matches. 511 remain unconfirmed. Collection stopped at 2,302 traversals by request.
 
 501 new saved records. Each row retains the observed GitHub owner and repository fragment, including incomplete strings. Record numbers refer to the local collection. Prefix matches are inferred from public repositories and may differ from the original destination.
 
@@ -436,7 +436,7 @@
 | <code>matthias-resea…</code> | 1926 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>mattpocock/ski…</code> | 1807, 1855, 2006, 2110 | unique prefix inference | mattpocock/skills | [existing](https://github.com/benyamin-persia/skills-3) |
 | <code>mem0ai/mem0</code> | 2113, 2119, 2213 | exact in prior log | mem0ai/mem0 | [already_verified](https://github.com/benyamin-persia/mem0) |
-| <code>mengto/skills</code> | 1829 | exact | mengto/skills | unverified |
+| <code>mengto/skills</code> | 1829 | exact in prior log | mengto/skills | [existing](https://github.com/benyamin-persia/Skills-1) |
 | <code>mesa/mesa</code> | 1873 | exact in prior log | mesa/mesa | [new](https://github.com/benyamin-persia/mesa) |
 | <code>mesh2motion/me…</code> | 1795, 1926 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>meta/muse-gadg…</code> | 1995 | unique prefix inference | meta/muse-gadget-sdk | [new](https://github.com/benyamin-persia/muse-gadget-sdk) |
@@ -485,18 +485,18 @@
 | <code>moh4696/open-3…</code> | 1785, 1815, 1981 | unique prefix inference | moh4696/open-3d-skills | unverified |
 | <code>motiondivision…</code> | 1868, 1894, 1897, 1938 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>motionsites-ai…</code> | 1867 | missing owner or repository | Unresolved | Unconfirmed |
-| <code>moveit/moveit2</code> | 1918, 2002 | exact | moveit/moveit2 | unverified |
-| <code>mozman/ezdxf</code> | 1817 | exact | mozman/ezdxf | unverified |
+| <code>moveit/moveit2</code> | 1918, 2002 | exact in prior log | moveit/moveit2 | [new](https://github.com/benyamin-persia/moveit2) |
+| <code>mozman/ezdxf</code> | 1817 | exact in prior log | mozman/ezdxf | [new](https://github.com/benyamin-persia/ezdxf) |
 | <code>mrdoob/three.js</code> | 1786, 1793, 1795, 1812, 1834, 1843, 1868, 1873, 1878, 1885, 1892, 1894, 1938 | exact in prior log | mrdoob/three.js | [already_verified](https://github.com/benyamin-persia/three.js) |
 | <code>msitarzewski/a…</code> | 1903 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>mudler/localai</code> | 1899, 1961 | exact in prior log | mudler/localai | [existing](https://github.com/benyamin-persia/LocalAI) |
 | <code>mugasofer/king…</code> | 1943 | unique prefix inference | mugasofer/king-of-the-birds | unverified |
-| <code>mugen87/yuka</code> | 1795 | exact | mugen87/yuka | unverified |
+| <code>mugen87/yuka</code> | 1795 | exact in prior log | mugen87/yuka | [new](https://github.com/benyamin-persia/yuka) |
 | <code>multica-ai/mul…</code> | 1903 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>multimodal-art…</code> | 1853 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>muse/blob</code> | 2052 | exact lookup needed | muse/blob | unresolved |
 | <code>museaigen/awes…</code> | 1952 | unique prefix inference | museaigen/awesome-muse-prompts | unverified |
-| <code>myths-labs/muse</code> | 1906 | exact | myths-labs/muse | unverified |
+| <code>myths-labs/muse</code> | 1906 | exact in prior log | myths-labs/muse | [new](https://github.com/benyamin-persia/muse) |
 | <code>n8n-io/n8n</code> | 1903, 2113, 2119, 2179 | exact in prior log | n8n-io/n8n | [existing](https://github.com/benyamin-persia/n8n) |
 | <code>nano-muse/nano…</code> | 2082 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>nanobrowser/na…</code> | 2113 | ambiguous or unavailable | Unresolved | Unconfirmed |
@@ -511,9 +511,9 @@
 | <code>newton-physics…</code> | 1853 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>nextlevelbuild…</code> | 1824, 1881, 2254 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>nexu-io/open-d…</code> | 1885 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>nexu-io/opentv</code> | 1867 | exact | nexu-io/opentv | unverified |
+| <code>nexu-io/opentv</code> | 1867 | exact in prior log | nexu-io/opentv | [new](https://github.com/benyamin-persia/opentv) |
 | <code>nicobailon/pi-…</code> | 1998 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>niivue/niivue</code> | 1812 | exact | niivue/niivue | unverified |
+| <code>niivue/niivue</code> | 1812 | exact in prior log | niivue/niivue | [new](https://github.com/benyamin-persia/niivue) |
 | <code>nikodemon80/co…</code> | 1971 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>nikopueringer/…</code> | 1853 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>nikships/muse-…</code> | 1905 | unique prefix inference | nikships/muse-cli | unverified |
@@ -528,12 +528,12 @@
 | <code>nolly-studio/c…</code> | 1897 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>notef-neighbor…</code> | 2243 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>nousresearch/h…</code> | 1951, 2006 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>ntsc-rs/ntsc-rs</code> | 1853 | exact | ntsc-rs/ntsc-rs | unverified |
+| <code>ntsc-rs/ntsc-rs</code> | 1853 | exact in prior log | ntsc-rs/ntsc-rs | [new](https://github.com/benyamin-persia/ntsc-rs) |
 | <code>numpy/numpy</code> | 1814, 1843, 1873 | exact in prior log | numpy/numpy | [new](https://github.com/benyamin-persia/numpy) |
 | <code>nutlope/hallma…</code> | 1824, 1938 | unique prefix inference | nutlope/hallmark | [already_verified](https://github.com/benyamin-persia/hallmark) |
-| <code>nv-tlabs/kimodo</code> | 1838, 1926 | exact | nv-tlabs/kimodo | unverified |
+| <code>nv-tlabs/kimodo</code> | 1838, 1926 | exact in prior log | nv-tlabs/kimodo | [new](https://github.com/benyamin-persia/kimodo) |
 | <code>nvidia/garak</code> | 1911 | exact in prior log | nvidia/garak | [already_verified](https://github.com/benyamin-persia/garak) |
-| <code>nvidia/noca</code> | 1789 | exact | nvidia/noca | unverified |
+| <code>nvidia/noca</code> | 1789 | exact in prior log | nvidia/noca | [new](https://github.com/benyamin-persia/NOCA) |
 | <code>nvidia/optix-d…</code> | 1814 | unique prefix inference | nvidia/optix-dev | [new](https://github.com/benyamin-persia/optix-dev) |
 | <code>nvidia/tensorr…</code> | 1899, 1961 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>nvkelso/natura…</code> | 1873 | ambiguous or unavailable | Unresolved | Unconfirmed |
@@ -546,7 +546,7 @@
 | <code>obsidianmd/obs…</code> | 1807 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>ofershap/grok-…</code> | 2081 | unique prefix inference | ofershap/grok-bot-skills | [new](https://github.com/benyamin-persia/grok-bot-skills) |
 | <code>ollama/ollama</code> | 2161 | exact in prior log | ollama/ollama | [existing](https://github.com/benyamin-persia/ollama) |
-| <code>omnijev/flide</code> | 1959 | exact | omnijev/flide | Unconfirmed |
+| <code>omnijev/flide</code> | 1959 | exact in prior log | omnijev/flide | [new](https://github.com/benyamin-persia/Flide) |
 | <code>op7418/guizang…</code> | 2167 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>open-llm-vtube…</code> | 1946 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>open-webui/ope…</code> | 2161 | ambiguous or unavailable | Unresolved | Unconfirmed |
@@ -557,11 +557,11 @@
 | <code>openai/openai-</code> | 1862, 1960, 2119 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>openai/openai-…</code> | 1862, 1876, 1935, 1960, 1972, 2057, 2119, 2176 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>openai/plugins</code> | 1876, 2057 | exact in prior log | openai/plugins | [new](https://github.com/benyamin-persia/openai-plugins) |
-| <code>openai/symphony</code> | 1876, 2057 | exact | openai/symphony | Unconfirmed |
+| <code>openai/symphony</code> | 1876, 2057 | exact in prior log | openai/symphony | [new](https://github.com/benyamin-persia/symphony) |
 | <code>openai/tiktoken</code> | 1913 | exact in prior log | openai/tiktoken | [new](https://github.com/benyamin-persia/tiktoken) |
 | <code>openai/whisper</code> | 1809, 1868 | exact in prior log | openai/whisper | [existing](https://github.com/benyamin-persia/whisper) |
 | <code>openbmb/voxcpm</code> | 1853, 1873 | exact in prior log | openbmb/voxcpm | [existing](https://github.com/benyamin-persia/VoxCPM) |
-| <code>openclaw/acpx</code> | 1876, 2057 | exact | openclaw/acpx | Unconfirmed |
+| <code>openclaw/acpx</code> | 1876, 2057 | exact in prior log | openclaw/acpx | [new](https://github.com/benyamin-persia/acpx) |
 | <code>openclaw/claws…</code> | 1876, 2057 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>openclaw/crabb…</code> | 1876, 2057 | unique prefix inference | openclaw/crabbox | Unconfirmed |
 | <code>openclaw/mcpor…</code> | 1876, 2057 | unique prefix inference | openclaw/mcporter | Unconfirmed |
@@ -578,7 +578,7 @@
 | <code>opensearch-pro…</code> | 1866 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>opensec-git/pi…</code> | 1998 | unique prefix inference | opensec-git/pi-bolt | Unconfirmed |
 | <code>opentoonz/open…</code> | 1894, 1908, 1946, 1973 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>optuna/optuna</code> | 1970 | exact | optuna/optuna | Unconfirmed |
+| <code>optuna/optuna</code> | 1970 | exact in prior log | optuna/optuna | [new](https://github.com/benyamin-persia/optuna) |
 | <code>oraios/serena</code> | 2215 | exact in prior log | oraios/serena | [already_verified](https://github.com/benyamin-persia/serena) |
 | <code>orama-interact…</code> | 1795 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>orcaslicer/orc…</code> | 1879 | ambiguous or unavailable | Unresolved | Unconfirmed |
@@ -592,17 +592,17 @@
 | <code>pbakaus/impecc…</code> | 1824, 1894 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>pedrambuilds/y…</code> | 1914 | unique prefix inference | pedrambuilds/youtube-agent-skill | Unconfirmed |
 | <code>petergpt/cpp-3…</code> | 1867 | unique prefix inference | petergpt/cpp-3d-styles | Unconfirmed |
-| <code>phaserjs/phaser</code> | 1795 | exact | phaserjs/phaser | Unconfirmed |
+| <code>phaserjs/phaser</code> | 1795 | exact in prior log | phaserjs/phaser | [new](https://github.com/benyamin-persia/phaser) |
 | <code>pingdotgg/t3co…</code> | 1881, 2006 | unique prefix inference | pingdotgg/t3code | [new](https://github.com/benyamin-persia/t3code) |
 | <code>pixaranimation…</code> | 1814 | missing owner or repository | Unresolved | Unconfirmed |
-| <code>pixiv/three-vrm</code> | 1795, 1946 | exact | pixiv/three-vrm | Unconfirmed |
+| <code>pixiv/three-vrm</code> | 1795, 1946 | exact in prior log | pixiv/three-vrm | [new](https://github.com/benyamin-persia/three-vrm) |
 | <code>playcanvas/eng…</code> | 1893 | unique prefix inference | playcanvas/engine | Unconfirmed |
 | <code>playcanvas/sup</code> | 1786 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>playcanvas/sup…</code> | 1786, 1893 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>pmndrs/react-s…</code> | 1897 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>pollen-robotic…</code> | 1879 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>poly-haven/pub…</code> | 1814 | unique prefix inference | poly-haven/public-api | Unconfirmed |
-| <code>popostai/popost</code> | 1952, 2167 | exact | popostai/popost | Unconfirmed |
+| <code>popostai/popost</code> | 1952, 2167 | exact in prior log | popostai/popost | [new](https://github.com/benyamin-persia/popost) |
 | <code>portkey-ai/gat…</code> | 1913 | unique prefix inference | portkey-ai/gateway | [new](https://github.com/benyamin-persia/gateway) |
 | <code>prefecthq/pref…</code> | 1945 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>pretzelai/open…</code> | 2046 | unique prefix inference | pretzelai/openlingo | [new](https://github.com/benyamin-persia/openlingo) |
@@ -614,9 +614,9 @@
 | <code>promptfoo/prom…</code> | 1899, 1961 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>puppeteer/pupp…</code> | 1963 | unique prefix inference | puppeteer/puppeteer | [new](https://github.com/benyamin-persia/puppeteer-puppeteer) |
 | <code>px4/px4-autopi…</code> | 1918, 2002 | unique prefix inference | px4/px4-autopilot | [new](https://github.com/benyamin-persia/PX4-Autopilot) |
-| <code>pydantic/monty</code> | 1881, 1939 | exact | pydantic/monty | Unconfirmed |
+| <code>pydantic/monty</code> | 1881, 1939 | exact in prior log | pydantic/monty | [new](https://github.com/benyamin-persia/monty) |
 | <code>pydantic/pydan…</code> | 1913 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>python/cpython</code> | 1814 | exact | python/cpython | Unconfirmed |
+| <code>python/cpython</code> | 1814 | exact in prior log | python/cpython | [new](https://github.com/benyamin-persia/cpython) |
 | <code>quadeflux/beat…</code> | 2079 | unique prefix inference | quadeflux/beat-story | Unconfirmed |
 | <code>qwenaudio/cosy</code> | 2063 | unique prefix inference | qwenaudio/cosyvoice | [new](https://github.com/benyamin-persia/CosyVoice) |
 | <code>qwenaudio/cosy…</code> | 2063 | unique prefix inference | qwenaudio/cosyvoice | [new](https://github.com/benyamin-persia/CosyVoice) |
@@ -626,8 +626,8 @@
 | <code>raphaelbgr/ai-…</code> | 2255 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>rasbt/reasonin…</code> | 2141 | unique prefix inference | rasbt/reasoning-from-scratch | [new](https://github.com/benyamin-persia/reasoning-from-scratch) |
 | <code>raspberrypi/pi…</code> | 1918, 2002 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>raysan5/raylib</code> | 1893 | exact | raysan5/raylib | Unconfirmed |
-| <code>rcarmo/piclaw</code> | 1998 | exact | rcarmo/piclaw | Unconfirmed |
+| <code>raysan5/raylib</code> | 1893 | exact in prior log | raysan5/raylib | [new](https://github.com/benyamin-persia/raylib) |
+| <code>rcarmo/piclaw</code> | 1998 | exact in prior log | rcarmo/piclaw | [new](https://github.com/benyamin-persia/piclaw) |
 | <code>rearclabs/spar…</code> | 1906 | unique prefix inference | rearclabs/sparkguard | Unconfirmed |
 | <code>reblox01/learn…</code> | 1987 | unique prefix inference | reblox01/learnmuse | Unconfirmed |
 | <code>recastnavigati…</code> | 1873 | missing owner or repository | Unresolved | Unconfirmed |
@@ -635,7 +635,7 @@
 | <code>refvid/awesome……</code> | 2017 | unique prefix inference | refvid/awesome-reference-to-video-prompts | Unconfirmed |
 | <code>remotion-dev/r…</code> | 1812, 1834, 1868, 1873, 1878, 1885, 1892, 1894, 1909, 1938, 1946 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>remotion-dev/s…</code> | 1834, 2236 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>renderkit/oidn</code> | 1814 | exact | renderkit/oidn | Unconfirmed |
+| <code>renderkit/oidn</code> | 1814 | exact in prior log | renderkit/oidn | [new](https://github.com/benyamin-persia/oidn) |
 | <code>retpara645/mus…</code> | 1905, 2243 | unique prefix inference | retpara645/muse-paradox | Unconfirmed |
 | <code>rezabz/muse-an…</code> | 1967 | unique prefix inference | rezabz/muse-animated-shorts | Unconfirmed |
 | <code>rinke-zk/muse-…</code> | 1952, 1987 | unique prefix inference | rinke-zk/muse-doctor | Unconfirmed |
@@ -647,7 +647,7 @@
 | <code>ros-navigation…</code> | 1918, 2002 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>ros2/ros2</code> | 1918, 2002 | exact in prior log | ros2/ros2 | [new](https://github.com/benyamin-persia/ros2) |
 | <code>rough-stuff/ro…</code> | 1897 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>rsms/inter</code> | 1843 | exact | rsms/inter | Unconfirmed |
+| <code>rsms/inter</code> | 1843 | exact in prior log | rsms/inter | [new](https://github.com/benyamin-persia/inter) |
 | <code>rthomas24/grok…</code> | 2081 | unique prefix inference | rthomas24/grok-bot-mcp | Unconfirmed |
 | <code>rtk-ai/rtk</code> | 1947, 2215 | exact in prior log | rtk-ai/rtk | [already_verified](https://github.com/benyamin-persia/rtk) |
 | <code>rvc-boss/gpt-s</code> | 2052 | unique prefix inference | rvc-boss/gpt-sovits | Unconfirmed |
@@ -655,14 +655,14 @@
 | <code>saadkamal/open…</code> | 2032 | ambiguous or unavailable | Unresolved | Unconfirmed |
 | <code>sansan0/trendr…</code> | 2167 | unique prefix inference | sansan0/trendradar | [new](https://github.com/benyamin-persia/TrendRadar) |
 | <code>scenario-labs/…</code> | 1981 | missing owner or repository | Unresolved | Unconfirmed |
-| <code>scipy/scipy</code> | 1814 | exact | scipy/scipy | Unconfirmed |
+| <code>scipy/scipy</code> | 1814 | exact in prior log | scipy/scipy | [new](https://github.com/benyamin-persia/scipy) |
 | <code>scottstts/thre…</code> | 1834 | unique prefix inference | scottstts/threejs-awesome-graphics-agent-skills | Unconfirmed |
 | <code>scrapegraphai/…</code> | 1963 | missing owner or repository | Unresolved | Unconfirmed |
 | <code>searxng/searxng</code> | 1872 | exact in prior log | searxng/searxng | [new](https://github.com/benyamin-persia/searxng) |
 | <code>semgrep/semgrep</code> | 1913 | exact in prior log | semgrep/semgrep | [already_verified](https://github.com/benyamin-persia/semgrep) |
 | <code>serhat961/gece…</code> | 1943 | unique prefix inference | serhat961/gece-vardiyasi | Unconfirmed |
 | <code>shanraisshan/c…</code> | 2006 | ambiguous or unavailable | Unresolved | Unconfirmed |
-| <code>shap/shap</code> | 1970 | exact | shap/shap | Unconfirmed |
+| <code>shap/shap</code> | 1970 | exact in prior log | shap/shap | [new](https://github.com/benyamin-persia/shap) |
 | <code>sharbelxyz/mot…</code> | 1815 | unique prefix inference | sharbelxyz/motion-director | Unconfirmed |
 | <code>shareai-lab/le</code> | 1862 | unique prefix inference | shareai-lab/learn-claude-code | [new](https://github.com/benyamin-persia/learn-claude-code) |
 | <code>shareai-lab/le…</code> | 1862, 1935, 1972 | unique prefix inference | shareai-lab/learn-claude-code | [new](https://github.com/benyamin-persia/learn-claude-code) |
